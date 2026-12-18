@@ -29,8 +29,8 @@ No articles published yet. This list will grow with the series.
 
 ## About Fora Soft
 
-Fora Soft has been building video and audio software since 2005: video conferencing, streaming and OTT, video surveillance, e-learning and telemedicine, with 625+ projects delivered. [forasoft.com](https://www.forasoft.com)
+Fora Soft has been building video and audio software since 2005: video conferencing, streaming and OTT, video surveillance, e-learning and telemedicine, with 250+ projects delivered. [forasoft.com](https://www.forasoft.com)
 
 ## License
 
-A license will be added before the first code is published.
+[MIT](LICENSE). Use the code, configs and skills freely; a link back to the article is appreciated.
