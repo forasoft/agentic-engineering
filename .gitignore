@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+*.token
+*credentials*
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Build and dependencies
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# Large local artifacts (models, recordings)
+*.gguf
+*.safetensors
+*.mp4
+*.mkv

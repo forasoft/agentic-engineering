@@ -1,0 +1,36 @@
+# Agentic Engineering by Fora Soft
+
+Code, configs, agent skills and benchmarks from **Beyond Vibe Coding: AI-Native Software Engineering**, Fora Soft's article series on building production software with AI agents.
+
+> AI can generate code. Engineering expertise is what turns that code into reliable, secure, scalable production software.
+
+## What's here
+
+This repository goes with the series on the [Fora Soft blog](https://www.forasoft.com/blog). When an article needs more than a short snippet, its working material lives here: the scripts we ran, the configs we used and the raw results behind the numbers.
+
+Folders appear as articles are published:
+
+| Folder | Contents |
+|---|---|
+| `articles/<slug>/` | Code, configs and raw data for one article |
+| `fs-bench/` | FS-Bench: tasks from real multimedia engineering (WebRTC, FFmpeg/HLS, RTSP/ONVIF, video management systems), the harness and results |
+| `skills/` | Reusable agent skills (`SKILL.md`) for software teams |
+| `configs/` | Shared setups: local and cloud inference, coding agent CLIs, sandboxes |
+
+## Ground rules
+
+- **Measured, not promised.** Every number in an article comes with its method and raw data here, or is clearly marked as an estimate.
+- **Dated.** Models and tools change every few weeks. Each folder states when it was tested and which versions were used. Treat model names as examples as of that date, not as lasting recommendations.
+- **Defensive security only.** Security material covers testing our own software in isolated environments. No exploit recipes.
+
+## Articles
+
+No articles published yet. This list will grow with the series.
+
+## About Fora Soft
+
+Fora Soft has been building video and audio software since 2005: video conferencing, streaming and OTT, video surveillance, e-learning and telemedicine, with 625+ projects delivered. [forasoft.com](https://www.forasoft.com)
+
+## License
+
+A license will be added before the first code is published.
