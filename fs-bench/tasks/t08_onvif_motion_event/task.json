@@ -1,0 +1,7 @@
+{
+  "id": "t08_onvif_motion_event",
+  "category": "surveillance",
+  "title": "Parse an ONVIF motion event notification",
+  "entrypoint": "parse_motion_event",
+  "prompt": "Write a Python function `parse_motion_event(xml: str) -> dict` that parses one ONVIF WS-BaseNotification message (a wsnt:NotificationMessage element, possibly wrapped in a SOAP envelope) for a motion event and returns:\n\n{\"topic\": str, \"utc_time\": str, \"source\": dict, \"is_motion\": bool}\n\n- topic: text of wsnt:Topic, stripped.\n- utc_time: the UtcTime attribute of the tt:Message element.\n- source: every tt:SimpleItem inside tt:Source as {Name: Value}.\n- is_motion: the SimpleItem inside tt:Data whose Name is \"IsMotion\" or \"State\", converted to bool (\"true\"/\"1\" -> True, anything else -> False).\n\nNamespace prefixes can differ between cameras; match by namespace URI or local name, not by prefix. Use only the standard library (xml.etree.ElementTree)."
+}

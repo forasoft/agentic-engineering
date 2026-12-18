@@ -1,0 +1,7 @@
+{
+  "id": "t05_hls_media_validate",
+  "category": "streaming",
+  "title": "Validate an HLS media playlist",
+  "entrypoint": "validate_media_playlist",
+  "prompt": "Write a Python function `validate_media_playlist(text: str) -> list` that checks an HLS media playlist and returns a list of error codes (order does not matter, no duplicates; empty list when valid).\n\nError codes:\n- \"MISSING_EXTM3U\": the first non-empty line is not #EXTM3U.\n- \"MISSING_TARGETDURATION\": there is no #EXT-X-TARGETDURATION tag.\n- \"SEGMENT_EXCEEDS_TARGET\": some #EXTINF duration, rounded to the nearest integer, is greater than the target duration (RFC 8216 rule). Only check this when TARGETDURATION exists.\n- \"MEDIA_SEQUENCE_NOT_INT\": #EXT-X-MEDIA-SEQUENCE is present but its value is not a non-negative integer.\n- \"NO_SEGMENTS\": there is no #EXTINF tag.\n- \"MISSING_ENDLIST\": #EXT-X-PLAYLIST-TYPE is VOD but there is no #EXT-X-ENDLIST.\n\nRound .5 up (e.g. 6.5 -> 7). Standard library only."
+}

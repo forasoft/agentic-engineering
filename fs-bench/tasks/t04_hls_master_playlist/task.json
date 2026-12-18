@@ -1,0 +1,7 @@
+{
+  "id": "t04_hls_master_playlist",
+  "category": "streaming",
+  "title": "Build an HLS multivariant (master) playlist",
+  "entrypoint": "build_master_playlist",
+  "prompt": "Write a Python function `build_master_playlist(renditions: list) -> str` that returns an HLS multivariant (master) playlist as text.\n\nEach rendition is a dict: {\"bandwidth\": int (bits/s), \"width\": int, \"height\": int, \"codecs\": str, \"uri\": str}.\n\nRequirements (RFC 8216):\n- First line is #EXTM3U.\n- One #EXT-X-STREAM-INF tag per rendition with BANDWIDTH, RESOLUTION (WIDTHxHEIGHT) and CODECS (quoted string), immediately followed by a line with the rendition URI.\n- Renditions are listed from lowest to highest bandwidth, whatever the input order.\n- Lines are separated by \\n and the playlist ends with a newline.\n\nStandard library only."
+}

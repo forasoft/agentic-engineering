@@ -1,0 +1,7 @@
+{
+  "id": "t07_rtsp_reconnect_backoff",
+  "category": "surveillance",
+  "title": "Reconnect schedule for a dropped RTSP camera",
+  "entrypoint": "reconnect_delays",
+  "prompt": "A VMS reconnects to IP cameras that drop their RTSP session. Hundreds of cameras can drop at once (switch reboot), so retries use capped exponential backoff with jitter.\n\nWrite a Python function `reconnect_delays(attempts: int, base: float, cap: float, jitter: float, seed: int) -> list` returning the delay in seconds before each of `attempts` retries.\n\nFor attempt n (starting at 0):\n- raw = min(cap, base * 2**n)\n- r = the n-th value drawn from rng.uniform(-1, 1), where rng = random.Random(seed) is created once and drawn once per attempt, in order\n- delay = raw * (1 + jitter * r), but never below 0 and never above cap\n- round each delay to 3 decimals.\n\nReturn an empty list for attempts <= 0. Standard library only."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t12_fix_segment_lookup",
+  "category": "streaming",
+  "title": "Find and fix the bug in a segment lookup used for seeking",
+  "entrypoint": "segment_for_time",
+  "prompt": "A video player seeks by finding which HLS segment contains a playback position. Users report that seeking sometimes lands one segment too late and that seeking to the very end crashes. Here is the current code:\n\n```python\ndef segment_for_time(t, durations):\n    acc = 0\n    for i, d in enumerate(durations):\n        acc += d\n        if t <= acc:\n            return i + 1\n    return len(durations)\n```\n\nSpec: `durations` are segment lengths in seconds. Segment i covers the half-open interval [start_i, start_i + durations[i]). Return the index (0-based) of the segment containing t. Return None if t < 0 or t >= the total duration, or if durations is empty. Durations come from #EXTINF and have at most 3 decimal places. Compare positions at millisecond precision (round t and every duration to whole milliseconds first) so that floating-point accumulation never puts an exact boundary like 0.3 s into the previous segment.\n\nReturn the fixed `segment_for_time` function. Standard library only."
+}

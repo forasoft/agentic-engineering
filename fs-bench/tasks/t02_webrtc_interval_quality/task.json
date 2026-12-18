@@ -1,0 +1,7 @@
+{
+  "id": "t02_webrtc_interval_quality",
+  "category": "webrtc",
+  "title": "Packet loss, jitter and bitrate from two getStats() snapshots",
+  "entrypoint": "interval_quality",
+  "prompt": "Write a Python function `interval_quality(prev: dict, curr: dict) -> dict`. `prev` and `curr` are two WebRTC `inbound-rtp` stats snapshots of the same stream with keys: `timestamp` (milliseconds), `packetsReceived`, `packetsLost`, `bytesReceived`, `jitter` (seconds).\n\nReturn {\"loss_pct\": float, \"jitter_ms\": float, \"bitrate_kbps\": float} for the interval between them:\n- loss_pct = lost / (lost + received) * 100 using the deltas of packetsLost and packetsReceived over the interval, rounded to 2 decimals. packetsLost can go down (duplicates), so treat a negative lost delta as 0. If lost + received is 0, loss_pct is 0.0.\n- jitter_ms = curr jitter in milliseconds, rounded to 1 decimal.\n- bitrate_kbps = delta bytesReceived * 8 / delta time in seconds / 1000, rounded to 1 decimal. If delta time is 0 or negative, bitrate_kbps is 0.0.\n\nStandard library only."
+}

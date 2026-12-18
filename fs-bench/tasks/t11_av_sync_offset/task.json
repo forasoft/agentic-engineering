@@ -1,0 +1,7 @@
+{
+  "id": "t11_av_sync_offset",
+  "category": "webrtc",
+  "title": "Audio/video sync offset from RTCP sender reports",
+  "entrypoint": "av_offset_ms",
+  "prompt": "Write a Python function `av_offset_ms(audio_ts: int, audio_sr: dict, video_ts: int, video_sr: dict) -> float`.\n\n`audio_ts` and `video_ts` are 32-bit RTP timestamps of an audio frame and a video frame that a receiver is about to render together. Each `*_sr` is the latest RTCP sender report for that stream: {\"ntp\": float (wall-clock seconds), \"rtp\": int (RTP timestamp at that NTP time), \"clock\": int (clock rate, e.g. 48000 or 90000)}.\n\nConvert each frame to sender wall-clock time: ntp + (ts - rtp) / clock, where (ts - rtp) is the signed difference modulo 2**32 (RTP timestamps wrap). Return (audio_time - video_time) * 1000, rounded to 1 decimal: positive means the audio frame was captured later than the video frame.\n\nStandard library only."
+}

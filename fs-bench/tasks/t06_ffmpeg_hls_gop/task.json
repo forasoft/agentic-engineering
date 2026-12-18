@@ -1,0 +1,7 @@
+{
+  "id": "t06_ffmpeg_hls_gop",
+  "category": "streaming",
+  "title": "Fix keyframe interval vs HLS segment duration in an FFmpeg command",
+  "entrypoint": "fix_hls_command",
+  "prompt": "An FFmpeg command that packages a live stream to HLS produces segments of uneven length because keyframes do not line up with segment boundaries.\n\nWrite a Python function `fix_hls_command(args: list, fps: int, segment_seconds: int) -> list` that takes the command as an argv list (args[0] is \"ffmpeg\", the last element is the output playlist path) and returns a corrected argv list so that every segment starts on a keyframe and has exactly `segment_seconds` duration:\n- GOP size (-g) and minimum keyframe interval (-keyint_min) equal fps * segment_seconds.\n- Scene-cut keyframes are disabled (-sc_threshold 0).\n- -hls_time equals segment_seconds.\n- Replace existing values of these options instead of adding duplicates; add the ones that are missing. Put added options right before the output path.\n- Keep every other argument and its order unchanged; the output path stays last.\n\nAll option values in the returned list are strings. Standard library only."
+}

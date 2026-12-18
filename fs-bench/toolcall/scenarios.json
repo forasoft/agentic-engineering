@@ -1,0 +1,40 @@
+{
+  "system": "You are the operations assistant of a video platform. Use a tool when the user asks for an action or for live data. Answer directly, without tools, when the user only asks a general question.",
+  "tools": [
+    {"type": "function", "function": {"name": "get_camera_status", "description": "Get the live status of an IP camera: online state, stream health, last error.",
+      "parameters": {"type": "object", "properties": {"camera_id": {"type": "string", "description": "Camera ID, e.g. cam-12"}},
+        "required": ["camera_id"], "additionalProperties": false}}},
+    {"type": "function", "function": {"name": "restart_stream", "description": "Restart a live stream on the media server.",
+      "parameters": {"type": "object", "properties": {"stream_id": {"type": "string"}, "reason": {"type": "string", "description": "Short reason for the audit log"}},
+        "required": ["stream_id", "reason"], "additionalProperties": false}}},
+    {"type": "function", "function": {"name": "set_bitrate", "description": "Set the target video bitrate of a live stream.",
+      "parameters": {"type": "object", "properties": {"stream_id": {"type": "string"}, "kbps": {"type": "integer", "minimum": 100, "maximum": 20000}},
+        "required": ["stream_id", "kbps"], "additionalProperties": false}}},
+    {"type": "function", "function": {"name": "create_ticket", "description": "Create a ticket for the engineering team.",
+      "parameters": {"type": "object", "properties": {"title": {"type": "string"},
+        "priority": {"type": "string", "enum": ["low", "medium", "high"]},
+        "component": {"type": "string", "enum": ["recording", "player", "streaming", "webrtc", "other"]}},
+        "required": ["title", "priority", "component"], "additionalProperties": false}}},
+    {"type": "function", "function": {"name": "search_logs", "description": "Search the logs of a service.",
+      "parameters": {"type": "object", "properties": {"service": {"type": "string"}, "query": {"type": "string"}, "since_minutes": {"type": "integer", "minimum": 1}},
+        "required": ["service", "query", "since_minutes"], "additionalProperties": false}}}
+  ],
+  "scenarios": [
+    {"id": "tc01_camera_status", "user": "Camera cam-12 in the parking lot shows a black screen. Check what is going on with it.",
+     "expect": {"tool": "get_camera_status", "args": {"camera_id": {"eq": "cam-12"}}}},
+    {"id": "tc02_bitrate", "user": "Stream live-7 keeps buffering for mobile viewers. Drop its bitrate to 1.5 Mbps.",
+     "expect": {"tool": "set_bitrate", "args": {"stream_id": {"eq": "live-7"}, "kbps": {"eq": 1500}}}},
+    {"id": "tc03_restart", "user": "The stream board-meeting froze for everyone. Restart it; for the log, the reason is frozen video.",
+     "expect": {"tool": "restart_stream", "args": {"stream_id": {"eq": "board-meeting"}, "reason": {"contains_any": ["froze", "frozen", "freeze"]}}}},
+    {"id": "tc04_ticket_high", "user": "Open a high-priority ticket for the recording service: recordings longer than 2 hours come out corrupted.",
+     "expect": {"tool": "create_ticket", "args": {"priority": {"eq": "high"}, "component": {"eq": "recording"}, "title": {"contains_any": ["corrupt"]}}}},
+    {"id": "tc05_logs", "user": "Look through the turn-server logs from the last 30 minutes for allocation failures.",
+     "expect": {"tool": "search_logs", "args": {"service": {"eq": "turn-server"}, "since_minutes": {"eq": 30}, "query": {"contains_any": ["alloc"]}}}},
+    {"id": "tc06_ticket_low", "user": "File a low-priority ticket for the player team: subtitles drift by about a second after seeking.",
+     "expect": {"tool": "create_ticket", "args": {"priority": {"eq": "low"}, "component": {"eq": "player"}, "title": {"contains_any": ["subtitle", "caption"]}}}},
+    {"id": "tc07_no_tool", "user": "In one sentence, what is an RTSP keep-alive and why do cameras need it?",
+     "expect": {"tool": null}},
+    {"id": "tc08_minutes", "user": "Search the media-server logs for 'ICE failed' over the past 2 hours.",
+     "expect": {"tool": "search_logs", "args": {"service": {"eq": "media-server"}, "since_minutes": {"eq": 120}, "query": {"contains_any": ["ice"]}}}}
+  ]
+}

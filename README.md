@@ -27,6 +27,10 @@ Folders appear as articles are published:
 
 No articles published yet. This list will grow with the series.
 
+## Benchmark
+
+[`fs-bench/`](fs-bench/) — FS-Bench v0.1: local LLMs on WebRTC, HLS/FFmpeg and RTSP/ONVIF tasks with automatic checkers, plus tool-calling scenarios. Runs on a Mac with Ollama, no dependencies.
+
 ## About Fora Soft
 
 Fora Soft has been building video and audio software since 2005: video conferencing, streaming and OTT, video surveillance, e-learning and telemedicine, with 250+ projects delivered. [forasoft.com](https://www.forasoft.com)

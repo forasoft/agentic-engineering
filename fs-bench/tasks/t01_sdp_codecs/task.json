@@ -1,0 +1,7 @@
+{
+  "id": "t01_sdp_codecs",
+  "category": "webrtc",
+  "title": "Parse codecs from an SDP offer",
+  "entrypoint": "parse_sdp_codecs",
+  "prompt": "Write a Python function `parse_sdp_codecs(sdp: str) -> list` that parses a WebRTC SDP and returns one dict per m-line, in order:\n\n{\"media\": str, \"port\": int, \"codecs\": [ ... ]}\n\nEach codec is {\"pt\": int, \"name\": str, \"clock\": int, \"channels\": int or None}, listed in the order the payload types appear on the m-line.\n\nRules:\n- Name, clock rate and channels come from the matching `a=rtpmap:` line of that media section. `channels` is None when rtpmap has no channel count.\n- A static payload type with no rtpmap line uses the RFC 3551 table. You must support 0 = PCMU/8000, 8 = PCMA/8000, 9 = G722/8000 (channels None).\n- rtpmap lines belong to the media section they appear in (after its m-line).\n- Lines may end with \\r\\n or \\n.\n\nStandard library only."
+}

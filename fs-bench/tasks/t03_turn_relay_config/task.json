@@ -1,0 +1,7 @@
+{
+  "id": "t03_turn_relay_config",
+  "category": "webrtc",
+  "title": "RTCPeerConnection config for strict corporate networks",
+  "entrypoint": "make_rtc_config",
+  "prompt": "Users on a corporate network can only make outbound TCP connections to port 443; UDP is blocked. Write a Python function `make_rtc_config(host: str, username: str, credential: str) -> dict` that returns the dict to pass as the RTCPeerConnection configuration (RTCConfiguration) for this case.\n\nRequirements:\n- Force media through TURN (no direct or STUN-derived candidates).\n- Include a TURN server URL that works over TLS on port 443 through such a network.\n- Also include the standard UDP TURN URL on port 3478 for users on normal networks.\n- Use the given host, username and credential.\n- Use the standard WebRTC key names (iceServers, urls, username, credential, iceTransportPolicy).\n\nStandard library only."
+}
