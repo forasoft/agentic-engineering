@@ -1,0 +1,73 @@
+{
+ "test": "t3_network",
+ "ip": "192.0.2.2",
+ "udp_blocked": {
+  "connected": 0,
+  "of": 5,
+  "tries": [
+   {
+    "ok": false,
+    "states": [
+     "connecting"
+    ],
+    "err": "",
+    "tiles": 2
+   },
+   {
+    "ok": false,
+    "states": [
+     "connecting"
+    ],
+    "err": "",
+    "tiles": 2
+   },
+   {
+    "ok": false,
+    "states": [
+     "connecting"
+    ],
+    "err": "",
+    "tiles": 2
+   },
+   {
+    "ok": false,
+    "states": [
+     "connecting"
+    ],
+    "err": "",
+    "tiles": 2
+   },
+   {
+    "ok": false,
+    "states": [
+     "connecting"
+    ],
+    "err": "",
+    "tiles": 2
+   }
+  ]
+ },
+ "http_by_ip": {
+  "isSecureContext": false,
+  "hasMediaDevices": false,
+  "error_shown": "Camera access needs a secure (https://) link. Ask the host for the https address."
+ },
+ "server_restart": {
+  "connected_before": false,
+  "remote_before": [
+   0,
+   0
+  ],
+  "after_10s": {
+   "a": {
+    "inCall": true,
+    "url": "http://localhost:3000/",
+    "lobbyVisible": false
+   },
+   "remote": [
+    0,
+    0
+   ]
+  }
+ }
+}

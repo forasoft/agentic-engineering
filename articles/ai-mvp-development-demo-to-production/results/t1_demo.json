@@ -1,0 +1,399 @@
+{
+ "test": "t1_demo",
+ "n": 30,
+ "passed": 30,
+ "median_ms": 563,
+ "max_ms": 747,
+ "runs": [
+  {
+   "i": 0,
+   "ok": true,
+   "ms": 747,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "ok": true,
+   "ms": 564,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "ok": true,
+   "ms": 559,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "ok": true,
+   "ms": 693,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "ok": true,
+   "ms": 599,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "ok": true,
+   "ms": 672,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "ok": true,
+   "ms": 659,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "ok": true,
+   "ms": 558,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "ok": true,
+   "ms": 571,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "ok": true,
+   "ms": 563,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "ok": true,
+   "ms": 581,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 11,
+   "ok": true,
+   "ms": 593,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 12,
+   "ok": true,
+   "ms": 539,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 13,
+   "ok": true,
+   "ms": 675,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 14,
+   "ok": true,
+   "ms": 566,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 15,
+   "ok": true,
+   "ms": 539,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 16,
+   "ok": true,
+   "ms": 616,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 17,
+   "ok": true,
+   "ms": 553,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 18,
+   "ok": true,
+   "ms": 528,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 19,
+   "ok": true,
+   "ms": 547,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 20,
+   "ok": true,
+   "ms": 664,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 21,
+   "ok": true,
+   "ms": 522,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 22,
+   "ok": true,
+   "ms": 565,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 23,
+   "ok": true,
+   "ms": 545,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 24,
+   "ok": true,
+   "ms": 554,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 25,
+   "ok": true,
+   "ms": 541,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 26,
+   "ok": true,
+   "ms": 514,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 27,
+   "ok": true,
+   "ms": 547,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 28,
+   "ok": true,
+   "ms": 543,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  },
+  {
+   "i": 29,
+   "ok": true,
+   "ms": 561,
+   "states": [
+    [
+     "connected"
+    ],
+    [
+     "connected"
+    ]
+   ]
+  }
+ ]
+}

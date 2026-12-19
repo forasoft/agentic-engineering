@@ -1,0 +1,8 @@
+{
+ "test": "t4b_big",
+ "messages": 8,
+ "size_mb": 90,
+ "server_peak_rss_mb": 1210,
+ "server_alive_after": true,
+ "exited": null
+}

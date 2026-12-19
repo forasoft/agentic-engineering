@@ -1,0 +1,61 @@
+{
+ "test": "t2_mesh",
+ "cores": 2,
+ "rows": [
+  {
+   "n": 2,
+   "all_video_ms": 671,
+   "remote_tiles_min": 1,
+   "pcs_per_browser": 1,
+   "upload_kbps_median": 526,
+   "upload_kbps_min": 526,
+   "upload_kbps_max": 526,
+   "cpu_cores_total": 0.65,
+   "cpu_cores_per_participant": 0.33
+  },
+  {
+   "n": 4,
+   "all_video_ms": 2211,
+   "remote_tiles_min": 3,
+   "pcs_per_browser": 3,
+   "upload_kbps_median": 1591,
+   "upload_kbps_min": 1585,
+   "upload_kbps_max": 1593,
+   "cpu_cores_total": 1.88,
+   "cpu_cores_per_participant": 0.47
+  },
+  {
+   "n": 6,
+   "all_video_ms": 7165,
+   "remote_tiles_min": 5,
+   "pcs_per_browser": 5,
+   "upload_kbps_median": 1142,
+   "upload_kbps_min": 1110,
+   "upload_kbps_max": 1155,
+   "cpu_cores_total": 2.09,
+   "cpu_cores_per_participant": 0.35
+  },
+  {
+   "n": 8,
+   "all_video_ms": 29557,
+   "remote_tiles_min": 7,
+   "pcs_per_browser": 7,
+   "upload_kbps_median": 416,
+   "upload_kbps_min": 392,
+   "upload_kbps_max": 466,
+   "cpu_cores_total": 2.15,
+   "cpu_cores_per_participant": 0.27
+  },
+  {
+   "n": 10,
+   "all_video_ms": null,
+   "remote_tiles_min": 1,
+   "pcs_per_browser": 7,
+   "upload_kbps_median": 407,
+   "upload_kbps_min": 57,
+   "upload_kbps_max": 524,
+   "cpu_cores_total": 2.84,
+   "cpu_cores_per_participant": 0.28
+  }
+ ]
+}

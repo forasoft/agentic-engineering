@@ -31,6 +31,7 @@ Folders appear as articles are published:
 | [MCP vs API: When AI Agents Need MCP (We Measured It)](https://www.forasoft.com/blog/article/mcp-vs-api) | [`articles/mcp-vs-api/`](articles/mcp-vs-api/) |
 | [Agentic Coding at Team Scale: A Multi-Agent Pipeline](https://www.forasoft.com/blog/article/agentic-coding-multi-agent-pipeline) | [`articles/agentic-coding-multi-agent-pipeline/`](articles/agentic-coding-multi-agent-pipeline/) |
 | [Agentic AI vs AI Agents vs AI Assistants: Who Holds the Loop](https://www.forasoft.com/blog/article/agentic-ai-vs-ai-agents-vs-assistants) | [`articles/agentic-ai-vs-ai-agents-vs-assistants/`](articles/agentic-ai-vs-ai-agents-vs-assistants/) |
+| [AI MVP Development: A Demo in Hours, Production Takes Work](https://www.forasoft.com/blog/article/ai-mvp-development-demo-to-production) | [`articles/ai-mvp-development-demo-to-production/`](articles/ai-mvp-development-demo-to-production/) |
 
 ## Benchmark
 

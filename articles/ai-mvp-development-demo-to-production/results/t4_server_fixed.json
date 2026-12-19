@@ -1,0 +1,38 @@
+{
+ "test": "t4_server",
+ "rss_idle_mb": 47,
+ "room_100": {
+  "join_ms": 0,
+  "joined_msg_kb": 0,
+  "server_rss_mb": 49,
+  "note": "room has no size limit; a real browser would now try to open this many peer connections"
+ },
+ "room_1000": {
+  "join_ms": 1,
+  "joined_msg_kb": 0,
+  "server_rss_mb": 60,
+  "note": "room has no size limit; a real browser would now try to open this many peer connections"
+ },
+ "room_3000": {
+  "join_ms": 1,
+  "joined_msg_kb": 0,
+  "server_rss_mb": 75,
+  "note": "room has no size limit; a real browser would now try to open this many peer connections"
+ },
+ "big_message": {
+  "size_mb": 50,
+  "accepted": false,
+  "rss_before_mb": 96,
+  "rss_after_mb": 96
+ },
+ "forged_left": {
+  "alice_remote_tiles_before": 1,
+  "alice_remote_tiles_after": 1,
+  "bob_still_connected_on_his_side": true
+ },
+ "junk_offers": {
+  "sent": 200,
+  "alice_new_peer_connections": 100,
+  "alice_open_peer_connections": 1
+ }
+}

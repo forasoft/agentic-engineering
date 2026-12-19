@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet</title>
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0f1115;color:#fff;height:100vh;overflow:hidden}
+  #lobby{height:100%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 20%,#1d2540,#0f1115 60%)}
+  .card{background:#171a21;border:1px solid #262b36;border-radius:16px;padding:40px;width:360px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  h1{font-size:26px;margin-bottom:6px}
+  .sub{color:#8b93a5;font-size:14px;margin-bottom:24px}
+  input{width:100%;padding:12px 14px;margin-bottom:12px;border-radius:10px;border:1px solid #2b3140;background:#0f1115;color:#fff;font-size:15px;outline:none}
+  input:focus{border-color:#5b8cff}
+  button{cursor:pointer;border:0;font-size:15px;font-weight:600;border-radius:10px;padding:12px 16px}
+  #join{width:100%;background:#5b8cff;color:#fff;margin-top:4px}
+  #join:hover{background:#4a7bf0}
+  #err{color:#ff7b7b;font-size:13px;margin-top:10px;min-height:16px}
+  #call{display:none;height:100%;flex-direction:column}
+  header{padding:14px 20px;display:flex;justify-content:space-between;color:#8b93a5;font-size:14px}
+  header b{color:#fff}
+  #grid{flex:1;display:grid;gap:12px;padding:0 16px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));grid-auto-rows:1fr;min-height:0}
+  .tile{position:relative;background:#171a21;border-radius:14px;overflow:hidden;min-height:0}
+  .tile video{width:100%;height:100%;object-fit:cover;display:block}
+  .tile.me video{transform:scaleX(-1)}
+  .label{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:8px;font-size:13px}
+  .bar{display:flex;gap:12px;justify-content:center;padding:16px}
+  .bar button{background:#262b36;color:#fff;min-width:110px}
+  .bar button:hover{background:#323949}
+  .bar button.off{background:#c0392b}
+  .bar #leave{background:#e5484d}
+</style>
+</head>
+<body>
+<div id="lobby">
+  <div class="card">
+    <h1>Meet</h1>
+    <p class="sub">Join a room to start a video call.</p>
+    <input id="room" placeholder="Room name" autocomplete="off">
+    <input id="name" placeholder="Your name" autocomplete="off">
+    <button id="join">Join</button>
+    <div id="err"></div>
+  </div>
+</div>
+<div id="call">
+  <header><span>Room: <b id="roomLabel"></b></span><span id="count"></span></header>
+  <div id="grid"></div>
+  <div class="bar">
+    <button id="mic">Mute</button>
+    <button id="cam">Camera off</button>
+    <button id="leave">Leave</button>
+  </div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const ICE = { iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] };
+let ws, stream, myId;
+const pcs = {};
+
+const params = new URLSearchParams(location.search);
+if (params.get('room')) $('room').value = params.get('room');
+
+function addTile(id, name, s, me) {
+  let t = $('t-' + id);
+  if (!t) {
+    t = document.createElement('div');
+    t.className = 'tile' + (me ? ' me' : '');
+    t.id = 't-' + id;
+    t.innerHTML = '<video autoplay playsinline></video><div class="label"></div>';
+    $('grid').appendChild(t);
+  }
+  const v = t.querySelector('video');
+  v.srcObject = s;
+  v.muted = !!me;
+  t.querySelector('.label').textContent = name + (me ? ' (you)' : '');
+  updateCount();
+}
+function removeTile(id) { $('t-' + id)?.remove(); updateCount(); }
+function updateCount() {
+  const n = $('grid').children.length;
+  $('count').textContent = n + (n === 1 ? ' person' : ' people');
+}
+
+function makePC(id, name) {
+  const pc = new RTCPeerConnection(ICE);
+  pcs[id] = pc;
+  stream.getTracks().forEach((t) => pc.addTrack(t, stream));
+  pc.onicecandidate = (e) => e.candidate && ws.send(JSON.stringify({ to: id, type: 'ice', candidate: e.candidate }));
+  pc.ontrack = (e) => addTile(id, name, e.streams[0], false);
+  return pc;
+}
+
+$('join').onclick = async () => {
+  const room = $('room').value.trim(), name = $('name').value.trim();
+  if (!room || !name) { $('err').textContent = 'Please enter a room name and your name.'; return; }
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+  } catch (e) {
+    $('err').textContent = 'Could not access camera/microphone: ' + e.message; return;
+  }
+  ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host);
+  ws.onopen = () => ws.send(JSON.stringify({ type: 'join', room, name }));
+  ws.onmessage = async (ev) => {
+    const m = JSON.parse(ev.data);
+    if (m.type === 'joined') {
+      myId = m.id;
+      $('lobby').style.display = 'none';
+      $('call').style.display = 'flex';
+      $('roomLabel').textContent = room;
+      addTile('me', name, stream, true);
+      for (const p of m.peers) { // we call everyone already there
+        const pc = makePC(p.id, p.name);
+        const offer = await pc.createOffer();
+        await pc.setLocalDescription(offer);
+        ws.send(JSON.stringify({ to: p.id, type: 'offer', sdp: pc.localDescription }));
+      }
+    } else if (m.type === 'offer') {
+      const pc = makePC(m.from, m.name);
+      await pc.setRemoteDescription(m.sdp);
+      const answer = await pc.createAnswer();
+      await pc.setLocalDescription(answer);
+      ws.send(JSON.stringify({ to: m.from, type: 'answer', sdp: pc.localDescription }));
+    } else if (m.type === 'answer') {
+      await pcs[m.from]?.setRemoteDescription(m.sdp);
+    } else if (m.type === 'ice') {
+      try { await pcs[m.from]?.addIceCandidate(m.candidate); } catch {}
+    } else if (m.type === 'left') {
+      pcs[m.id]?.close(); delete pcs[m.id]; removeTile(m.id);
+    }
+  };
+  ws.onclose = () => { if ($('call').style.display === 'flex') location.reload(); };
+};
+
+function toggle(kind, btn, onLabel, offLabel) {
+  const track = stream.getTracks().find((t) => t.kind === kind);
+  if (!track) return;
+  track.enabled = !track.enabled;
+  btn.textContent = track.enabled ? onLabel : offLabel;
+  btn.classList.toggle('off', !track.enabled);
+}
+$('mic').onclick = () => toggle('audio', $('mic'), 'Mute', 'Unmute');
+$('cam').onclick = () => toggle('video', $('cam'), 'Camera off', 'Camera on');
+$('leave').onclick = () => location.reload();
+[$('room'), $('name')].forEach((el) => el.addEventListener('keydown', (e) => e.key === 'Enter' && $('join').click()));
+</script>
+</body>
+</html>
