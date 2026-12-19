@@ -72,6 +72,28 @@ python3 run.py --backend openai --base-url http://localhost:1234 --models <model
 
 With `--backend openai`, speeds are measured from the stream (time to first token and token counts from the server's usage report), and model memory is not reported.
 
+
+## Runs for the rest of the series (`missing_benches.sh`)
+
+One script prepares and runs the measurements the next articles need. It is resumable: re-run the same section and it continues where it stopped.
+
+```bash
+./missing_benches.sh preflight            # what is installed, memory in use, free disk
+./missing_benches.sh all                  # quant, speed, runtimes, cloud, agents, api
+./missing_benches.sh quant speed          # or pick sections
+```
+
+| Section | What it measures | Tool |
+|---|---|---|
+| `quant` | One model (Qwen3 14B GGUF from Hugging Face) in Q3_K_M, Q4_K_M, Q5_K_M, Q6_K, Q8_0 through FS-Bench | `run.py` |
+| `speed` | Prompt and generation speed and model memory at 8K, 32K and 128K context | `speed.py` |
+| `runtimes` | The same Q4_K_M model in Ollama, llama.cpp server, LM Studio and MLX: FS-Bench subset plus 1, 4 and 16 parallel clients | `run.py`, `load.py` |
+| `cloud` | FS-Bench on Ollama Cloud models, then local-only, cloud-only, cascade and by-category routing computed from the runs | `run.py`, `router_sim.py` |
+| `agents` | The 12 tasks through Claude Code, Codex and Cursor in headless mode; the checker grades `solution.py` | `agents.py` |
+| `api` | Tool calling on the OpenAI and Anthropic APIs behind one provider layer: 8 single calls and 3 multi-step incidents | `toolcall_api.py` |
+
+Memory numbers are only meaningful on an otherwise idle machine; the script warns when more than 20 GB is in use before a run. API keys are read from the environment and never written to disk.
+
 ## Method notes and limits
 
 - Temperature 0 and a fixed seed per run. Runs still differ because of the runtime, so we report pass rates over several runs.
