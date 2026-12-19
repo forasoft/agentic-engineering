@@ -40,6 +40,7 @@ Folders appear as articles are published:
 | [Claude Code Skills for Engineering Teams: What We Measured](https://www.forasoft.com/blog/article/claude-code-skills-engineering-teams) | [`articles/claude-code-skills-engineering-teams/`](articles/claude-code-skills-engineering-teams/) |
 | [Self-Hosted LLM vs Cloud Inference: Cost, Privacy, Hybrid](https://www.forasoft.com/blog/article/self-hosted-llm-vs-cloud-inference) | [`articles/self-hosted-llm-vs-cloud-inference/`](articles/self-hosted-llm-vs-cloud-inference/) |
 | [Uncensored LLMs and Abliteration: Risks for Security Teams](https://www.forasoft.com/blog/article/uncensored-abliterated-llm-risks) | [`articles/uncensored-abliterated-llm-risks/`](articles/uncensored-abliterated-llm-risks/) |
+| [Best Local LLM for Coding: We Tested 8 Models on a Mac](https://www.forasoft.com/blog/article/best-local-llm-for-coding) | [`articles/best-local-llm-for-coding/`](articles/best-local-llm-for-coding/) |
 
 ## Benchmark
 

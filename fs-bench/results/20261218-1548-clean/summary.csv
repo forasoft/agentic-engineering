@@ -1,0 +1,9 @@
+model,code_pass_pct,first_run_pass_pct,tool_pass_pct,gen_tps_median,prompt_tps_median,completion_tokens_median,wall_s_median,model_mem_gb,peak_used_gb,errors,attempts,pass_streaming_pct,pass_surveillance_pct,pass_webrtc_pct
+qwen4:35b-a3b-nvfp4,86.1,91.7,100.0,56.7,526.8,1445.5,27.5,22.88,106.82,2,60,91.7,100.0,73.3
+huihui_ai/qwen3.6-abliterated:35b,75.0,75.0,100.0,96.1,898.4,6386.0,66.0,21.41,106.8,0,60,75.0,66.7,80.0
+qwen3.5:35b,52.8,58.3,100.0,90.5,1563.6,5954,64.5,20.73,105.87,5,60,58.3,66.7,40.0
+qwen-flash-abliterated:iq3_s,50.0,50.0,100.0,39.1,419.8,10813.0,277.6,51.35,114.71,0,60,25.0,66.7,60.0
+qwen3.5:9b,41.7,58.3,100.0,70.6,6766.5,1306,19.7,7.26,105.11,1,60,50.0,55.6,26.7
+tpro-nothink:latest,41.7,41.7,100.0,10.4,134.7,208.0,22.3,35.85,107.08,0,60,50.0,66.7,20.0
+orcarouter/Qwen3.8-Flash-Next-Uncensored:iq3_m,33.3,33.3,100.0,37.3,415.9,16061.5,430.9,56.94,118.85,0,60,25.0,0.0,60.0
+lfm3-vl:2b,13.9,16.7,83.3,201.2,14366.8,18768.5,91.3,3.08,98.68,0,60,8.3,33.3,6.7
