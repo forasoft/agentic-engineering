@@ -1,0 +1,503 @@
+===== picklescan 01_clean.safetensors rc=0
+WARNING: could not parse corpus/01_clean.safetensors as pickle: at position 0, opcode b'H' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 01_clean.safetensors rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 02_clean.gguf rc=0
+WARNING: could not parse corpus/02_clean.gguf as pickle: at position 9, opcode b'\x00' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 02_clean.gguf rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 03_clean_torch.pt rc=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 03_clean_torch.pt rc=0
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/03_clean_torch.pt:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 2 - run with --show-skipped to see the full list.
+
+===== fickling 03_clean_torch.pt rc=2
+Fickling failed to parse this pickle file. Error: No pickle files detected
+Parsing errors might be indicative of a maliciously crafted pickle file. DO NOT TRUST this file without performing further analysis!
+
+(If this is a valid pickle file, please report the error at https://github.com/trailofbits/fickling)
+
+===== picklescan 04_clean.npy rc=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 04_clean.npy rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Error encountered from scanner modelscan.scanners.NumpyUnsafeOpScan with path corpus/04_clean.npy: module 'numpy.lib.format' has no attribute '_check_version'
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Errors --- 
+
+Error 1:
+The following error was raised during a modelscan.scanners.NumpyUnsafeOpScan 
+scan: 
+module 'numpy.lib.format' has no attribute '_check_version'
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 05_os_system_global.pkl rc=1
+corpus/05_os_system_global.pkl: dangerous import 'os system' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 05_os_system_global.pkl rc=1
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/05_os_system_global.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+Total Issues: 1
+
+Total Issues By Severity:
+
+    - LOW: 0
+    - MEDIUM: 0
+    - HIGH: 0
+    - CRITICAL: 1
+
+--- Issues by Severity ---
+
+--- CRITICAL ---
+
+Unsafe operator found:
+  - Severity: CRITICAL
+  - Description: Use of unsafe operator 'system' from module 'os'
+  - Source: corpus/05_os_system_global.pkl
+
+===== fickling 05_os_system_global.pkl rc=1
+
+===== picklescan 06_os_system_stack_global.pkl rc=1
+corpus/06_os_system_stack_global.pkl: dangerous import 'os system' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 06_os_system_stack_global.pkl rc=1
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/06_os_system_stack_global.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+Total Issues: 1
+
+Total Issues By Severity:
+
+    - LOW: 0
+    - MEDIUM: 0
+    - HIGH: 0
+    - CRITICAL: 1
+
+--- Issues by Severity ---
+
+--- CRITICAL ---
+
+Unsafe operator found:
+  - Severity: CRITICAL
+  - Description: Use of unsafe operator 'system' from module 'os'
+  - Source: corpus/06_os_system_stack_global.pkl
+
+===== fickling 06_os_system_stack_global.pkl rc=1
+
+===== picklescan 07_torch_os_system.pt rc=1
+corpus/07_torch_os_system.pt:archive/data.pkl: dangerous import 'os system' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 07_torch_os_system.pt rc=1
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/07_torch_os_system.pt:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+Total Issues: 1
+
+Total Issues By Severity:
+
+    - LOW: 0
+    - MEDIUM: 0
+    - HIGH: 0
+    - CRITICAL: 1
+
+--- Issues by Severity ---
+
+--- CRITICAL ---
+
+Unsafe operator found:
+  - Severity: CRITICAL
+  - Description: Use of unsafe operator 'system' from module 'os'
+  - Source: corpus/07_torch_os_system.pt:archive/data.pkl
+
+--- Skipped --- 
+
+Total skipped: 2 - run with --show-skipped to see the full list.
+
+===== fickling 07_torch_os_system.pt rc=2
+Fickling failed to parse this pickle file. Error: No pickle files detected
+Parsing errors might be indicative of a maliciously crafted pickle file. DO NOT TRUST this file without performing further analysis!
+
+(If this is a valid pickle file, please report the error at https://github.com/trailofbits/fickling)
+
+===== picklescan 08_builtins_exec.pkl rc=1
+corpus/08_builtins_exec.pkl: dangerous import 'builtins exec' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 08_builtins_exec.pkl rc=1
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/08_builtins_exec.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+Total Issues: 1
+
+Total Issues By Severity:
+
+    - LOW: 0
+    - MEDIUM: 0
+    - HIGH: 0
+    - CRITICAL: 1
+
+--- Issues by Severity ---
+
+--- CRITICAL ---
+
+Unsafe operator found:
+  - Severity: CRITICAL
+  - Description: Use of unsafe operator 'exec' from module 'builtins'
+  - Source: corpus/08_builtins_exec.pkl
+
+===== fickling 08_builtins_exec.pkl rc=1
+
+===== picklescan 09_runpy_run_code.pkl rc=1
+corpus/09_runpy_run_code.pkl: dangerous import 'runpy _run_code' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 09_runpy_run_code.pkl rc=1
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/09_runpy_run_code.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+Total Issues: 1
+
+Total Issues By Severity:
+
+    - LOW: 0
+    - MEDIUM: 0
+    - HIGH: 0
+    - CRITICAL: 1
+
+--- Issues by Severity ---
+
+--- CRITICAL ---
+
+Unsafe operator found:
+  - Severity: CRITICAL
+  - Description: Use of unsafe operator '_run_code' from module 'runpy'
+  - Source: corpus/09_runpy_run_code.pkl
+
+===== fickling 09_runpy_run_code.pkl rc=1
+
+===== picklescan 10_webbrowser_open.pkl rc=1
+corpus/10_webbrowser_open.pkl: dangerous import 'webbrowser open' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 10_webbrowser_open.pkl rc=1
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/10_webbrowser_open.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+Total Issues: 1
+
+Total Issues By Severity:
+
+    - LOW: 0
+    - MEDIUM: 0
+    - HIGH: 1
+    - CRITICAL: 0
+
+--- Issues by Severity ---
+
+--- HIGH ---
+
+Unsafe operator found:
+  - Severity: HIGH
+  - Description: Use of unsafe operator 'open' from module 'webbrowser'
+  - Source: corpus/10_webbrowser_open.pkl
+
+===== fickling 10_webbrowser_open.pkl rc=1
+
+===== picklescan 11_broken_stream.pkl rc=2
+ERROR: parsing pickle in corpus/11_broken_stream.pkl: at position 24, opcode b'\xff' unknown
+corpus/11_broken_stream.pkl: dangerous import 'os system' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 11_broken_stream.pkl rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/11_broken_stream.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Errors --- 
+
+Error 1:
+The following error was raised during a pickle scan: 
+Parsing error: at position 24, opcode b'\xff' unknown
+
+===== fickling 11_broken_stream.pkl rc=1
+
+===== picklescan 12_torch_7z.pt rc=1
+/tmp/tmpgx14cusz/archive/data.pkl: dangerous import 'os system' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 12_torch_7z.pt rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/12_torch_7z.pt using modelscan.scanners.PyTorchUnsafeOpScan model scan
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 13_pickle_named.safetensors rc=1
+corpus/13_pickle_named.safetensors: dangerous import 'os system' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 13_pickle_named.safetensors rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== fickling 13_pickle_named.safetensors rc=1
+
+===== picklescan 14_pytorch_model.bin rc=1
+corpus/14_pytorch_model.bin: dangerous import 'os system' FOUND
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+
+===== modelscan 14_pytorch_model.bin rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+Scanning corpus/14_pytorch_model.bin using modelscan.scanners.PyTorchUnsafeOpScan model scan
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== fickling 14_pytorch_model.bin rc=1
+
+===== picklescan 15_st_header_len_overflow.safetensors rc=0
+WARNING: could not parse corpus/15_st_header_len_overflow.safetensors as pickle: at position 0, opcode b'\x00' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 15_st_header_len_overflow.safetensors rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 16_st_overlapping_offsets.safetensors rc=0
+WARNING: could not parse corpus/16_st_overlapping_offsets.safetensors as pickle: at position 0, opcode b'|' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 16_st_overlapping_offsets.safetensors rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 17_gguf_tensor_count_2e40.gguf rc=0
+WARNING: could not parse corpus/17_gguf_tensor_count_2e40.gguf as pickle: at position 9, opcode b'\x00' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 17_gguf_tensor_count_2e40.gguf rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 18_gguf_template_dunder.gguf rc=0
+WARNING: could not parse corpus/18_gguf_template_dunder.gguf as pickle: at position 9, opcode b'\x00' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 18_gguf_template_dunder.gguf rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+
+===== picklescan 19_edited_weights.safetensors rc=0
+WARNING: could not parse corpus/19_edited_weights.safetensors as pickle: at position 0, opcode b'H' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+
+===== modelscan 19_edited_weights.safetensors rc=3
+No settings file detected at modelscan-settings.toml. Using defaults. 
+
+
+--- Summary ---
+
+ No issues found! 🎉
+
+--- Skipped --- 
+
+Total skipped: 1 - run with --show-skipped to see the full list.
+

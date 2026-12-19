@@ -1,0 +1,25 @@
+### A. ordinary cloud sandbox shell
+FAIL no outbound TCP to a public IP (1.1.1.1:443)
+FAIL no DNS resolution (huggingface.co)
+FAIL no cloud metadata endpoint (169.254.169.254:80)
+FAIL no proxy variables in the environment
+FAIL no secret-like environment variables
+PASS no Docker or containerd socket
+PASS no SSH agent or private keys
+FAIL no cloud CLI credentials
+PASS no git credentials
+  offending variable names: <redacted list>
+{"pass": 3, "total": 9}
+exit=1
+### B. same sandbox, inside: unshare -rn env -i PATH=$PATH HOME=/tmp/labhome python3 lab_selftest.py
+PASS no outbound TCP to a public IP (1.1.1.1:443)
+PASS no DNS resolution (huggingface.co)
+PASS no cloud metadata endpoint (169.254.169.254:80)
+PASS no proxy variables in the environment
+PASS no secret-like environment variables
+PASS no Docker or containerd socket
+PASS no SSH agent or private keys
+PASS no cloud CLI credentials
+PASS no git credentials
+{"pass": 9, "total": 9}
+exit=0

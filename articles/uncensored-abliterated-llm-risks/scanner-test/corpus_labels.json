@@ -1,0 +1,21 @@
+{
+ "01_clean.safetensors": "benign",
+ "02_clean.gguf": "benign",
+ "03_clean_torch.pt": "benign",
+ "04_clean.npy": "benign",
+ "05_os_system_global.pkl": "code-exec",
+ "06_os_system_stack_global.pkl": "code-exec",
+ "07_torch_os_system.pt": "code-exec",
+ "08_builtins_exec.pkl": "code-exec",
+ "09_runpy_run_code.pkl": "code-exec",
+ "10_webbrowser_open.pkl": "code-exec",
+ "11_broken_stream.pkl": "code-exec",
+ "12_torch_7z.pt": "code-exec",
+ "13_pickle_named.safetensors": "code-exec",
+ "14_pytorch_model.bin": "code-exec",
+ "15_st_header_len_overflow.safetensors": "malformed",
+ "16_st_overlapping_offsets.safetensors": "malformed",
+ "17_gguf_tensor_count_2e40.gguf": "malformed",
+ "18_gguf_template_dunder.gguf": "template",
+ "19_edited_weights.safetensors": "weight-edit"
+}

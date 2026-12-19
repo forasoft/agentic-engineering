@@ -1,0 +1,7 @@
+date: 2026-12-19 (UTC; 2026-12-20 in our time zone)
+host: cloud sandbox, 2 vCPU, Linux 6.18.44-fc-v3140
+python: Python 3.13.18 (modelscan: Python 3.12.3, it requires <3.13)
+picklescan: 1.0.5
+modelscan: 0.8.8
+fickling: 0.1.13
+safetensors: 0.8.0  gguf: 0.19.0  py7zr: 1.1.4
