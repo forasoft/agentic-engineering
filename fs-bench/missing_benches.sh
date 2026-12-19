@@ -192,6 +192,6 @@ main() {
 }
 
 if [ -z "${FSB_CAFFEINATED:-}" ] && command -v caffeinate >/dev/null; then
-  FSB_CAFFEINATED=1 exec caffeinate -dimsu "$0" "$@"
+  FSB_CAFFEINATED=1 exec caffeinate -dimsu bash "$(cd "$(dirname "$0")" && pwd)/$(basename "$0")" "$@"
 fi
 main "$@"
