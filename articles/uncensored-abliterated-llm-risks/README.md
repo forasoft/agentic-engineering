@@ -36,7 +36,7 @@ Summary (only reported findings count as detections):
 | Malformed container (3) | 0 | 0 | n/a | 3 | 3 |
 | Template injection in GGUF (1) | 0 | 0 | n/a | 1 | 1 |
 | One weight edited (1) | 0 | 0 | n/a | 0 | 1 |
-| Errors or warnings on clean files (4) | 0 | 1 | 1 | 0 | 0 |
+| Errors or warnings on clean files (4) | 2 (harmless "could not parse as pickle") | 1 | 1 | 0 | 0 |
 
 We wrote the corpus and `intake_check.py` together, so its column is a coverage statement, not a neutral benchmark.
 
