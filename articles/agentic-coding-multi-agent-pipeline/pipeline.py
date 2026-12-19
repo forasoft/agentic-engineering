@@ -63,31 +63,32 @@ def run_task(task, runner, auto_approve=False):
     # 3. QA writes tests from the spec, without seeing any code
     tests = require(call("qa_author", runner, {"spec": spec}, log), ["test_code"], "qa_author")
 
-    # 4. Developer -> reviewer loop
+    # 4. Developer -> reviewer loop, then the test gate. A fix made after a failed
+    #    test goes back through review, so the accepted code is always reviewed code.
     feedback, code = None, None
-    for attempt in range(1, MAX_REVIEW_LOOPS + 2):
-        code = require(call("developer", runner, {"spec": spec, "feedback": feedback}, log),
-                       ["code"], "developer")["code"]
-        review = require(call("reviewer", runner, {"spec": spec, "code": code}, log),
-                         ["verdict", "issues"], "reviewer")
-        if review["verdict"] == "APPROVE":
-            break
-        stats["review_returns"] += 1
-        feedback = {"from": "reviewer", "issues": review["issues"]}
-        if attempt > MAX_REVIEW_LOOPS:
-            raise Escalate(f"review loop hit the cap: {review['issues']}")
+    for test_round in range(1, MAX_TEST_LOOPS + 2):
+        review_loops = 0
+        while True:
+            code = require(call("developer", runner, {"spec": spec, "feedback": feedback}, log),
+                           ["code"], "developer")["code"]
+            review = require(call("reviewer", runner, {"spec": spec, "code": code}, log),
+                             ["verdict", "issues"], "reviewer")
+            if review["verdict"] == "APPROVE":
+                break
+            stats["review_returns"] += 1
+            review_loops += 1
+            feedback = {"from": "reviewer", "issues": review["issues"]}
+            if review_loops > MAX_REVIEW_LOOPS:
+                raise Escalate(f"review loop hit the cap: {review['issues']}")
 
-    # 5. Test gate: code decides, not a model
-    for attempt in range(1, MAX_TEST_LOOPS + 2):
+        # 5. Test gate: code decides, not a model
         result = run_tests(code, tests["test_code"], task["entrypoint"])
         if result["passed"]:
             break
         stats["test_returns"] += 1
-        if attempt > MAX_TEST_LOOPS:
+        if test_round > MAX_TEST_LOOPS:
             raise Escalate(f"test loop hit the cap: {result['output'][-500:]}")
-        code = require(call("developer", runner, {"spec": spec,
-                       "feedback": {"from": "tests", "output": result["output"][-2000:]}}, log),
-                       ["code"], "developer")["code"]
+        feedback = {"from": "tests", "output": result["output"][-2000:]}
 
     # Human gate 2: a person accepts the tested result
     package = {"code": code, "tests": tests["test_code"], "stats": stats}
