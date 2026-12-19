@@ -5,7 +5,9 @@
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
   "workspaceFolder": "/workspace",
   "mounts": [
-    "source=${localWorkspaceFolder}/.github,target=/workspace/.github,type=bind,readonly"
+    "source=${localWorkspaceFolder}/.github,target=/workspace/.github,type=bind,readonly",
+    "source=${localWorkspaceFolder}/.git/hooks,target=/workspace/.git/hooks,type=bind,readonly",
+    "source=${localWorkspaceFolder}/.vscode,target=/workspace/.vscode,type=bind,readonly"
   ],
   "runArgs": [
     "--network=agent-net",
@@ -15,5 +17,6 @@
     "--memory=4g"
   ],
   "containerEnv": {},
+  "remoteEnv": { "SSH_AUTH_SOCK": "" },
   "postStartCommand": "git config --global credential.helper ''"
 }
