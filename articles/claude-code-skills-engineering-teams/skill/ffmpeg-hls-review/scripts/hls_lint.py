@@ -97,7 +97,7 @@ def main():
                         add("HLS-06", "ERROR", f"-var_stream_map references {ref} but only {have} {kind}-streams are mapped; ffmpeg will refuse to run")
         segf = [v for k, v in opts(a, "-hls_segment_filename")]
         if segf and "%v" not in segf[0]:
-            add("HLS-07", "ERROR", "-hls_segment_filename has no %v; all variants write the same segment names and overwrite each other")
+            add("HLS-07", "ERROR", "-hls_segment_filename has no %v; with several variants ffmpeg 6.1 refuses to run (\"%v is expected\"), and without that check they would share segment names")
         if not opts(a, "-master_pl_name"):
             add("HLS-08", "ERROR", "no -master_pl_name; players get per-variant playlists but no multivariant (master) playlist to start from")
     flags = " ".join(v for k, v in opts(a, "-hls_flags"))

@@ -1,0 +1,7 @@
+{
+ "note": "Total tokens per routing run as reported by the agent runtime (2026-12-19). Each run read one ~3 KB prompt file and answered with a 20-item JSON list, so these totals approximate the runtime's fixed per-agent overhead. A/B runs (all Opus) are compared against the Opus range.",
+ "opus-5.5": {"named_good": [58708, 58709, 58748], "named_vague": [58863, 58700, 58850], "generic_good": [58658, 58664, 58689], "generic_vague": [58693, 58769, 58637]},
+ "haiku-5.5": {"named_good": [60645], "named_vague": [60906], "generic_good": [60501], "generic_vague": [60468]},
+ "opus_range": [58637, 58863],
+ "opus_mean": 58724
+}

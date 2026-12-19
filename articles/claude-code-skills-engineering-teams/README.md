@@ -59,7 +59,7 @@ To use the skill in Claude Code, copy `skill/ffmpeg-hls-review` to `.claude/skil
 | Restructured audio unasked | 0/3 | 3/3 | 0/3 |
 | Tool calls | 11.0 | 7.0 | 10.7 |
 | Wall time, s | 192 | 135 | 164 |
-| Tokens per run (incl. ~58,700 fixed overhead) | 71,400 | 68,300 | 72,700 |
+| Tokens per run (incl. ~58,700 runtime overhead, see results/overhead_routing_runs.json) | 71,400 | 68,300 | 72,700 |
 
 Routing test (`trigger/results.json`): recall 10/10 in all 16 runs; false triggers 0/10 except generic name + vague description, 3 to 4 of 10.
 
