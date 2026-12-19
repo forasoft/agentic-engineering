@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-19",
+  "n_calls": 500,
+  "python": "3.13.18",
+  "mcp_sdk": "2.3.0",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers",
+  "sloc": {
+    "media_api.py": 55,
+    "direct_tool.py": 23,
+    "mcp_server.py": 18
+  },
+  "protocol_version": "2026-07-28",
+  "definition_tokens": {
+    "direct_tool": 94,
+    "mcp_tool_as_forwarded": 113,
+    "mcp_tool_full_listing": 113
+  },
+  "result_tokens": {
+    "cli_raw_ffprobe_json": 1155,
+    "direct_tool": 128,
+    "mcp_text_content_only": 155,
+    "mcp_full_result_text_plus_structured": 221
+  },
+  "direct_http": {
+    "n": 500,
+    "p50_ms": 37.89,
+    "p95_ms": 50.18,
+    "mean_ms": 27.84,
+    "transport_errors": 0,
+    "tool_errors_flagged": 249
+  },
+  "mcp_stdio": {
+    "n": 500,
+    "p50_ms": 40.09,
+    "p95_ms": 56.39,
+    "mean_ms": 31.25,
+    "transport_errors": 0,
+    "tool_errors_flagged": 249
+  },
+  "mcp_streamable_http": {
+    "n": 500,
+    "p50_ms": 39.88,
+    "p95_ms": 51.86,
+    "mean_ms": 30.68,
+    "transport_errors": 0,
+    "tool_errors_flagged": 249
+  },
+  "cli_ffprobe_only_ok_files": {
+    "n": 500,
+    "p50_ms": 35.3,
+    "p95_ms": 45.59,
+    "mean_ms": 36.31
+  },
+  "mcp_stdio_cold_start": {
+    "n": 20,
+    "p50_ms": 726.39,
+    "p95_ms": 952.91,
+    "mean_ms": 740.83
+  },
+  "bad_argument": {
+    "mcp": "rejected by SDK schema validation, isError=True",
+    "direct": "argument 'file' must be a string"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-19",
+  "tokenizer": "o200k_base",
+  "servers": [
+    {
+      "server": "filesystem (reference)",
+      "tools": 14,
+      "tokens": 1692,
+      "max_tool_tokens": 188,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "memory (reference)",
+      "tools": 9,
+      "tokens": 956,
+      "max_tool_tokens": 180,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "everything (reference test server)",
+      "tools": 13,
+      "tokens": 1084,
+      "max_tool_tokens": 203,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "Playwright MCP",
+      "tools": 25,
+      "tokens": 4071,
+      "max_tool_tokens": 372,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "GitHub (archived npm server)",
+      "tools": 26,
+      "tokens": 3546,
+      "max_tool_tokens": 360,
+      "protocol": "2024-11-05"
+    },
+    {
+      "server": "Notion",
+      "tools": 24,
+      "tokens": 17161,
+      "max_tool_tokens": 1268,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "Context7 (docs)",
+      "tools": 2,
+      "tokens": 1215,
+      "max_tool_tokens": 629,
+      "protocol": "2026-07-28"
+    },
+    {
+      "server": "Figma (Framelink)",
+      "tools": 2,
+      "tokens": 908,
+      "max_tool_tokens": 631,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "Sentry",
+      "error": "needs sentry-mcp auth login before it starts; not measured"
+    },
+    {
+      "server": "media-probe (ours)",
+      "tools": 1,
+      "tokens": 113,
+      "max_tool_tokens": 113,
+      "protocol": "2026-07-28"
+    },
+    {
+      "server": "GitHub official v2.4.1, default toolsets",
+      "tools": 47,
+      "tokens": 11500,
+      "max_tool_tokens": 870,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "GitHub official v2.4.1, default, --read-only",
+      "tools": 27,
+      "tokens": 6474,
+      "max_tool_tokens": 557,
+      "protocol": "2025-11-25"
+    },
+    {
+      "server": "GitHub official v2.4.1, --toolsets all",
+      "tools": 96,
+      "tokens": 24968,
+      "max_tool_tokens": 1571,
+      "protocol": "2025-11-25"
+    }
+  ]
+}
