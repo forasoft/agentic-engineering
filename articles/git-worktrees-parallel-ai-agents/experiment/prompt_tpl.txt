@@ -1,0 +1,8 @@
+You are a coding agent in a controlled experiment. Work ONLY inside your git worktree: {WT}
+Do not read, write or run git commands in any other directory under /home/claude/exp/runs/ (other agents are working there in parallel).
+
+1. First run: date +%s.%N > /home/claude/exp/runs/{RUN}/times/{AG}.start
+2. Read /home/claude/exp/TASKS.md and /home/claude/exp/{RULES}. Implement ONLY these tasks: {TASKS}.
+3. For each task: implement, add tests, register the CLI command and the changelog entry per the rules, run `python3 -m pytest -q` from {WT} (all must pass), then commit on your current branch with message "<task-id>: <summary>". One commit per task. Do not merge, rebase or switch branches.
+4. Last, run: date +%s.%N > /home/claude/exp/runs/{RUN}/times/{AG}.end
+Reply with one line only: "{AG} done: <tasks> <pass/fail> <number of tests>".

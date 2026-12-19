@@ -1,0 +1,4 @@
+agent/a1 conflicts=none tests=pass fixes=none
+agent/a2 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (combined imports/commands/changelog from both sides)
+agent/a3 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (combined imports/commands/changelog from both sides)
+agent/a4 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (combined imports/commands/changelog; kept resolve --base arg in main)

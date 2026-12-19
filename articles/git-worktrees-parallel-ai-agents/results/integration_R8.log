@@ -1,0 +1,8 @@
+agent/a1 conflicts=none tests=pass fixes=none
+agent/a2 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (union of both sides' changelog lines, commands, imports)
+agent/a3 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (kept both sides' changelog lines and CLI commands)
+agent/a4 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (kept both sides' changelog lines and CLI commands)
+agent/a5 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (kept both sides' changelog lines and CLI commands)
+agent/a6 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (kept both sides' changelog lines and CLI commands)
+agent/a7 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=re-applied a7's main() change adding the required --base option to the resolve subparser (dropped when taking HEAD's cli.py; 2 resolve CLI tests failed until restored)
+agent/a8 conflicts=CHANGELOG.md,hlskit/cli.py tests=pass fixes=none (kept both sides' changelog lines and CLI commands)

@@ -36,6 +36,7 @@ Folders appear as articles are published:
 | [AI Software Development Cost: Tokens Are the Cheap Part](https://www.forasoft.com/blog/article/ai-software-development-cost) | [`articles/ai-software-development-cost/`](articles/ai-software-development-cost/) |
 | [AI Agent Security: Sandboxing Coding Agents, Tested](https://www.forasoft.com/blog/article/ai-agent-security-sandboxing) | [`articles/ai-agent-security-sandboxing/`](articles/ai-agent-security-sandboxing/) |
 | [Developer Productivity Metrics for AI Coding Agents](https://www.forasoft.com/blog/article/developer-productivity-metrics-ai-agents) | [`articles/developer-productivity-metrics-ai-agents/`](articles/developer-productivity-metrics-ai-agents/) |
+| [Git Worktree for Parallel AI Agents: Commands and Our Test](https://www.forasoft.com/blog/article/git-worktrees-parallel-ai-agents) | [`articles/git-worktrees-parallel-ai-agents/`](articles/git-worktrees-parallel-ai-agents/) |
 
 ## Benchmark
 

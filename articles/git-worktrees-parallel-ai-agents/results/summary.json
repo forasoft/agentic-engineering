@@ -1,0 +1,62 @@
+{
+ "R1": {
+  "agents": 1,
+  "agents_wall_s": 85.3,
+  "integration_s": 4.5,
+  "total_to_merged_s": 89.8,
+  "pairs": 0,
+  "conflicting_pairs": 0,
+  "conflicted_merges": 0,
+  "tokens_agents": 74734,
+  "tokens_integrator": 59611,
+  "tokens_total": 134345
+ },
+ "R4": {
+  "agents": 4,
+  "agents_wall_s": 29.0,
+  "integration_s": 40.8,
+  "total_to_merged_s": 69.8,
+  "pairs": 6,
+  "conflicting_pairs": 6,
+  "conflicted_merges": 3,
+  "tokens_agents": 253231,
+  "tokens_integrator": 73526,
+  "tokens_total": 326757
+ },
+ "R8": {
+  "agents": 8,
+  "agents_wall_s": 23.4,
+  "integration_s": 69.8,
+  "total_to_merged_s": 93.2,
+  "pairs": 28,
+  "conflicting_pairs": 28,
+  "conflicted_merges": 7,
+  "tokens_agents": 499124,
+  "tokens_integrator": 81834,
+  "tokens_total": 580958
+ },
+ "R8c": {
+  "agents": 8,
+  "agents_wall_s": 21.9,
+  "integration_s": 12.0,
+  "total_to_merged_s": 33.9,
+  "pairs": 28,
+  "conflicting_pairs": 0,
+  "conflicted_merges": 0,
+  "tokens_agents": 501753,
+  "tokens_integrator": 62406,
+  "tokens_total": 564159
+ },
+ "meta": {
+  "date": "2026-12-19",
+  "model": "Claude Opus 5.5 (subagents, same model for every role)",
+  "git": "2.43.0",
+  "python": "3 stdlib + pytest 9.1.1",
+  "host": "Linux cloud sandbox, 2 vCPU",
+  "notes": [
+   "R1 and R4 ran concurrently with the R8c integrator",
+   "tokens are subagent_tokens reported by the harness and include ~60k of fixed agent context per agent",
+   "one run per configuration (n=1)"
+  ]
+ }
+}

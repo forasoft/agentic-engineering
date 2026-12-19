@@ -1,0 +1,7 @@
+You are the integrator agent in a controlled experiment. Repository: /home/claude/exp/runs/{RUN}/repo (branch main checked out). Do not touch any other directory.
+1. Run: date +%s.%N > /home/claude/exp/runs/{RUN}/times/integrator.start
+2. Merge these branches into main one at a time, in this order, with `git merge --no-ff <branch>`: {BRANCHES}
+   After each merge, resolve any conflicts so that every feature from both sides is kept, run `python3 -m pytest -q`, and fix anything that fails before moving on. Commit each merge.
+   Append one line per branch to /home/claude/exp/runs/{RUN}/integration.log: "<branch> conflicts=<list of conflicted files or none> tests=<pass/fail after resolution> fixes=<short note or none>".
+3. Finally run `python3 -m pytest -q` and also check that `python3 -m hlskit.cli --help` lists every command. Then run: date +%s.%N > /home/claude/exp/runs/{RUN}/times/integrator.end
+Reply with one line: "integrated: <N> branches, <conflicted merges>, final tests <pass/fail> <count>".

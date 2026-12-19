@@ -1,0 +1,14 @@
+# .github/workflows/ci.yml — required checks must also run on merge_group, or the merge queue waits forever
+name: ci
+on:
+  pull_request:
+  merge_group:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest && python -m pytest -q

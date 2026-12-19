@@ -1,0 +1,65 @@
+{
+ "branches": 8,
+ "pairs": 28,
+ "conflicting_pairs": 28,
+ "conflict_files_in_pairs": {
+  "CHANGELOG.md": 28,
+  "hlskit/cli.py": 28
+ },
+ "sequential_conflicted_merges": 7,
+ "sequential": [
+  {
+   "branch": "agent/a1",
+   "conflict_files": []
+  },
+  {
+   "branch": "agent/a2",
+   "conflict_files": [
+    "CHANGELOG.md",
+    "hlskit/cli.py"
+   ]
+  },
+  {
+   "branch": "agent/a3",
+   "conflict_files": [
+    "CHANGELOG.md",
+    "hlskit/cli.py"
+   ]
+  },
+  {
+   "branch": "agent/a4",
+   "conflict_files": [
+    "CHANGELOG.md",
+    "hlskit/cli.py"
+   ]
+  },
+  {
+   "branch": "agent/a5",
+   "conflict_files": [
+    "CHANGELOG.md",
+    "hlskit/cli.py"
+   ]
+  },
+  {
+   "branch": "agent/a6",
+   "conflict_files": [
+    "CHANGELOG.md",
+    "hlskit/cli.py"
+   ]
+  },
+  {
+   "branch": "agent/a7",
+   "conflict_files": [
+    "CHANGELOG.md",
+    "hlskit/cli.py"
+   ]
+  },
+  {
+   "branch": "agent/a8",
+   "conflict_files": [
+    "CHANGELOG.md",
+    "hlskit/cli.py"
+   ]
+  }
+ ]
+}
