@@ -43,9 +43,11 @@ python3 articles/agentic-ai-vs-ai-agents-vs-assistants/experiment/regrade.py
 | Tool calls | 0 | 33 reported by the harness, 31 logged by the wrapper |
 
 - **No accuracy gain on these tasks.** Both modes passed everything. The tasks have precise specs; the loop had nothing to fix.
-- **Every agent's first `solution.py` was its final one.** Across 8 agent runs, 9 logged commands failed. 2 were the agent's own tooling (running tests with `python3 -I`, which cannot import local files); the rest were failures of tests the agent wrote itself, which it fixed by correcting the tests. None led to a change in the solution.
+- **Every agent's first `solution.py` was its final one.** Across 8 agent runs, 8 of 31 logged commands failed. 2 were the agent's own tooling (running tests with `python3 -I`, which cannot import local files); the rest were failures of tests the agent wrote itself, which it fixed by correcting the tests. None led to a change in the solution.
 - **2 of 8 agents called a tool they had been told not to use** (a no-argument scheduling call that was rejected, and an artifact lookup that returned "not found"). Both harmless here; both are why permissions belong in the harness, not in the prompt. One agent also wrote scratch files to `/tmp`, outside its directory.
 - **Harness hiccup.** In assistant mode, 5 of 8 subagents ended without handing back their answer and returned the unchanged code block after a one-line nudge. Token and time figures are for the first call only.
+
+- **The demo's own lesson.** The first version of `demo()` reported a correct fix as a failure: Python reused a stale bytecode cache because the fixed `calc.py` had the same size and modification second as the broken one. The demo now runs Python with `-B`. An agent reading that output would have chased a bug that didn't exist.
 
 ### Limits
 

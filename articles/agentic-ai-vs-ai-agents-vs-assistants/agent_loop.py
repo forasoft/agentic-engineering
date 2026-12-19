@@ -6,7 +6,7 @@ or {"final": text}. Plug in your provider's tool-calling API; see demo() for a f
 import subprocess
 
 
-def run_shell(cmd: str) -> str:                       # the only tool: a sandboxed shell
+def run_shell(cmd: str) -> str:                       # the only tool: a shell. Run the whole loop inside a container or VM
     p = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=60)
     return f"exit={p.returncode}\n{(p.stdout + p.stderr)[-4000:]}"
 
