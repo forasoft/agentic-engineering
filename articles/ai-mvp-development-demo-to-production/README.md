@@ -56,7 +56,7 @@ iptables -A OUTPUT -p udp -j DROP
 | Participant sends 200 junk offers | 200 open RTCPeerConnections in the victim's tab | socket closed by rate limit after 100; 1 open connection (the real call) |
 | One 50 MB message | accepted; server RSS 99 → 247 MB | rejected (64 KB limit) |
 | Eight 90 MB messages | server peak RSS 1,210 MB | peak 48 MB |
-| 3,000 sockets in one room | server fine (75–89 MB RSS); no room limit | "room is full" after 6 |
+| 3,000 sockets in one room | server fine (about 89 MB RSS, join 1–3 ms); no room limit | "room is full" after 6 |
 
 ### What the agent got right
 
