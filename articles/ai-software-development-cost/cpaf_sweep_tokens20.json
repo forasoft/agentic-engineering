@@ -1,0 +1,132 @@
+[
+ {
+  "p": 0.3,
+  "attempts": 3.333,
+  "returns": 2.333,
+  "tokens": 66.67,
+  "review": 111.11,
+  "rework": 58.33,
+  "total": 236.11,
+  "token_share": 0.282
+ },
+ {
+  "p": 0.35,
+  "attempts": 2.857,
+  "returns": 1.857,
+  "tokens": 57.14,
+  "review": 95.24,
+  "rework": 46.43,
+  "total": 198.81,
+  "token_share": 0.287
+ },
+ {
+  "p": 0.4,
+  "attempts": 2.5,
+  "returns": 1.5,
+  "tokens": 50.0,
+  "review": 83.33,
+  "rework": 37.5,
+  "total": 170.83,
+  "token_share": 0.293
+ },
+ {
+  "p": 0.45,
+  "attempts": 2.222,
+  "returns": 1.222,
+  "tokens": 44.44,
+  "review": 74.07,
+  "rework": 30.56,
+  "total": 149.07,
+  "token_share": 0.298
+ },
+ {
+  "p": 0.5,
+  "attempts": 2.0,
+  "returns": 1.0,
+  "tokens": 40.0,
+  "review": 66.67,
+  "rework": 25.0,
+  "total": 131.67,
+  "token_share": 0.304
+ },
+ {
+  "p": 0.55,
+  "attempts": 1.818,
+  "returns": 0.818,
+  "tokens": 36.36,
+  "review": 60.61,
+  "rework": 20.45,
+  "total": 117.42,
+  "token_share": 0.31
+ },
+ {
+  "p": 0.6,
+  "attempts": 1.667,
+  "returns": 0.667,
+  "tokens": 33.33,
+  "review": 55.56,
+  "rework": 16.67,
+  "total": 105.56,
+  "token_share": 0.316
+ },
+ {
+  "p": 0.65,
+  "attempts": 1.538,
+  "returns": 0.538,
+  "tokens": 30.77,
+  "review": 51.28,
+  "rework": 13.46,
+  "total": 95.51,
+  "token_share": 0.322
+ },
+ {
+  "p": 0.7,
+  "attempts": 1.429,
+  "returns": 0.429,
+  "tokens": 28.57,
+  "review": 47.62,
+  "rework": 10.71,
+  "total": 86.9,
+  "token_share": 0.329
+ },
+ {
+  "p": 0.75,
+  "attempts": 1.333,
+  "returns": 0.333,
+  "tokens": 26.67,
+  "review": 44.44,
+  "rework": 8.33,
+  "total": 79.44,
+  "token_share": 0.336
+ },
+ {
+  "p": 0.8,
+  "attempts": 1.25,
+  "returns": 0.25,
+  "tokens": 25.0,
+  "review": 41.67,
+  "rework": 6.25,
+  "total": 72.92,
+  "token_share": 0.343
+ },
+ {
+  "p": 0.85,
+  "attempts": 1.176,
+  "returns": 0.176,
+  "tokens": 23.53,
+  "review": 39.22,
+  "rework": 4.41,
+  "total": 67.16,
+  "token_share": 0.35
+ },
+ {
+  "p": 0.9,
+  "attempts": 1.111,
+  "returns": 0.111,
+  "tokens": 22.22,
+  "review": 37.04,
+  "rework": 2.78,
+  "total": 62.04,
+  "token_share": 0.358
+ }
+]
