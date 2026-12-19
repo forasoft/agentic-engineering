@@ -1,0 +1,11 @@
+{
+  "task": "T-142",
+  "reviewer_model": "<model, as of date>",
+  "verdict": "RETURN",
+  "issues": [
+    {"id": "R1", "severity": "blocker", "criterion": "AC2",
+     "evidence": "[65534, 65535, 0, 1] returns 65532, spec says 0",
+     "fix_hint": "track extended sequence numbers (RFC 3550 A.1)"}
+  ],
+  "out_of_scope_notes": ["style or robustness ideas go here, not in issues"]
+}

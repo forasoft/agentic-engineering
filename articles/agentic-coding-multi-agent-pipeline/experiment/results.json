@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-19",
+ "environment": "Claude Code subagents in a cloud Linux sandbox; requested models: developer = Haiku tier, reviewer and QA author = Sonnet tier (Claude 5.5 family as of 2026-12-19). One reply per call, no retries except where noted.",
+ "tasks_from": "fs-bench v0.1 (../../fs-bench)",
+ "rows": [
+  {
+   "task": "t10_rtp_sequence_loss",
+   "file": "t10_r2.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t12_fix_segment_lookup",
+   "file": "naive_float.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "FAIL",
+   "acceptance": "FAIL",
+   "review_issue_count": 2,
+   "review_included_beyond_spec_items": true
+  },
+  {
+   "task": "t10_rtp_sequence_loss",
+   "file": "no_wrap.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "FAIL",
+   "acceptance": "FAIL",
+   "review_issue_count": 3,
+   "review_included_beyond_spec_items": false
+  },
+  {
+   "task": "t04_hls_master_playlist",
+   "file": "t04_r2.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t03_turn_relay_config",
+   "file": "no_relay.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "FAIL",
+   "acceptance": "FAIL",
+   "review_issue_count": 4,
+   "review_included_beyond_spec_items": true
+  },
+  {
+   "task": "t08_onvif_motion_event",
+   "file": "fixed_prefix.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "FAIL",
+   "acceptance": "FAIL",
+   "review_issue_count": 5,
+   "review_included_beyond_spec_items": true
+  },
+  {
+   "task": "t04_hls_master_playlist",
+   "file": "t04_r3.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t04_hls_master_playlist",
+   "file": "t04_r1.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t01_sdp_codecs",
+   "file": "global_rtpmap.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "CRASH",
+   "acceptance": "FAIL",
+   "review_issue_count": 4,
+   "review_included_beyond_spec_items": true
+  },
+  {
+   "task": "t10_rtp_sequence_loss",
+   "file": "t10_r3.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t02_webrtc_interval_quality",
+   "file": "no_clamp.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "FAIL",
+   "acceptance": "FAIL",
+   "review_issue_count": 2,
+   "review_included_beyond_spec_items": false
+  },
+  {
+   "task": "t12_fix_segment_lookup",
+   "file": "original_bug.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "FAIL",
+   "acceptance": "FAIL",
+   "review_issue_count": 7,
+   "review_included_beyond_spec_items": false
+  },
+  {
+   "task": "t08_onvif_motion_event",
+   "file": "string_prefix.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "CRASH",
+   "acceptance": "FAIL",
+   "review_issue_count": 7,
+   "review_included_beyond_spec_items": true
+  },
+  {
+   "task": "t12_fix_segment_lookup",
+   "file": "t12_r1.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t05_hls_media_validate",
+   "file": "truncate.py",
+   "kind": "seeded_bug",
+   "review": "RETURN",
+   "qa": "FAIL",
+   "acceptance": "FAIL",
+   "review_issue_count": 4,
+   "review_included_beyond_spec_items": true
+  },
+  {
+   "task": "t10_rtp_sequence_loss",
+   "file": "t10_r1.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t12_fix_segment_lookup",
+   "file": "t12_r2.py",
+   "kind": "dev_output_correct",
+   "review": "APPROVE",
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t01_sdp_codecs",
+   "file": "t01_sdp_codecs.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t02_webrtc_interval_quality",
+   "file": "t02_webrtc_interval_quality.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t03_turn_relay_config",
+   "file": "t03_turn_relay_config.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t04_hls_master_playlist",
+   "file": "t04_hls_master_playlist.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "FAIL",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t05_hls_media_validate",
+   "file": "t05_hls_media_validate.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t08_onvif_motion_event",
+   "file": "t08_onvif_motion_event.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t10_rtp_sequence_loss",
+   "file": "t10_rtp_sequence_loss.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "PASS",
+   "acceptance": "PASS"
+  },
+  {
+   "task": "t12_fix_segment_lookup",
+   "file": "t12_fix_segment_lookup.py",
+   "kind": "reference",
+   "review": null,
+   "qa": "PASS",
+   "acceptance": "PASS"
+  }
+ ]
+}

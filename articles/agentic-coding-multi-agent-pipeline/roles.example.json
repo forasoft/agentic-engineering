@@ -1,0 +1,8 @@
+{
+  "_comment": "One entry per role. Each command reads a JSON request on stdin and prints a JSON reply. Models are examples as of 2026-12-19; they change every few weeks.",
+  "analyst":             {"command": "your-agent-cli --role analyst --model <strong-model>",      "timeout": 900},
+  "requirements_tester": {"command": "your-agent-cli --role req-tester --model <strong-model>",   "timeout": 900},
+  "qa_author":           {"command": "your-agent-cli --role qa --model <mid-model>",              "timeout": 900},
+  "developer":           {"command": "your-agent-cli --role developer --model <cheap-fast-model>", "timeout": 3600},
+  "reviewer":            {"command": "your-agent-cli --role reviewer --model <different-vendor-or-stronger-model>", "timeout": 900}
+}

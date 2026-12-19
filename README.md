@@ -29,6 +29,7 @@ Folders appear as articles are published:
 |---|---|
 | [Agentic Software Development: How We Ship with AI Agents](https://www.forasoft.com/blog/article/agentic-software-development-fora-soft) | [`articles/agentic-software-development-fora-soft/`](articles/agentic-software-development-fora-soft/) |
 | [MCP vs API: When AI Agents Need MCP (We Measured It)](https://www.forasoft.com/blog/article/mcp-vs-api) | [`articles/mcp-vs-api/`](articles/mcp-vs-api/) |
+| [Agentic Coding at Team Scale: A Multi-Agent Pipeline](https://www.forasoft.com/blog/article/agentic-coding-multi-agent-pipeline) | [`articles/agentic-coding-multi-agent-pipeline/`](articles/agentic-coding-multi-agent-pipeline/) |
 
 ## Benchmark
 

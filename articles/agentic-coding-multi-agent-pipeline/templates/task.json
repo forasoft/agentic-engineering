@@ -1,0 +1,17 @@
+{
+  "id": "T-142",
+  "title": "Count lost RTP packets across sequence wraparound",
+  "spec": "specs/T-142.md",
+  "depends_on": ["T-139"],
+  "owner_role": "developer",
+  "escalate_to": "senior_developer",
+  "human_owner": "<engineer name>",
+  "files_allowed": ["media/stats/*.py", "tests/media/stats/*"],
+  "definition_of_done": [
+    "all acceptance-criteria tests pass in a clean container",
+    "reviewer verdict APPROVE",
+    "no new lint or type errors",
+    "loop counters below caps (review 3, tests 3)"
+  ],
+  "loops": {"review_returns": 0, "test_returns": 0}
+}
