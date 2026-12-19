@@ -1,0 +1,12 @@
+{
+  "source": "Fora Soft agent pipeline (Multica), one internal project, task history as of 2026-12-18",
+  "tasks_reaching_review_or_testing": 205,
+  "first_pass_no_return": {"n": 110, "pct": 53.7},
+  "returned_at_least_once": {"n": 95, "pct": 46.3},
+  "returned_from_review": {"n": 61, "of": 205, "pct": 29.8, "returns": 80},
+  "returned_from_testing": {"n": 59, "of": 204, "pct": 28.9, "returns": 89},
+  "returns_total": 169,
+  "returns_per_task": 0.82,
+  "checks_ending_in_return_pct": 25.3,
+  "caveat": "Returns include code errors, failed checks, integration conflicts and service returns; reasons were not labelled."
+}

@@ -1,0 +1,40 @@
+{
+  "refresh_runs": {
+    "total": 1030,
+    "done": 1020,
+    "fail": 10,
+    "done_pct": 99.0,
+    "period": [
+      "2026-10-08",
+      "2026-12-19"
+    ],
+    "distinct_failed_pages": 5
+  },
+  "figure_runs": {
+    "total": 411,
+    "done": 402,
+    "fail": 9,
+    "done_pct": 97.8
+  },
+  "outcome_latest_per_page": {
+    "readings": 935,
+    "pages": 678,
+    "up": {
+      "n": 315,
+      "pct": 46.5
+    },
+    "down": {
+      "n": 296,
+      "pct": 43.7
+    },
+    "flat": {
+      "n": 67,
+      "pct": 9.9
+    },
+    "needs_more_data": {
+      "n": 621,
+      "pct": 91.6
+    },
+    "median_days_after_refresh": 30.0
+  }
+}

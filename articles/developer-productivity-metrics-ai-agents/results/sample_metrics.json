@@ -1,0 +1,36 @@
+{
+  "tasks": 12,
+  "tasks_checked": 12,
+  "tasks_accepted": 12,
+  "1_lead_time_hours": {
+    "median": 9.5,
+    "p85": 17.0
+  },
+  "2_cost_per_accepted_task_usd": 33.84,
+  "3_first_pass_acceptance_pct": 41.7,
+  "4_rework": {
+    "tasks_with_return_pct": 58.3,
+    "returns_per_task": 0.92,
+    "checks_ending_in_return_pct": 31.4,
+    "returns_by_stage": {
+      "review": 6,
+      "test": 5
+    },
+    "return_rate_by_stage_pct": {
+      "review": 33.3,
+      "test": 29.4
+    },
+    "returns_by_reason": {
+      "spec_misread": 4,
+      "infra_flake": 2,
+      "missed_edge_case": 2,
+      "code_bug": 2,
+      "merge_conflict": 1
+    }
+  },
+  "5_defect_escape_pct": 8.3,
+  "6_change_failure_rate_pct": 10.0,
+  "7_human_minutes_per_accepted_task": 28.8,
+  "8_throughput_accepted_per_week": 12.0,
+  "unlabelled_returns_pct": 0.0
+}
