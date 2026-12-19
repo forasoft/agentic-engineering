@@ -1,0 +1,52 @@
+{
+ "company_status": 201,
+ "agents": 8,
+ "checkout_attempts": 200,
+ "winners_per_issue": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "status_codes": {
+  "200": 25,
+  "409": 175
+ },
+ "budget_set": 200,
+ "cost_event": [
+  201,
+  "{'id': '2e67fc11-34bc-4c34-9354-9360c44d8c11', 'companyId': '5e0d6abb-c9c4-4474-8d34-788323427fda', 'agentId': '0cb44572-2093-4f61-b75f-2f3da8c324e5', 'usageKind': 'agent', 'responsibleUserId': None, "
+ ],
+ "agent_after_overspend": {
+  "status": "paused",
+  "pauseReason": "company_paused",
+  "spentMonthlyCents": 120,
+  "budgetMonthlyCents": 100
+ },
+ "checkout_after_overspend": [
+  200,
+  "{'id': '525fd92f-9608-4b70-b8ef-ea46964b714f', 'companyId': '5e0d6abb-c9c4-4474-8d34-788323427fda', 'conversationAgentId': None, 'conversationUserId': None, 'conversationState': None, 'conversationSessionGeneration': 0, 'conversationBoundaryCommentId': None, 'projectId': None, 'channelId': None, 'pr"
+ ],
+ "budget_overview": "{'companyId': '5e0d6abb-c9c4-4474-8d34-788323427fda', 'policies': [{'policyId': 'b5ff11e0-46d4-44cf-9b2f-ee376a0a5ab5', 'companyId': '5e0d6abb-c9c4-4474-8d34-788323427fda', 'scopeType': 'company', 'scopeId': '5e0d6abb-c9c4-4474-8d34-788323427fda', 'scopeName': 'probe-1797688362', 'metric': 'billed_cents', 'windowKind': 'calendar_month_utc', 'amount': 100000, 'observedAmount': 120, 'observedAmountExact': '120.0000000', 'reservationCents': '0.0000000', 'unpricedEventCount': 2, 'pendingRunCount': 0, 'unpricedUsageBlocked': True, 'unpricedUsagePolicy': 'block', 'remainingAmount': 99880, 'utilizati"
+}

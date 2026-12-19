@@ -1,0 +1,122 @@
+[
+ {
+  "mode": "naive",
+  "seed": 1,
+  "runs": 139,
+  "unique_tasks_run": 84,
+  "duplicate_runs": 55,
+  "spent": 156.22,
+  "cap": 150.0,
+  "overrun": 6.22,
+  "skipped_for_budget": 150,
+  "seconds": 2.19
+ },
+ {
+  "mode": "naive",
+  "seed": 2,
+  "runs": 128,
+  "unique_tasks_run": 75,
+  "duplicate_runs": 53,
+  "spent": 155.28,
+  "cap": 150.0,
+  "overrun": 5.28,
+  "skipped_for_budget": 176,
+  "seconds": 2.15
+ },
+ {
+  "mode": "naive",
+  "seed": 3,
+  "runs": 135,
+  "unique_tasks_run": 87,
+  "duplicate_runs": 48,
+  "spent": 155.42,
+  "cap": 150.0,
+  "overrun": 5.42,
+  "skipped_for_budget": 153,
+  "seconds": 2.24
+ },
+ {
+  "mode": "naive",
+  "seed": 4,
+  "runs": 138,
+  "unique_tasks_run": 82,
+  "duplicate_runs": 56,
+  "spent": 154.36,
+  "cap": 150.0,
+  "overrun": 4.36,
+  "skipped_for_budget": 204,
+  "seconds": 1.64
+ },
+ {
+  "mode": "naive",
+  "seed": 5,
+  "runs": 127,
+  "unique_tasks_run": 67,
+  "duplicate_runs": 60,
+  "spent": 154.15,
+  "cap": 150.0,
+  "overrun": 4.15,
+  "skipped_for_budget": 213,
+  "seconds": 1.6
+ },
+ {
+  "mode": "atomic",
+  "seed": 1,
+  "runs": 123,
+  "unique_tasks_run": 123,
+  "duplicate_runs": 0,
+  "spent": 147.32,
+  "cap": 150.0,
+  "overrun": 0,
+  "skipped_for_budget": 77,
+  "seconds": 0.77
+ },
+ {
+  "mode": "atomic",
+  "seed": 2,
+  "runs": 124,
+  "unique_tasks_run": 124,
+  "duplicate_runs": 0,
+  "spent": 149.26,
+  "cap": 150.0,
+  "overrun": 0,
+  "skipped_for_budget": 76,
+  "seconds": 0.46
+ },
+ {
+  "mode": "atomic",
+  "seed": 3,
+  "runs": 126,
+  "unique_tasks_run": 126,
+  "duplicate_runs": 0,
+  "spent": 148.92,
+  "cap": 150.0,
+  "overrun": 0,
+  "skipped_for_budget": 74,
+  "seconds": 0.45
+ },
+ {
+  "mode": "atomic",
+  "seed": 4,
+  "runs": 120,
+  "unique_tasks_run": 120,
+  "duplicate_runs": 0,
+  "spent": 146.99,
+  "cap": 150.0,
+  "overrun": 0,
+  "skipped_for_budget": 80,
+  "seconds": 0.43
+ },
+ {
+  "mode": "atomic",
+  "seed": 5,
+  "runs": 123,
+  "unique_tasks_run": 123,
+  "duplicate_runs": 0,
+  "spent": 146.82,
+  "cap": 150.0,
+  "overrun": 0,
+  "skipped_for_budget": 77,
+  "seconds": 0.46
+ }
+]
