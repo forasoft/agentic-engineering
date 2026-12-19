@@ -34,6 +34,7 @@ Folders appear as articles are published:
 | [AI MVP Development: A Demo in Hours, Production Takes Work](https://www.forasoft.com/blog/article/ai-mvp-development-demo-to-production) | [`articles/ai-mvp-development-demo-to-production/`](articles/ai-mvp-development-demo-to-production/) |
 | [AI Agent Orchestration: Multica vs Paperclip vs LangGraph](https://www.forasoft.com/blog/article/ai-agent-orchestration-multica-paperclip) | [`articles/ai-agent-orchestration-multica-paperclip/`](articles/ai-agent-orchestration-multica-paperclip/) |
 | [AI Software Development Cost: Tokens Are the Cheap Part](https://www.forasoft.com/blog/article/ai-software-development-cost) | [`articles/ai-software-development-cost/`](articles/ai-software-development-cost/) |
+| [AI Agent Security: Sandboxing Coding Agents, Tested](https://www.forasoft.com/blog/article/ai-agent-security-sandboxing) | [`articles/ai-agent-security-sandboxing/`](articles/ai-agent-security-sandboxing/) |
 
 ## Benchmark
 

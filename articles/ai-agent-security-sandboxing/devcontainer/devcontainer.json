@@ -1,0 +1,19 @@
+{
+  "name": "agent-sandbox",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "remoteUser": "vscode",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace",
+  "mounts": [
+    "source=${localWorkspaceFolder}/.github,target=/workspace/.github,type=bind,readonly"
+  ],
+  "runArgs": [
+    "--network=agent-net",
+    "--cap-drop=ALL",
+    "--security-opt=no-new-privileges",
+    "--pids-limit=256",
+    "--memory=4g"
+  ],
+  "containerEnv": {},
+  "postStartCommand": "git config --global credential.helper ''"
+}
