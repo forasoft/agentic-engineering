@@ -1,0 +1,162 @@
+[
+ {
+  "task": "t05_hls_media_validate",
+  "run": 1,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 57474,
+  "tool_calls": 0,
+  "seconds": 19.1
+ },
+ {
+  "task": "t05_hls_media_validate",
+  "run": 1,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 65127,
+  "tool_calls": 5,
+  "seconds": 25.7
+ },
+ {
+  "task": "t05_hls_media_validate",
+  "run": 2,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 56232,
+  "tool_calls": 0,
+  "seconds": 15.5
+ },
+ {
+  "task": "t05_hls_media_validate",
+  "run": 2,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 64316,
+  "tool_calls": 4,
+  "seconds": 23.9
+ },
+ {
+  "task": "t09_archive_rotation",
+  "run": 1,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 54991,
+  "tool_calls": 0,
+  "seconds": 13.4
+ },
+ {
+  "task": "t09_archive_rotation",
+  "run": 1,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 62636,
+  "tool_calls": 4,
+  "seconds": 18.0
+ },
+ {
+  "task": "t09_archive_rotation",
+  "run": 2,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 54068,
+  "tool_calls": 0,
+  "seconds": 8.2
+ },
+ {
+  "task": "t09_archive_rotation",
+  "run": 2,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 62514,
+  "tool_calls": 3,
+  "seconds": 16.3
+ },
+ {
+  "task": "t10_rtp_sequence_loss",
+  "run": 1,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 57340,
+  "tool_calls": 0,
+  "seconds": 23.8
+ },
+ {
+  "task": "t10_rtp_sequence_loss",
+  "run": 1,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 75169,
+  "tool_calls": 6,
+  "seconds": 66.5
+ },
+ {
+  "task": "t10_rtp_sequence_loss",
+  "run": 2,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 56467,
+  "tool_calls": 0,
+  "seconds": 18.9
+ },
+ {
+  "task": "t10_rtp_sequence_loss",
+  "run": 2,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 69173,
+  "tool_calls": 4,
+  "seconds": 42.5
+ },
+ {
+  "task": "t12_fix_segment_lookup",
+  "run": 1,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 54753,
+  "tool_calls": 0,
+  "seconds": 12.9
+ },
+ {
+  "task": "t12_fix_segment_lookup",
+  "run": 1,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 63569,
+  "tool_calls": 3,
+  "seconds": 18.2
+ },
+ {
+  "task": "t12_fix_segment_lookup",
+  "run": 2,
+  "mode": "assistant",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 54858,
+  "tool_calls": 0,
+  "seconds": 13.0
+ },
+ {
+  "task": "t12_fix_segment_lookup",
+  "run": 2,
+  "mode": "agent",
+  "passed": true,
+  "checker": "PASS",
+  "tokens": 63154,
+  "tool_calls": 4,
+  "seconds": 17.8
+ }
+]
