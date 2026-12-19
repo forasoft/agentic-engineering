@@ -1,0 +1,27 @@
+# Simplified description of our agent roles, models and human gates.
+# Illustrative: this is how we write roles down for the team, not a Multica file format.
+# Models are an example as of 2026-12-19. They change every few weeks; we set them per project.
+roles:
+  analyst:      {owner: business-analyst, does: analyse requirements}
+  req_tester:   {owner: business-analyst, does: check requirements before anyone codes}
+  architect:    {owner: tech-lead, model: claude-fable-5-2, scope: one feature, called_when: developer is stuck}
+  developer:    {owner: developer, model: deepseek-v4.1-flash, via: multica -> opencode -> ollama cloud}
+  senior_dev:   {owner: developer}
+  reviewer:     {owner: tech-lead, model: claude-opus-5-5}   # a different model from the writer
+  tester:       {owner: qa-engineer, env: fresh container built from scratch}
+  security:     {owner: qa-engineer, model: local abliterated model + regular models}
+  night_suite:  {runs: [regression, load, security], schedule: nightly, reports_to: [agent, manager]}
+  pm_assistant: {owner: project-manager, does: drafts emails, collects data, flags blockers}
+flow:           # any problem goes back to the agent that owns the fix, then through the pipeline again
+  - analyst -> req_tester -> human approves requirements
+  - developer -> reviewer -> tester -> human approves code
+  - demo stand: regression, security, load, stress -> human approves the result
+human_only:     # agents can prepare these, never decide them
+  - roadmap and planning
+  - architecture of the whole application
+  - priorities: what to build and in what order
+  - code acceptance
+  - acceptance of the final tested result
+escalate:
+  on: [question the agent cannot settle, ambiguous requirement]
+  to: owner     # the agent stops, flags it and waits for its human owner

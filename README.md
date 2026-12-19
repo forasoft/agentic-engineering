@@ -25,7 +25,9 @@ Folders appear as articles are published:
 
 ## Articles
 
-No articles published yet. This list will grow with the series.
+| Article | Folder |
+|---|---|
+| [Agentic Software Development: How We Ship with AI Agents](https://www.forasoft.com/blog/article/agentic-software-development-fora-soft) | [`articles/agentic-software-development-fora-soft/`](articles/agentic-software-development-fora-soft/) |
 
 ## Benchmark
 
