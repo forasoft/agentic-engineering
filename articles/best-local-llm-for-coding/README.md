@@ -1,6 +1,6 @@
-# Best Local LLM for Coding: We Tested 8 Models on a Mac
+# Best Local LLM for Coding (2026): 8 Models Tested
 
-Material for the article [Best Local LLM for Coding: We Tested 8 Models on a Mac](https://www.forasoft.com/blog/article/best-local-llm-for-coding) (Fora Soft blog, series *Beyond Vibe Coding: AI-Native Software Engineering*).
+Material for the article [Best Local LLM for Coding (2026): 8 Models Tested](https://www.forasoft.com/blog/article/best-local-llm-for-coding) (Fora Soft blog, series *Beyond Vibe Coding: AI-Native Software Engineering*).
 
 **Checked:** 2026-12-20 · measurements ran 2026-12-18 · next re-check ≤ 2027-03-20.
 
@@ -8,7 +8,7 @@ Material for the article [Best Local LLM for Coding: We Tested 8 Models on a Mac
 
 | File | What it is |
 |---|---|
-| `analyze.py` | Computes the derived metrics used in the article from FS-Bench raw results: seconds of model time per passing solution, timeouts, median output and reasoning length, and the memory-bandwidth ceiling for generation speed next to the measured speed |
+| `analyze.py` | Computes the derived metrics used in the article from FS-Bench raw results: seconds of model time per passing solution (each timeout charged the 1,200 s limit), timeouts, median output and reasoning length, and the memory-bandwidth ceiling for generation speed next to the measured speed |
 | `derived.csv` | Output of `analyze.py` for the run used in the article |
 
 The benchmark itself (tasks, checkers, runner, raw results) lives in [`fs-bench/`](../../fs-bench/). The run used here is [`fs-bench/results/20261218-1548-clean/`](../../fs-bench/results/20261218-1548-clean/): 8 models, 12 code tasks + 8 tool-calling scenarios, 3 runs each, 480 requests.
