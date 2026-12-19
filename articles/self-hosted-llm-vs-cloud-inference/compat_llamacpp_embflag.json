@@ -1,0 +1,91 @@
+{
+ "base_url": "http://127.0.0.1:8080/v1",
+ "model": "qwen2.5-1.5b-instruct",
+ "date": "2026-12-19",
+ "results": [
+  {
+   "check": "chat.completions basic",
+   "status": "PASS",
+   "note": "content='OK.', usage=35",
+   "seconds": 0.5
+  },
+  {
+   "check": "max_completion_tokens",
+   "status": "PASS",
+   "note": "completion_tokens=5 (limit 5)",
+   "seconds": 0.57
+  },
+  {
+   "check": "streaming",
+   "status": "PASS",
+   "note": "32 chunks",
+   "seconds": 2.44
+  },
+  {
+   "check": "stream_options.include_usage",
+   "status": "PASS",
+   "note": "usage=68",
+   "seconds": 1.64
+  },
+  {
+   "check": "tools (function calling)",
+   "status": "PASS",
+   "note": "get_stream_bitrate({'stream_id': 'cam-17'})",
+   "seconds": 3.45
+  },
+  {
+   "check": "tool_choice=required",
+   "status": "PASS",
+   "note": "tool_calls=1",
+   "seconds": 15.56
+  },
+  {
+   "check": "response_format json_schema strict",
+   "status": "PASS",
+   "note": "{\"height\": 480, \"bitrate_kbps\": 500, \"codec\": \"av1\"}",
+   "seconds": 3.08
+  },
+  {
+   "check": "response_format json_object",
+   "status": "PASS",
+   "note": "{\n  \"rendition\": {\n    \"height\": \"480\",\n    \"bitrate\": \"1200\",\n    \"codec\": \"avc",
+   "seconds": 3.74
+  },
+  {
+   "check": "logprobs + top_logprobs",
+   "status": "PASS",
+   "note": "tokens with logprobs=5",
+   "seconds": 0.47
+  },
+  {
+   "check": "n=2",
+   "status": "ERROR",
+   "note": "BadRequestError: Error code: 400 - Field 'n': Value must be between 1 <= value <= 1, but got 2",
+   "seconds": 0.0
+  },
+  {
+   "check": "seed reproducibility",
+   "status": "PASS",
+   "note": "identical",
+   "seconds": 3.31
+  },
+  {
+   "check": "models.list",
+   "status": "PASS",
+   "note": "['qwen2.5-1.5b-instruct-q4_k_m.gguf']",
+   "seconds": 0.01
+  },
+  {
+   "check": "embeddings",
+   "status": "ERROR",
+   "note": "BadRequestError: Error code: 400 - Pooling type 'none' is not OAI compatible. Please use a different pooling type",
+   "seconds": 0.01
+  },
+  {
+   "check": "Responses API",
+   "status": "PASS",
+   "note": "output_text='OK.'",
+   "seconds": 0.48
+  }
+ ]
+}

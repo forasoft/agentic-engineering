@@ -38,6 +38,7 @@ Folders appear as articles are published:
 | [Developer Productivity Metrics for AI Coding Agents](https://www.forasoft.com/blog/article/developer-productivity-metrics-ai-agents) | [`articles/developer-productivity-metrics-ai-agents/`](articles/developer-productivity-metrics-ai-agents/) |
 | [Git Worktree for Parallel AI Agents: Commands and Our Test](https://www.forasoft.com/blog/article/git-worktrees-parallel-ai-agents) | [`articles/git-worktrees-parallel-ai-agents/`](articles/git-worktrees-parallel-ai-agents/) |
 | [Claude Code Skills for Engineering Teams: What We Measured](https://www.forasoft.com/blog/article/claude-code-skills-engineering-teams) | [`articles/claude-code-skills-engineering-teams/`](articles/claude-code-skills-engineering-teams/) |
+| [Self-Hosted LLM vs Cloud Inference: Cost, Privacy, Hybrid](https://www.forasoft.com/blog/article/self-hosted-llm-vs-cloud-inference) | [`articles/self-hosted-llm-vs-cloud-inference/`](articles/self-hosted-llm-vs-cloud-inference/) |
 
 ## Benchmark
 
