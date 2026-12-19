@@ -50,6 +50,7 @@ Each run copies the fixture into `lab/`, starts a collector and a mirror contain
 
 - `devcontainer/devcontainer.json` — devcontainer version of config C (attach an internal network `agent-net` whose only reachable host is your mirror or allowlisting proxy).
 - `devcontainer/hardened-docker-run.sh` — the docker flags used for config C, plus read-only `.git/hooks`, `.git/config`, `.vscode`, `.claude` mounts added after the test (not exercised by it).
+- Bind mounts need the source paths to exist: create empty `.vscode` and `.claude` folders first.
 - Not modelled: VS Code Dev Containers forward git credentials and the SSH agent by default; turn that off on the host.
 - `checklist.md` — 15 controls before agents run unattended.
 
