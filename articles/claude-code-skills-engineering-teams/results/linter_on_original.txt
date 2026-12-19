@@ -1,0 +1,9 @@
+HLS-01 | ERROR | -g 50 does not divide segment length 4.0s x 30fps = 120 frames; segments will start mid-GOP and drift
+HLS-02 | ERROR | scene-cut detection is on (no -sc_threshold 0); extra keyframes differ per rendition and break aligned switching
+HLS-03 | ERROR | bitrate ladder is inverted: a larger resolution gets a lower bitrate than a smaller one: v3o=5000k, v2o=2800k, v1o=800k
+HLS-04 | WARN | 3 video renditions but 0 -maxrate/-bufsize caps; peaks can exceed the BANDWIDTH a player plans for
+HLS-05 | ERROR | audio renditions use different sample rates ['44100', '48000']; switching variants causes clicks or resampler errors
+HLS-06 | ERROR | -var_stream_map references a:2 but only 2 a-streams are mapped; ffmpeg will refuse to run
+HLS-07 | ERROR | -hls_segment_filename has no %v; all variants write the same segment names and overwrite each other
+HLS-08 | ERROR | no -master_pl_name; players get per-variant playlists but no multivariant (master) playlist to start from
+HLS-09 | INFO | consider -hls_flags independent_segments once every segment starts with a keyframe

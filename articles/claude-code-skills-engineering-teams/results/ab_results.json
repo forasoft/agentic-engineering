@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-19",
+ "model": "Claude Opus 5.5 (subagents, general-purpose, fresh context each)",
+ "ffmpeg": "6.1.1",
+ "task": "review + fix package_hls.sh with 8 seeded defects",
+ "runs": {
+  "C0_1": {
+   "tokens": 67545,
+   "tool_uses": 8,
+   "sec": 171.6,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true
+  },
+  "C0_2": {
+   "tokens": 74227,
+   "tool_uses": 13,
+   "sec": 229.4,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true
+  },
+  "C0_3": {
+   "tokens": 72419,
+   "tool_uses": 12,
+   "sec": 175.9,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true
+  },
+  "C1_1": {
+   "tokens": 65809,
+   "tool_uses": 5,
+   "sec": 103.4,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": false,
+   "restructured_audio_agroup": true
+  },
+  "C1_2": {
+   "tokens": 72069,
+   "tool_uses": 10,
+   "sec": 198.5,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true,
+   "restructured_audio_agroup": true
+  },
+  "C1_3": {
+   "tokens": 66913,
+   "tool_uses": 6,
+   "sec": 102.3,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true,
+   "restructured_audio_agroup": true
+  },
+  "C2_1": {
+   "tokens": 73406,
+   "tool_uses": 9,
+   "sec": 178.1,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true,
+   "ran_linter": true
+  },
+  "C2_2": {
+   "tokens": 73359,
+   "tool_uses": 14,
+   "sec": 182.8,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true,
+   "ran_linter": true
+  },
+  "C2_3": {
+   "tokens": 71251,
+   "tool_uses": 9,
+   "sec": 131.7,
+   "seeded_found": 8,
+   "found_ar_specifier_bug": true,
+   "ran_linter": true
+  }
+ },
+ "output_checks": "8/8 for all 9 fixed scripts (score.py, results_score.jsonl)",
+ "linter_on_fixed_scripts": "false positive HLS-02 on C0_1 (command built as bash array) and C0_2 (sc_threshold after variable expansion line); crash on C2_1 ($GOP variable) - linter only parses static one-line commands",
+ "C0_mean": {
+  "tokens": 71397,
+  "tool_uses": 11,
+  "sec": 192.3
+ },
+ "C1_mean": {
+  "tokens": 68264,
+  "tool_uses": 7,
+  "sec": 134.7
+ },
+ "C2_mean": {
+  "tokens": 72672,
+  "tool_uses": 10.7,
+  "sec": 164.2
+ }
+}

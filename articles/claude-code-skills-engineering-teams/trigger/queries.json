@@ -1,0 +1,22 @@
+[
+ {"id":1,"q":"Our ffmpeg HLS job dies with 'Unable to map stream at a:2'. Can you look at the script?","expect":"ffmpeg-hls-review"},
+ {"id":2,"q":"Write me an ffmpeg command that turns a 4K master into a 4-rung HLS ladder.","expect":"ffmpeg-hls-review"},
+ {"id":3,"q":"Players stall for a second every time they switch from 720p to 1080p on our VOD streams. Packaging is done with ffmpeg.","expect":"ffmpeg-hls-review"},
+ {"id":4,"q":"Is -hls_time 6 with -g 48 at 24 fps OK?","expect":"ffmpeg-hls-review"},
+ {"id":5,"q":"Why doesn't ffmpeg write a master.m3u8 for my three variants?","expect":"ffmpeg-hls-review"},
+ {"id":6,"q":"Review this var_stream_map before I push it: v:0,a:0 v:1,a:0 v:2,a:0","expect":"ffmpeg-hls-review"},
+ {"id":7,"q":"Safari plays our m3u8 but the bitrate ladder looks upside down in the master playlist. Here's the packaging script.","expect":"ffmpeg-hls-review"},
+ {"id":8,"q":"Segments from different renditions overwrite each other in the output folder. ffmpeg, hls muxer.","expect":"ffmpeg-hls-review"},
+ {"id":9,"q":"We need adaptive bitrate packaging for our course videos, ffmpeg only, no cloud service. Draft the script.","expect":"ffmpeg-hls-review"},
+ {"id":10,"q":"Check our transcoding script for the VOD library: it makes .ts segments and playlists for 1080p/720p/360p.","expect":"ffmpeg-hls-review"},
+ {"id":11,"q":"Cut the first 30 seconds off intro.mp4 without re-encoding.","expect":"video-edit"},
+ {"id":12,"q":"Our WebRTC calls freeze for a few seconds; here's a webrtc-internals dump.","expect":"webrtc-stats-triage"},
+ {"id":13,"q":"Package this file as MPEG-DASH only with Shaka Packager, no HLS.","expect":"none"},
+ {"id":14,"q":"Summarise what we shipped in sprint 42 for the customer newsletter.","expect":"release-notes"},
+ {"id":15,"q":"How do I install ffmpeg with libfdk_aac on macOS?","expect":"none"},
+ {"id":16,"q":"Normalize the loudness of our podcast episodes to -16 LUFS.","expect":"audio-loudness"},
+ {"id":17,"q":"Make a GIF from seconds 10 to 14 of demo.mov.","expect":"video-edit"},
+ {"id":18,"q":"Set up an RTMP ingest server for OBS streams.","expect":"none"},
+ {"id":19,"q":"Explain what a GOP is to a product manager in two sentences.","expect":"none"},
+ {"id":20,"q":"Our LL-HLS live stream from the media server has 8 s latency; the encoder is a hardware box, not ffmpeg.","expect":"none"}
+]

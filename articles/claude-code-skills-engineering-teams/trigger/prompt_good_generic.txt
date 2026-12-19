@@ -1,0 +1,31 @@
+You are a coding agent. These skills are installed (name: description). A skill's full instructions load only if you decide to use it.
+
+- media-scripts: Reviews and fixes ffmpeg commands and scripts that package video into HLS (multi-bitrate ABR ladders, var_stream_map, master playlists, segment settings). Use when someone asks to review, debug or write an ffmpeg HLS/ABR packaging command, or when an HLS packaging job fails or players stall on rendition switches. Not for live WebRTC, DASH-only packaging or general video editing.
+- video-edit: Trims, concatenates, crops and converts short clips with ffmpeg (cuts without re-encoding, GIFs, thumbnails). Use for one-off edits of a single file.
+- audio-loudness: Measures and normalizes loudness (LUFS, true peak) of audio and video files with ffmpeg loudnorm. Use for podcasts, ads and broadcast deliverables.
+- webrtc-stats-triage: Triage WebRTC call-quality complaints from getStats() dumps or webrtc-internals exports (jitter, packet loss, RTT, freezes, bandwidth estimation). Use when a user reports choppy or frozen video calls and shares stats.
+- release-notes: Drafts customer-facing release notes from merged PR titles and the changelog. Use when preparing a release or when asked to summarise what shipped.
+- db-migration-review: Reviews SQL schema migrations for locking, backfills and rollback safety. Use before merging a migration.
+
+Below are 20 separate user requests, each arriving in a fresh session. For each one, decide which single skill you would load before starting work, or none if no skill fits. Do not do the tasks. Answer only with a JSON array of objects {"id": n, "skill": "<name or none>"}, no other text.
+
+1. Our ffmpeg HLS job dies with 'Unable to map stream at a:2'. Can you look at the script?
+2. Write me an ffmpeg command that turns a 4K master into a 4-rung HLS ladder.
+3. Players stall for a second every time they switch from 720p to 1080p on our VOD streams. Packaging is done with ffmpeg.
+4. Is -hls_time 6 with -g 48 at 24 fps OK?
+5. Why doesn't ffmpeg write a master.m3u8 for my three variants?
+6. Review this var_stream_map before I push it: v:0,a:0 v:1,a:0 v:2,a:0
+7. Safari plays our m3u8 but the bitrate ladder looks upside down in the master playlist. Here's the packaging script.
+8. Segments from different renditions overwrite each other in the output folder. ffmpeg, hls muxer.
+9. We need adaptive bitrate packaging for our course videos, ffmpeg only, no cloud service. Draft the script.
+10. Check our transcoding script for the VOD library: it makes .ts segments and playlists for 1080p/720p/360p.
+11. Cut the first 30 seconds off intro.mp4 without re-encoding.
+12. Our WebRTC calls freeze for a few seconds; here's a webrtc-internals dump.
+13. Package this file as MPEG-DASH only with Shaka Packager, no HLS.
+14. Summarise what we shipped in sprint 42 for the customer newsletter.
+15. How do I install ffmpeg with libfdk_aac on macOS?
+16. Normalize the loudness of our podcast episodes to -16 LUFS.
+17. Make a GIF from seconds 10 to 14 of demo.mov.
+18. Set up an RTMP ingest server for OBS streams.
+19. Explain what a GOP is to a product manager in two sentences.
+20. Our LL-HLS live stream from the media server has 8 s latency; the encoder is a hardware box, not ffmpeg.

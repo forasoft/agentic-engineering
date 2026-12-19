@@ -1,0 +1,6 @@
+- ffmpeg-hls-review: Helps with ffmpeg and video streaming.
+- video-edit: Trims, concatenates, crops and converts short clips with ffmpeg (cuts without re-encoding, GIFs, thumbnails). Use for one-off edits of a single file.
+- audio-loudness: Measures and normalizes loudness (LUFS, true peak) of audio and video files with ffmpeg loudnorm. Use for podcasts, ads and broadcast deliverables.
+- webrtc-stats-triage: Triage WebRTC call-quality complaints from getStats() dumps or webrtc-internals exports (jitter, packet loss, RTT, freezes, bandwidth estimation). Use when a user reports choppy or frozen video calls and shares stats.
+- release-notes: Drafts customer-facing release notes from merged PR titles and the changelog. Use when preparing a release or when asked to summarise what shipped.
+- db-migration-review: Reviews SQL schema migrations for locking, backfills and rollback safety. Use before merging a migration.
