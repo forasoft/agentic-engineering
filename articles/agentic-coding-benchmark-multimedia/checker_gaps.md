@@ -13,7 +13,7 @@
 | Task | Surviving mutation | Gap | Fix |
 |---|---|---|---|
 | WebRTC loss, jitter | `total > 0` → `total > 1` | No case with exactly one expected packet | Add a 1-packet interval |
-| WebRTC loss, jitter | `jitter * 1000` → `* 1001` | Tolerance ±0.05 ms hides a 0.1% unit error at 12.3 ms | Add a case with jitter of 2 s or more |
+| WebRTC loss, jitter | `jitter * 1000` → `* 1001` | Output rounded to 0.1 ms plus ±0.05 ms tolerance hides a 0.1% unit error at 12.3 ms | Add a case with jitter of 2 s or more |
 | FFmpeg keyframe fix | `i += 2` → `i += 3` | No two target options adjacent in the input | Input with `-g 60 -keyint_min 30` side by side |
 | ONVIF motion event | default `motion = False` → `True` | No message without a motion item | Add an event with no IsMotion/State item |
 | ONVIF motion event | `and` → `or` in the item-name filter | No unrelated SimpleItem before the motion item | Add a SimpleItem with another name |
@@ -22,6 +22,6 @@
 | RTP sequence loss | `s > max_seq` → `>=` | Duplicate of the current max near the wrap | Duplicate highest packet at 65535 |
 | RTP sequence loss | `cycles + s` → `cycles - s` | Old-packet branch never reached | A packet older than the 3000 window |
 | A/V sync offset | `>= 2**31` → `> 2**31` | Exact half-range timestamp difference | Difference of exactly 2^31 |
-| A/V sync offset | `* 1000` → `* 1001` | Largest case is 50 ms, error 0.05 ms = tolerance | Add a 2,000 ms offset (error 2 ms) |
+| A/V sync offset | `* 1000` → `* 1001` | Largest case is 50 ms: -50.05 rounds to -50.0, same as correct code; a 0.1% error only shows above ~100 ms | Add a 2,000 ms offset (error 2 ms) |
 
 Against the 158 mutants that change behaviour, the checkers caught 92.4%.
