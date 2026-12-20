@@ -160,6 +160,7 @@ def main():
     ap.add_argument("--out", default="results")
     ap.add_argument("--skip-mutation", action="store_true")
     a = ap.parse_args()
+    a.bench = os.path.abspath(a.bench)
     os.makedirs(a.out, exist_ok=True)
     rows = [json.loads(l) for l in open(a.raw)]
     code = [r for r in rows if r["kind"] == "code"]
