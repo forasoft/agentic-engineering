@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>MeetLite</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="lobby">
+  <h1>MeetLite</h1>
+  <p id="notice" role="status"></p>
+  <label>Your name <input id="name" autocomplete="off"></label>
+  <label>Room code <input id="room" placeholder="abc-defg-hij" autocomplete="off"></label>
+  <p id="room-error" class="error" hidden>Invalid room code</p>
+  <p id="media-error" class="error" hidden>Camera or microphone is blocked</p>
+  <p id="full-error" class="error" hidden>Room is full</p>
+  <button id="join" disabled>Join call</button>
+</section>
+<section id="call" hidden>
+  <header><span id="timer">00:00</span> · <span id="count">1 participant</span></header>
+  <div id="tiles"></div>
+  <div id="controls">
+    <button id="mic" aria-pressed="false">Mute</button>
+    <button id="cam" aria-pressed="false">Stop video</button>
+    <button id="leave">Leave</button>
+  </div>
+  <aside id="chat">
+    <ul id="messages"></ul>
+    <form id="chat-form"><input id="chat-input" autocomplete="off"><button id="send">Send</button></form>
+    <p id="chat-error" class="error" hidden>Message too long</p>
+  </aside>
+  <div id="toast" role="status"></div>
+</section>
+<script src="app.js"></script>
+</body>
+</html>

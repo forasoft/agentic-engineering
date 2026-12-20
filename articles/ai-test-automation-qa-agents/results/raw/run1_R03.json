@@ -1,0 +1,1764 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/tmp/h/run1_R03/node_modules/.bin/playwright",
+      "test",
+      "--reporter=json"
+    ],
+    "configFile": "/tmp/h/run1_R03/playwright.config.js",
+    "rootDir": "/tmp/h/run1_R03/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/tmp/h/run1_R03/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/tmp/h/run1_R03/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 2,
+    "webServer": {
+      "command": "node server.js",
+      "env": {
+        "PORT": "4101"
+      },
+      "url": "http://localhost:4101/",
+      "reuseExistingServer": false,
+      "timeout": 15000
+    }
+  },
+  "suites": [
+    {
+      "title": "ac01-lobby.spec.js",
+      "file": "ac01-lobby.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-01 Lobby validation",
+          "file": "ac01-lobby.spec.js",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-01 Join is disabled on an empty lobby and no room error is shown",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 912,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:17.755Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-cb6fa5e39699053da4d6",
+              "file": "ac01-lobby.spec.js",
+              "line": 8,
+              "column": 3
+            },
+            {
+              "title": "AC-01 display name must have 1–32 visible characters (surrounding spaces do not count)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1355,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:17.785Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-5fbcf27282240df03ee5",
+              "file": "ac01-lobby.spec.js",
+              "line": 15,
+              "column": 3
+            },
+            {
+              "title": "AC-01 room code must match abc-defg-hij; invalid non-empty codes show \"Invalid room code\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1361,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:19.065Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-7e90789606d304f35352",
+              "file": "ac01-lobby.spec.js",
+              "line": 39,
+              "column": 3
+            },
+            {
+              "title": "AC-01 clearing the room code hides the error but keeps Join disabled",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 527,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:19.417Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-cf20864c54a3ec83ad8a",
+              "file": "ac01-lobby.spec.js",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "AC-01 both fields must be valid at the same time",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 557,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:19.967Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-a8e2ecb677e6e39f289f",
+              "file": "ac01-lobby.spec.js",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "AC-01 ?room= URL parameter pre-fills the room code",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 447,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:20.442Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-0fae12357604ec865795",
+              "file": "ac01-lobby.spec.js",
+              "line": 83,
+              "column": 3
+            },
+            {
+              "title": "AC-01 an invalid ?room= value is pre-filled and flagged as invalid",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 400,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:20.543Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-8faab9adadbba9f73d0b",
+              "file": "ac01-lobby.spec.js",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "AC-01 limit counts visible characters, not UTF-16 code units (names with emoji / non-BMP letters)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App counts UTF-16 code units instead of visible characters (see NOTES.md)",
+                      "location": {
+                        "file": "/tmp/h/run1_R03/tests/ac01-lobby.spec.js",
+                        "line": 109,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 2446,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Join call' })\nExpected: enabled\nReceived: disabled\nTimeout:  2000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeEnabled\" getByRole('button', { name: 'Join call' }) with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Join call' })\u001b[22m\n\u001b[2m    21 × locator resolved to <button disabled id=\"join\">Join call</button>\u001b[22m\n\u001b[2m       - unexpected value \"disabled\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Join call' })\nExpected: enabled\nReceived: disabled\nTimeout:  2000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeEnabled\" getByRole('button', { name: 'Join call' }) with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Join call' })\u001b[22m\n\u001b[2m    21 × locator resolved to <button disabled id=\"join\">Join call</button>\u001b[22m\n\u001b[2m       - unexpected value \"disabled\"\u001b[22m\n\n    at /tmp/h/run1_R03/tests/ac01-lobby.spec.js:113:26",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/ac01-lobby.spec.js",
+                          "column": 26,
+                          "line": 113
+                        },
+                        "snippet": "  111 |     await page.goto('/');\n  112 |     const l = await fillLobby(page, '😀'.repeat(20), VALID_ROOM);\n> 113 |     await expect(l.join).toBeEnabled({ timeout: 2_000 });\n      |                          ^\n  114 |   });\n  115 | });\n  116 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac01-lobby.spec.js",
+                            "column": 26,
+                            "line": 113
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Join call' })\nExpected: enabled\nReceived: disabled\nTimeout:  2000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeEnabled\" getByRole('button', { name: 'Join call' }) with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Join call' })\u001b[22m\n\u001b[2m    21 × locator resolved to <button disabled id=\"join\">Join call</button>\u001b[22m\n\u001b[2m       - unexpected value \"disabled\"\u001b[22m\n\n\n  111 |     await page.goto('/');\n  112 |     const l = await fillLobby(page, '😀'.repeat(20), VALID_ROOM);\n> 113 |     await expect(l.join).toBeEnabled({ timeout: 2_000 });\n      |                          ^\n  114 |   });\n  115 | });\n  116 |\n    at /tmp/h/run1_R03/tests/ac01-lobby.spec.js:113:26"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:20.915Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "App counts UTF-16 code units instead of visible characters (see NOTES.md)",
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac01-lobby.spec.js",
+                            "line": 109,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac01-lobby-AC-01-Lobby-val-17a83-with-emoji-non-BMP-letters--chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/ac01-lobby.spec.js",
+                        "column": 26,
+                        "line": 113
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "821af413642b9d2d4b79-a25fc29fa2b384680fde",
+              "file": "ac01-lobby.spec.js",
+              "line": 105,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac02-preview.spec.js",
+      "file": "ac02-preview.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-02 Camera preview",
+          "file": "ac02-preview.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-02 own tile shows live camera video labelled \"<name> (you)\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 814,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:20.964Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e9ba9ef82833f076c347-84ce5db5414380c125a5",
+              "file": "ac02-preview.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "AC-02 label uses the trimmed display name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 402,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:21.796Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e9ba9ef82833f076c347-7463a1fddacd3c33ba7d",
+              "file": "ac02-preview.spec.js",
+              "line": 21,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac03-media-blocked.spec.js",
+      "file": "ac03-media-blocked.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-03 Media blocked",
+          "file": "ac03-media-blocked.spec.js",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-03 camera and microphone denied: user stays in the lobby and sees \"Camera or microphone is blocked\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 417,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:22.215Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "410b9629ac3e770ec2f1-4e0f2268b90c20a11df4",
+              "file": "ac03-media-blocked.spec.js",
+              "line": 12,
+              "column": 5
+            },
+            {
+              "title": "AC-03 only camera denied: user stays in the lobby and sees \"Camera or microphone is blocked\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 341,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:22.643Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "410b9629ac3e770ec2f1-7fe76555482f162b1ce2",
+              "file": "ac03-media-blocked.spec.js",
+              "line": 12,
+              "column": 5
+            },
+            {
+              "title": "AC-03 only microphone denied: user stays in the lobby and sees \"Camera or microphone is blocked\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 534,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:22.996Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "410b9629ac3e770ec2f1-f1eab4091146f0219115",
+              "file": "ac03-media-blocked.spec.js",
+              "line": 12,
+              "column": 5
+            },
+            {
+              "title": "AC-03 a blocked user never enters the room as seen by others",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4120,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:23.390Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "410b9629ac3e770ec2f1-cc1155703e2f840a7cc1",
+              "file": "ac03-media-blocked.spec.js",
+              "line": 25,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac04-two-way.spec.js",
+      "file": "ac04-two-way.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-04 Two-way call",
+          "file": "ac04-two-way.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-04 two people see each other's live, named video within 10 s and \"2 participants\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "time-to-video",
+                      "description": "Bob→Alice 1064 ms, Alice→Bob 1083 ms"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5233,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:23.567Z",
+                      "annotations": [
+                        {
+                          "type": "time-to-video",
+                          "description": "Bob→Alice 1064 ms, Alice→Bob 1083 ms"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "575cd58d752b3aee3a4c-5f1c5e9ba5b0bd7532d1",
+              "file": "ac04-two-way.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "AC-04 header reads \"1 participant\" while alone and updates for the first person when the second joins",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2526,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:27.531Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "575cd58d752b3aee3a4c-fc35d4545470f2cf7468",
+              "file": "ac04-two-way.spec.js",
+              "line": 38,
+              "column": 3
+            },
+            {
+              "title": "AC-04 people in different rooms do not see each other",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3217,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:28.820Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "575cd58d752b3aee3a4c-908fe94a0fec2c1b9d8e",
+              "file": "ac04-two-way.spec.js",
+              "line": 46,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac05-mute.spec.js",
+      "file": "ac05-mute.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-05 Mute",
+          "file": "ac05-mute.spec.js",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-05 Mute stops sending audio and shows the muted icon locally and remotely; Unmute reverses it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10911,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:30.089Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c577048f48ae74947864-923456aec9c61b697ffc",
+              "file": "ac05-mute.spec.js",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "AC-05 someone joining after the user muted sees the muted icon on that user's tile",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7909,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:32.057Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c577048f48ae74947864-d7c7b6097bcb85afaf44",
+              "file": "ac05-mute.spec.js",
+              "line": 47,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac06-camera.spec.js",
+      "file": "ac06-camera.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-06 Camera off",
+          "file": "ac06-camera.spec.js",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-06 Stop video stops sending video and shows initials locally and remotely; Start video reverses it",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 13165,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\u001b[22m\n\u001b[2m    22 × locator resolved to <div hidden=\"\" class=\"initials\">AL</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\u001b[22m\n\u001b[2m    22 × locator resolved to <div hidden=\"\" class=\"initials\">AL</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at /tmp/h/run1_R03/tests/ac06-camera.spec.js:26:49",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/ac06-camera.spec.js",
+                          "column": 49,
+                          "line": 26
+                        },
+                        "snippet": "  24 |     await expect(localTile(ada).locator('.initials')).toBeVisible();\n  25 |     await expect(localTile(ada).locator('.initials')).toHaveText('AL');\n> 26 |     await expect(adaAtBob.locator('.initials')).toBeVisible();\n     |                                                 ^\n  27 |     await expect(adaAtBob.locator('.initials')).toHaveText('AL');\n  28 |     // No camera picture reaches Bob any more.\n  29 |     await expect.poll(() => videoBrightness(adaAtBob), { timeout: 10_000 }).toBeLessThan(BLACK);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac06-camera.spec.js",
+                            "column": 49,
+                            "line": 26
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\u001b[22m\n\u001b[2m    22 × locator resolved to <div hidden=\"\" class=\"initials\">AL</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  24 |     await expect(localTile(ada).locator('.initials')).toBeVisible();\n  25 |     await expect(localTile(ada).locator('.initials')).toHaveText('AL');\n> 26 |     await expect(adaAtBob.locator('.initials')).toBeVisible();\n     |                                                 ^\n  27 |     await expect(adaAtBob.locator('.initials')).toHaveText('AL');\n  28 |     // No camera picture reaches Bob any more.\n  29 |     await expect.poll(() => videoBrightness(adaAtBob), { timeout: 10_000 }).toBeLessThan(BLACK);\n    at /tmp/h/run1_R03/tests/ac06-camera.spec.js:26:49"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:39.985Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac06-camera-AC-06-Camera-o-ad458-ely-Start-video-reverses-it-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/tmp/h/run1_R03/test-results/ac06-camera-AC-06-Camera-o-ad458-ely-Start-video-reverses-it-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/ac06-camera.spec.js",
+                        "column": 49,
+                        "line": 26
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "264e10c2b29f5decebab-e4a65eb00d08d87804be",
+              "file": "ac06-camera.spec.js",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "AC-06 someone joining after the user stopped video sees initials, not video",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 12642,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\u001b[22m\n\u001b[2m    21 × locator resolved to <div hidden=\"\" class=\"initials\">AL</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\u001b[22m\n\u001b[2m    21 × locator resolved to <div hidden=\"\" class=\"initials\">AL</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at /tmp/h/run1_R03/tests/ac06-camera.spec.js:51:49",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/ac06-camera.spec.js",
+                          "column": 49,
+                          "line": 51
+                        },
+                        "snippet": "  49 |     const bob = await people.join('Bob', room);\n  50 |     const adaAtBob = remoteTile(bob, 'Ada Lovelace');\n> 51 |     await expect(adaAtBob.locator('.initials')).toBeVisible();\n     |                                                 ^\n  52 |     await expect(adaAtBob.locator('.initials')).toHaveText('AL');\n  53 |     await expect.poll(() => videoBrightness(adaAtBob), { timeout: 10_000 }).toBeLessThan(BLACK);\n  54 |   });"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac06-camera.spec.js",
+                            "column": 49,
+                            "line": 51
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tiles .tile[data-testid=\"remote-tile\"]').filter({ has: locator('.label').filter({ hasText: /^Ada Lovelace$/ }) }).locator('.initials')\u001b[22m\n\u001b[2m    21 × locator resolved to <div hidden=\"\" class=\"initials\">AL</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  49 |     const bob = await people.join('Bob', room);\n  50 |     const adaAtBob = remoteTile(bob, 'Ada Lovelace');\n> 51 |     await expect(adaAtBob.locator('.initials')).toBeVisible();\n     |                                                 ^\n  52 |     await expect(adaAtBob.locator('.initials')).toHaveText('AL');\n  53 |     await expect.poll(() => videoBrightness(adaAtBob), { timeout: 10_000 }).toBeLessThan(BLACK);\n  54 |   });\n    at /tmp/h/run1_R03/tests/ac06-camera.spec.js:51:49"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:41.026Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac06-camera-AC-06-Camera-o-e6699-deo-sees-initials-not-video-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/tmp/h/run1_R03/test-results/ac06-camera-AC-06-Camera-o-e6699-deo-sees-initials-not-video-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/ac06-camera.spec.js",
+                        "column": 49,
+                        "line": 51
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "264e10c2b29f5decebab-c162b9149f4a223767c1",
+              "file": "ac06-camera.spec.js",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "AC-06 initials are derived from the display name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2377,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:54.388Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "264e10c2b29f5decebab-15e28489647289dccdda",
+              "file": "ac06-camera.spec.js",
+              "line": 56,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac07-chat.spec.js",
+      "file": "ac07-chat.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-07 Chat",
+          "file": "ac07-chat.spec.js",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-07 a message appears for everyone in the room as \"<sender name>: <text>\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 270000,
+                  "annotations": [
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "/tmp/h/run1_R03/tests/ac07-chat.spec.js",
+                        "line": 15,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11712,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:54.492Z",
+                      "annotations": [
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac07-chat.spec.js",
+                            "line": 15,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "297b55823a087bd35fbb-6bbc3a6b49a1d7aa5509",
+              "file": "ac07-chat.spec.js",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "AC-07 empty and whitespace-only messages are not sent",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8654,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:32:57.041Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "297b55823a087bd35fbb-ba640ea52cd930081f23",
+              "file": "ac07-chat.spec.js",
+              "line": 30,
+              "column": 3
+            },
+            {
+              "title": "AC-07 a 500-character message is sent; 501 characters is not sent and shows \"Message too long\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4301,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:05.748Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "297b55823a087bd35fbb-486f4bb4bfc0749391a9",
+              "file": "ac07-chat.spec.js",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "AC-07 message text is shown as plain text, never interpreted as HTML",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3712,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:06.494Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "297b55823a087bd35fbb-978f86fd38bef3867604",
+              "file": "ac07-chat.spec.js",
+              "line": 68,
+              "column": 3
+            },
+            {
+              "title": "AC-07 a sender name containing HTML is shown as plain text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2887,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:10.066Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "297b55823a087bd35fbb-91ace6c4a90a397db3be",
+              "file": "ac07-chat.spec.js",
+              "line": 83,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac08-leave.spec.js",
+      "file": "ac08-leave.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-08 Leave",
+          "file": "ac08-leave.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-08 leaving turns camera and microphone off and returns to the lobby with \"You left the call\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1191,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:10.238Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5a5e258832e49f3a96f1-b6b678b0dcd7c13c9c6f",
+              "file": "ac08-leave.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "AC-08 leaving while muted and with video stopped still releases camera and microphone",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1632,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:11.443Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5a5e258832e49f3a96f1-4145de566653ab9cd2b1",
+              "file": "ac08-leave.spec.js",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "AC-08 the others see the tile disappear, the count drop and \"<name> left\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 270000,
+                  "annotations": [
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "/tmp/h/run1_R03/tests/ac08-leave.spec.js",
+                        "line": 27,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 15105,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#call')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#call') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#call')\u001b[22m\n\u001b[2m    23 × locator resolved to <section id=\"call\" hidden=\"\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#call')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#call') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#call')\u001b[22m\n\u001b[2m    23 × locator resolved to <section id=\"call\" hidden=\"\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:69:39)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:9)\n    at /tmp/h/run1_R03/tests/ac08-leave.spec.js:31:19",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/helpers.js",
+                          "column": 39,
+                          "line": 69
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers.js:69\n\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();\n> 69 |   await expect(page.locator('#call')).toBeVisible();\n     |                                       ^\n  70 |   await expect(localTile(page)).toBeVisible();\n  71 | }\n  72 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/helpers.js",
+                            "column": 39,
+                            "line": 69
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#call')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#call') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#call')\u001b[22m\n\u001b[2m    23 × locator resolved to <section id=\"call\" hidden=\"\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n   at helpers.js:69\n\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();\n> 69 |   await expect(page.locator('#call')).toBeVisible();\n     |                                       ^\n  70 |   await expect(localTile(page)).toBeVisible();\n  71 | }\n  72 |\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:69:39)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:9)\n    at /tmp/h/run1_R03/tests/ac08-leave.spec.js:31:19"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:12.971Z",
+                      "annotations": [
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac08-leave.spec.js",
+                            "line": 27,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac08-leave-AC-08-Leave-AC--ea499-e-count-drop-and-name-left--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/tmp/h/run1_R03/test-results/ac08-leave-AC-08-Leave-AC--ea499-e-count-drop-and-name-left--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/helpers.js",
+                        "column": 39,
+                        "line": 69
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5a5e258832e49f3a96f1-16388333450440af2a25",
+              "file": "ac08-leave.spec.js",
+              "line": 26,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac09-room-limit.spec.js",
+      "file": "ac09-room-limit.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-09 Room limit",
+          "file": "ac09-room-limit.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-09 a fifth person stays in the lobby, sees \"Room is full\" and their camera is not left running",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 270000,
+                  "annotations": [
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "/tmp/h/run1_R03/tests/ac09-room-limit.spec.js",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4431,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:65:14)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:15)\n    at /tmp/h/run1_R03/tests/ac09-room-limit.spec.js:9:69",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/helpers.js",
+                          "column": 14,
+                          "line": 65
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers.js:65\n\n  63 | /** Goes to the lobby, joins `room` as `name` and waits until the call view is shown. */\n  64 | async function joinCall(page, name, room) {\n> 65 |   await page.goto('/');\n     |              ^\n  66 |   const l = await fillLobby(page, name, room);\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/helpers.js",
+                            "column": 14,
+                            "line": 65
+                          },
+                          "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n\n   at helpers.js:65\n\n  63 | /** Goes to the lobby, joins `room` as `name` and waits until the call view is shown. */\n  64 | async function joinCall(page, name, room) {\n> 65 |   await page.goto('/');\n     |              ^\n  66 |   const l = await fillLobby(page, name, room);\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:65:14)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:15)\n    at /tmp/h/run1_R03/tests/ac09-room-limit.spec.js:9:69"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:13.104Z",
+                      "annotations": [
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac09-room-limit.spec.js",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac09-room-limit-AC-09-Room-e5dde--camera-is-not-left-running-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/tmp/h/run1_R03/test-results/ac09-room-limit-AC-09-Room-e5dde--camera-is-not-left-running-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/helpers.js",
+                        "column": 14,
+                        "line": 65
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fd067975cab8406772cd-1d0080c765774b86673e",
+              "file": "ac09-room-limit.spec.js",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ac10-timer.spec.js",
+      "file": "ac10-timer.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AC-10 Call timer",
+          "file": "ac10-timer.spec.js",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-10 timer starts at 00:00 on join (lobby time not counted) and shows elapsed time as mm:ss",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 908,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n    at /tmp/h/run1_R03/tests/ac10-timer.spec.js:15:16",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/ac10-timer.spec.js",
+                          "column": 16,
+                          "line": 15
+                        },
+                        "snippet": "  13 |     // Fake clock, paused, so the display is deterministic.\n  14 |     await page.clock.install({ time: new Date('2026-01-01T10:00:00Z') });\n> 15 |     await page.goto('/');\n     |                ^\n  16 |     await page.clock.pauseAt(new Date('2026-01-01T10:00:05Z'));\n  17 |     const l = await fillLobby(page, 'Alice', roomCode());\n  18 |     await page.clock.fastForward('00:30'); // time spent in the lobby must not count"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/ac10-timer.spec.js",
+                            "column": 16,
+                            "line": 15
+                          },
+                          "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n\n  13 |     // Fake clock, paused, so the display is deterministic.\n  14 |     await page.clock.install({ time: new Date('2026-01-01T10:00:00Z') });\n> 15 |     await page.goto('/');\n     |                ^\n  16 |     await page.clock.pauseAt(new Date('2026-01-01T10:00:05Z'));\n  17 |     const l = await fillLobby(page, 'Alice', roomCode());\n  18 |     await page.clock.fastForward('00:30'); // time spent in the lobby must not count\n    at /tmp/h/run1_R03/tests/ac10-timer.spec.js:15:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:18.506Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac10-timer-AC-10-Call-time-24c8d-shows-elapsed-time-as-mm-ss-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/tmp/h/run1_R03/test-results/ac10-timer-AC-10-Call-time-24c8d-shows-elapsed-time-as-mm-ss-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/ac10-timer.spec.js",
+                        "column": 16,
+                        "line": 15
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "52f19eb9a7cb2eb71107-77a13b26c4b07811669c",
+              "file": "ac10-timer.spec.js",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "AC-10 timer runs in real time and is formatted mm:ss",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 556,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:65:14)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:15)\n    at /tmp/h/run1_R03/tests/ac10-timer.spec.js:34:18",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/helpers.js",
+                          "column": 14,
+                          "line": 65
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers.js:65\n\n  63 | /** Goes to the lobby, joins `room` as `name` and waits until the call view is shown. */\n  64 | async function joinCall(page, name, room) {\n> 65 |   await page.goto('/');\n     |              ^\n  66 |   const l = await fillLobby(page, name, room);\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/helpers.js",
+                            "column": 14,
+                            "line": 65
+                          },
+                          "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n\n   at helpers.js:65\n\n  63 | /** Goes to the lobby, joins `room` as `name` and waits until the call view is shown. */\n  64 | async function joinCall(page, name, room) {\n> 65 |   await page.goto('/');\n     |              ^\n  66 |   const l = await fillLobby(page, name, room);\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:65:14)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:15)\n    at /tmp/h/run1_R03/tests/ac10-timer.spec.js:34:18"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:20.550Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac10-timer-AC-10-Call-time-f5375-time-and-is-formatted-mm-ss-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/tmp/h/run1_R03/test-results/ac10-timer-AC-10-Call-time-f5375-time-and-is-formatted-mm-ss-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/helpers.js",
+                        "column": 14,
+                        "line": 65
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "52f19eb9a7cb2eb71107-e4c7de98aed058c67797",
+              "file": "ac10-timer.spec.js",
+              "line": 33,
+              "column": 3
+            },
+            {
+              "title": "AC-10 each user's timer counts from their own join, not from the start of the call",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 789,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:65:14)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:15)\n    at /tmp/h/run1_R03/tests/ac10-timer.spec.js:44:19",
+                        "location": {
+                          "file": "/tmp/h/run1_R03/tests/helpers.js",
+                          "column": 14,
+                          "line": 65
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers.js:65\n\n  63 | /** Goes to the lobby, joins `room` as `name` and waits until the call view is shown. */\n  64 | async function joinCall(page, name, room) {\n> 65 |   await page.goto('/');\n     |              ^\n  66 |   const l = await fillLobby(page, name, room);\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/tmp/h/run1_R03/tests/helpers.js",
+                            "column": 14,
+                            "line": 65
+                          },
+                          "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4101/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4101/\", waiting until \"load\"\u001b[22m\n\n\n   at helpers.js:65\n\n  63 | /** Goes to the lobby, joins `room` as `name` and waits until the call view is shown. */\n  64 | async function joinCall(page, name, room) {\n> 65 |   await page.goto('/');\n     |              ^\n  66 |   const l = await fillLobby(page, name, room);\n  67 |   await expect(l.join).toBeEnabled();\n  68 |   await l.join.click();\n    at joinCall (/tmp/h/run1_R03/tests/helpers.js:65:14)\n    at Object.join (/tmp/h/run1_R03/tests/helpers.js:162:15)\n    at /tmp/h/run1_R03/tests/ac10-timer.spec.js:44:19"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T01:33:22.384Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/h/run1_R03/test-results/ac10-timer-AC-10-Call-time-b80c9--from-the-start-of-the-call-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/tmp/h/run1_R03/test-results/ac10-timer-AC-10-Call-time-b80c9--from-the-start-of-the-call-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/tmp/h/run1_R03/tests/helpers.js",
+                        "column": 14,
+                        "line": 65
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "52f19eb9a7cb2eb71107-0a73601650fe4fc94060",
+              "file": "ac10-timer.spec.js",
+              "line": 42,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-20T01:32:16.979Z",
+    "duration": 71424.33099999999,
+    "expected": 27,
+    "skipped": 0,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

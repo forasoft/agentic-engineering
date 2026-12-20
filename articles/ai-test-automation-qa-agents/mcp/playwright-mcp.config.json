@@ -1,0 +1,16 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "isolated": true,
+    "launchOptions": {
+      "channel": "chromium",
+      "headless": true,
+      "args": ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"]
+    },
+    "contextOptions": {
+      "permissions": ["camera", "microphone"],
+      "viewport": { "width": 1280, "height": 800 }
+    }
+  },
+  "outputDir": "./mcp-output"
+}

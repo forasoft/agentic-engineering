@@ -1,0 +1,23 @@
+[
+ {"id":"R01","ac":"AC-01","title":"Whitespace-only name enables Join (trim dropped)",
+  "patches":[["public/app.js","const n = $('name').value.trim();","const n = $('name').value;"]]},
+ {"id":"R02","ac":"AC-05","title":"Mute updates the UI but the microphone track keeps sending audio",
+  "patches":[["public/app.js","state.stream.getAudioTracks().forEach(t => { t.enabled = on; });","state.muted = !on;"],
+             ["public/app.js","function micOn() { return state.stream.getAudioTracks().every(t => t.enabled); }","function micOn() { return !state.muted; }"]]},
+ {"id":"R03","ac":"AC-06","title":"Remote participants never see the initials when someone stops video",
+  "patches":[["public/app.js","      t.querySelector('.initials').hidden = m.data.cam;\n",""]]},
+ {"id":"R04","ac":"AC-04","title":"First joiner never renders the second joiner's video (one-way call)",
+  "patches":[["public/app.js","if (v.srcObject !== e.streams[0]) v.srcObject = e.streams[0];","if (pc.localDescription && pc.localDescription.type === 'offer') v.srcObject = e.streams[0];"]]},
+ {"id":"R05","ac":"AC-07","title":"Chat renders message text as HTML (stored XSS)",
+  "patches":[["public/app.js","  const b = document.createElement('b'); b.textContent = name;\n  li.append(b, document.createTextNode(`: ${text}`));","  li.innerHTML = `<b>${name}</b>: ${text}`;"]]},
+ {"id":"R06","ac":"AC-08","title":"Leave keeps the camera and microphone running",
+  "patches":[["public/app.js","$('leave').addEventListener('click', () => {\n  stopMedia();\n","$('leave').addEventListener('click', () => {\n"]]},
+ {"id":"R07","ac":"AC-08","title":"Participant count does not drop when someone leaves",
+  "patches":[["public/app.js","    state.pcs.delete(p.id);\n",""]]},
+ {"id":"R08","ac":"AC-09","title":"Room limit off by one: a fifth person gets in",
+  "patches":[["server.js","if (members.size >= MAX_PEERS)","if (members.size > MAX_PEERS)"]]},
+ {"id":"R09","ac":"AC-07","title":"Remote chat messages show 'undefined' as the sender",
+  "patches":[["public/app.js","addMessage(state.names.get(m.from), m.data.text);","addMessage(m.data.name, m.data.text);"]]},
+ {"id":"R10","ac":"AC-10","title":"Call timer counts from page load, not from joining",
+  "patches":[["public/app.js","  state.joinedAt = Date.now();\n","  state.joinedAt = state.joinedAt || performance.timeOrigin;\n"]]}
+]

@@ -42,6 +42,7 @@ Folders appear as articles are published:
 | [Uncensored LLMs and Abliteration: Risks for Security Teams](https://www.forasoft.com/blog/article/uncensored-abliterated-llm-risks) | [`articles/uncensored-abliterated-llm-risks/`](articles/uncensored-abliterated-llm-risks/) |
 | [Best Local LLM for Coding (2026): 8 Models Tested](https://www.forasoft.com/blog/article/best-local-llm-for-coding) | [`articles/best-local-llm-for-coding/`](articles/best-local-llm-for-coding/) |
 | [AI Agent Benchmark for Video Code: Inside FS-Bench v0.1](https://www.forasoft.com/blog/article/agentic-coding-benchmark-multimedia) | [`articles/agentic-coding-benchmark-multimedia/`](articles/agentic-coding-benchmark-multimedia/) |
+| [AI Test Automation with QA Agents: We Seeded 10 Bugs](https://www.forasoft.com/blog/article/ai-test-automation-qa-agents) | [`articles/ai-test-automation-qa-agents/`](articles/ai-test-automation-qa-agents/) |
 
 ## Benchmark
 

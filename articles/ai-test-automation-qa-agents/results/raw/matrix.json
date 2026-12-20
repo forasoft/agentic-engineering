@@ -1,0 +1,191 @@
+{
+ "run1": {
+  "clean": [
+   {
+    "n": 34,
+    "fail": [],
+    "secs": 54
+   },
+   {
+    "n": 34,
+    "fail": [],
+    "secs": 50
+   },
+   {
+    "n": 34,
+    "fail": [],
+    "secs": 50
+   }
+  ],
+  "bugs": {
+   "R01": [
+    "AC-01 display name must have 1–32 visible characters (surrounding spaces do not count)"
+   ],
+   "R02": [
+    "AC-05 Mute stops sending audio and shows the muted icon locally and remotely; Unmute reverses it",
+    "AC-05 someone joining after the user muted sees the muted icon on that user's tile"
+   ],
+   "R03": [
+    "AC-06 Stop video stops sending video and shows initials locally and remotely; Start video reverses it",
+    "AC-06 someone joining after the user stopped video sees initials, not video",
+    "AC-08 the others see the tile disappear, the count drop and \"<name> left\"",
+    "AC-09 a fifth person stays in the lobby, sees \"Room is full\" and their camera is not left running",
+    "AC-10 timer starts at 00:00 on join (lobby time not counted) and shows elapsed time as mm:ss",
+    "AC-10 timer runs in real time and is formatted mm:ss",
+    "AC-10 each user's timer counts from their own join, not from the start of the call"
+   ],
+   "R04": [
+    "AC-04 two people see each other's live, named video within 10 s and \"2 participants\""
+   ],
+   "R05": [
+    "AC-07 message text is shown as plain text, never interpreted as HTML",
+    "AC-07 a sender name containing HTML is shown as plain text"
+   ],
+   "R06": [
+    "AC-08 leaving turns camera and microphone off and returns to the lobby with \"You left the call\"",
+    "AC-08 leaving while muted and with video stopped still releases camera and microphone"
+   ],
+   "R07": [
+    "AC-08 the others see the tile disappear, the count drop and \"<name> left\""
+   ],
+   "R08": [
+    "AC-09 a fifth person stays in the lobby, sees \"Room is full\" and their camera is not left running"
+   ],
+   "R09": [
+    "AC-07 a message appears for everyone in the room as \"<sender name>: <text>\"",
+    "AC-07 empty and whitespace-only messages are not sent",
+    "AC-07 a 500-character message is sent; 501 characters is not sent and shows \"Message too long\"",
+    "AC-07 message text is shown as plain text, never interpreted as HTML",
+    "AC-07 a sender name containing HTML is shown as plain text"
+   ],
+   "R10": [
+    "AC-10 timer starts at 00:00 on join (lobby time not counted) and shows elapsed time as mm:ss"
+   ]
+  }
+ },
+ "run2": {
+  "clean": [
+   {
+    "n": 41,
+    "fail": [],
+    "secs": 55
+   },
+   {
+    "n": 41,
+    "fail": [],
+    "secs": 58
+   },
+   {
+    "n": 41,
+    "fail": [],
+    "secs": 53
+   }
+  ],
+  "bugs": {
+   "R01": [
+    "AC-01 leading/trailing spaces do not count towards the name"
+   ],
+   "R02": [
+    "AC-05 Mute stops sending mic audio, shows Unmute and a muted icon locally and remotely; Unmute reverses it"
+   ],
+   "R03": [
+    "AC-06 Stop video stops sending video and shows initials locally and remotely; Start video reverses it",
+    "AC-06 single-word name shows one initial; late joiner sees initials of a camera-off participant"
+   ],
+   "R04": [
+    "AC-04 two participants see each other's live video within 10 s, labelled, with \"2 participants\""
+   ],
+   "R05": [
+    "AC-07 message text is shown as plain text, never interpreted as HTML"
+   ],
+   "R06": [
+    "AC-08 Leave releases camera and mic, returns to lobby with \"You left the call\"; others see tile removed, count drop and \"<name> left\""
+   ],
+   "R07": [
+    "AC-08 Leave releases camera and mic, returns to lobby with \"You left the call\"; others see tile removed, count drop and \"<name> left\"",
+    "AC-08 last remote participant leaving drops the count to \"1 participant\""
+   ],
+   "R08": [
+    "AC-09 a fifth person stays in the lobby with \"Room is full\" and their camera is not left running"
+   ],
+   "R09": [
+    "AC-07 a message appears for everyone in the room as \"<sender>: <text>\"",
+    "AC-07 empty and whitespace-only messages are not sent",
+    "AC-07 a 500-character message is sent; 501 characters is rejected with \"Message too long\"",
+    "AC-07 message text is shown as plain text, never interpreted as HTML"
+   ],
+   "R10": [
+    "AC-10 timer starts at 00:00 on join and counts mm:ss",
+    "AC-10 timer measures time since *this* user joined (late joiner starts at 00:00)",
+    "AC-10 timer restarts at 00:00 when the user leaves and joins again"
+   ]
+  }
+ },
+ "run3": {
+  "clean": [
+   {
+    "n": 38,
+    "fail": [],
+    "secs": 100
+   },
+   {
+    "n": 38,
+    "fail": [
+     "AC-05 muting stops the microphone audio reaching the other participant; unmuting restores it"
+    ],
+    "secs": 89
+   },
+   {
+    "n": 38,
+    "fail": [],
+    "secs": 107
+   }
+  ],
+  "bugs": {
+   "R01": [
+    "AC-01 display name must have 1–32 visible characters (trimmed)"
+   ],
+   "R02": [
+    "AC-05 muting stops the microphone audio reaching the other participant; unmuting restores it",
+    "AC-08 after leaving, the user can rejoin with a fresh call state"
+   ],
+   "R03": [
+    "AC-06 Stop video shows initials instead of video locally and remotely; Start video reverses it",
+    "AC-06 someone joining after Alice stopped video sees her initials"
+   ],
+   "R04": [
+    "AC-04 two people in the same room see each other's live video within 10s",
+    "AC-05 Mute shows \"Unmute\" and the muted icon locally and for the other participant; Unmute reverses it",
+    "AC-05 muting stops the microphone audio reaching the other participant; unmuting restores it",
+    "AC-06 Stop video shows initials instead of video locally and remotely; Start video reverses it",
+    "AC-06 stopping video stops picture reaching the other participant; starting restores it"
+   ],
+   "R05": [
+    "AC-07 message text is rendered as plain text, never as HTML"
+   ],
+   "R06": [
+    "AC-08 leaving stops camera+mic and returns to the lobby with \"You left the call\""
+   ],
+   "R07": [
+    "AC-08 others see the tile disappear, the count drop and \"<name> left\"",
+    "AC-08 closing the tab is also seen as leaving by the others",
+    "AC-08 after leaving, the user can rejoin with a fresh call state",
+    "AC-09 once someone leaves a full room, a new person can join"
+   ],
+   "R08": [
+    "AC-09 a fifth person stays in the lobby with \"Room is full\" and their camera is not left running"
+   ],
+   "R09": [
+    "AC-07 a message appears for everyone in the room as \"<sender>: <text>\"",
+    "AC-07 empty and whitespace-only messages are not sent",
+    "AC-07 a 500-character message is sent; 501 characters is rejected with \"Message too long\"",
+    "AC-07 message text is rendered as plain text, never as HTML",
+    "AC-07 messages do not leak to other rooms"
+   ],
+   "R10": [
+    "AC-10 timer starts at exactly 00:00 and rolls over into minutes (fake clock)",
+    "AC-10 timer measures time since *this* user joined, not since the call started"
+   ]
+  }
+ }
+}

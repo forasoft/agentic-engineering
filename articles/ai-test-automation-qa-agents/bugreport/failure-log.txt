@@ -1,0 +1,38 @@
+Nightly regression run, build 2026-12-20, Chromium 158 (new headless), @playwright/test 1.63.0
+Suite: 34 tests, 32 passed, 2 failed
+
+### AC-05 Mute stops sending audio and shows the muted icon locally and remotely; Unmute reverses it
+Error: expect(received).toBeLessThan(expected)
+
+Expected: < 0.0001
+Received:   0.5802579025846288
+
+Call Log:
+- Timeout 10000ms exceeded while waiting on the predicate
+
+  31 |     await expect(mutedIcon(localTile(bob))).toBeHidden();
+  32 |     // No audio energy reaches Bob any more (silence over a full 2 s window).
+> 33 |     await expect.poll(() => audioEnergyDuring(bob, 2000), { timeout: 10_000, intervals: [0] }).toBeLessThan(SILENCE);
+     |                                                                                                ^
+  34 |     // ...while video still flows (mute is audio-only).
+  35 |     await expectVideoPlaying(aliceAtBob);
+  36 |
+    at /tmp/h/run1_R02/tests/ac05-mute.spec.js:33:96
+
+### AC-05 someone joining after the user muted sees the muted icon on that user's tile
+Error: expect(received).toBeLessThan(expected)
+
+Expected: < 0.0001
+Received:   0.6893183710420816
+
+Call Log:
+- Timeout 10000ms exceeded while waiting on the predicate
+
+  57 |     const p0 = await receivedAudioPackets(bob);
+  58 |     await expect.poll(() => receivedAudioPackets(bob), { timeout: 10_000 }).toBeGreaterThan(p0);
+> 59 |     await expect.poll(() => audioEnergyDuring(bob, 2000), { timeout: 10_000, intervals: [0] }).toBeLessThan(SILENCE);
+     |                                                                                                ^
+  60 |   });
+  61 | });
+  62 |
+    at /tmp/h/run1_R02/tests/ac05-mute.spec.js:59:96

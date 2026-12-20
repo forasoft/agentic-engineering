@@ -1,0 +1,11 @@
+CLEAN {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":true,"AC-08":true,"AC-09":true,"AC-10":true}
+R01 {"AC-01":false,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":true,"AC-08":true,"AC-09":true,"AC-10":true}
+R02 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":false,"AC-06":true,"AC-07":true,"AC-08":true,"AC-09":true,"AC-10":true}
+R03 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":false,"AC-07":true,"AC-08":true,"AC-09":true,"AC-10":true}
+R04 {"AC-01":true,"AC-02/04":false,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":true,"AC-08":true,"AC-09":true,"AC-10":true}
+R05 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":false,"AC-08":true,"AC-09":true,"AC-10":true}
+R06 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":true,"AC-08":false,"AC-09":true,"AC-10":true}
+R07 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":true,"AC-08":false,"AC-09":true,"AC-10":true}
+R08 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":true,"AC-08":true,"AC-09":false,"AC-10":true}
+R09 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":false,"AC-08":true,"AC-09":true,"AC-10":true}
+R10 {"AC-01":true,"AC-02/04":true,"AC-03":true,"AC-05":true,"AC-06":true,"AC-07":true,"AC-08":true,"AC-09":true,"AC-10":false}
