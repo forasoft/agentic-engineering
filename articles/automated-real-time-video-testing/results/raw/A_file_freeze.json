@@ -1,0 +1,44 @@
+{
+  "pass": false,
+  "checks": {
+    "freeze": {
+      "pass": false,
+      "value": 2.033,
+      "detail": "longest time without new content 2033 ms at t=9.967 s (limit < 500 ms)"
+    },
+    "black": {
+      "pass": true,
+      "value": 0.0,
+      "detail": "longest black interval 0 ms; 0 black frames (content mean luma < 24)"
+    },
+    "frame_rate": {
+      "pass": false,
+      "value": 1,
+      "detail": "min distinct source frames in any 1 s window = 1 at t=9.933 s (need >= 25); median 30"
+    },
+    "quality": {
+      "pass": true,
+      "value": 0.9459,
+      "detail": "min 1 s mean SSIM(Y) 0.9459 at t=0.000 s; run median 0.9772 (drop 0.0313); need >= 0.50 and drop <= 0.20"
+    },
+    "av_sync": {
+      "pass": true,
+      "value": 0.2,
+      "detail": "38/40 markers measured; offset (audio-video) min 0.1 ms, max 0.2 ms, median 0.1 ms; allowed lead <= 45 ms, lag <= 125 ms"
+    },
+    "audio_gap": {
+      "pass": true,
+      "value": 0.0,
+      "detail": "longest silence (< -50 dBFS) 0 ms; audio level median -30.0 dBFS"
+    },
+    "continuity": {
+      "pass": false,
+      "value": 60,
+      "detail": "60 of 1200 source frames missing/undecodable (5.00%, limit 1%) e.g. [300, 301, 302, 303, 304, 305, 306, 307, 308, 309]; 1200 displayed frames, 0 with unreadable barcode"
+    },
+    "latency": {
+      "pass": null,
+      "detail": "not a live run"
+    }
+  }
+}

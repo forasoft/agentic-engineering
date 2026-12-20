@@ -1,0 +1,7 @@
+clean.mkv defaults_events=0 tuned:  freeze@-40dB=0
+freeze.mkv defaults_events=0 tuned:  freeze@-40dB=1
+black.mkv defaults_events=0 tuned:       1 black_start       1 freeze_start  freeze@-40dB=1
+fps_drop.mkv defaults_events=0 tuned:  freeze@-40dB=0
+quality_drop.mkv defaults_events=0 tuned:  freeze@-40dB=0
+av_lead120.mkv defaults_events=0 tuned:  freeze@-40dB=0
+audio_dropout.mkv defaults_events=0 tuned:       1 silence_start  freeze@-40dB=0

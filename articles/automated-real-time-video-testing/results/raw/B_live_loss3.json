@@ -1,0 +1,45 @@
+{
+  "pass": false,
+  "checks": {
+    "freeze": {
+      "pass": true,
+      "value": 0.133,
+      "detail": "longest interval without new content 133 ms at t=39.740s (limit < 500 ms); frozen intervals >= limit: []"
+    },
+    "black": {
+      "pass": true,
+      "value": 0.0,
+      "detail": "0 black frames; longest black interval 0 ms (limit < 200 ms); intervals >= limit: []"
+    },
+    "frame_rate": {
+      "pass": false,
+      "value": 4,
+      "detail": "minimum distinct source frames in any 1-s window: 4 (window starting t=32.707s; need >= 25)"
+    },
+    "quality": {
+      "pass": false,
+      "value": 0.22,
+      "detail": "min 1-s mean SSIM 0.220 (window at t=19.973s); run median 0.554; required >= max(0.50, median-0.20) = 0.500; per-frame min 0.151"
+    },
+    "av_sync": {
+      "pass": false,
+      "value": 100.062,
+      "detail": "32 markers measured (32 flashes, 40 beeps, 0 unpaired); audio-minus-video offset ms: min -33.3, median 0.1, max 100.1; allowed lead <= 45, lag <= 125; need >= 36 markers; violations (video t, ms): []"
+    },
+    "audio_gap": {
+      "pass": true,
+      "value": 0.02,
+      "detail": "longest silence (<-50 dBFS, 10 ms RMS) 20 ms at t=0.220s; median level -33.0 dBFS; limit < 200 ms"
+    },
+    "continuity": {
+      "pass": false,
+      "value": 16.5,
+      "detail": "198/1200 source frames missing or undecodable (16.50%, limit 1%); first missing: [24, 25, 26, 27, 28, 29, 34, 35, 38, 39, 85, 87, 99, 152, 153, 154, 155, 156, 157, 158]"
+    },
+    "latency": {
+      "pass": true,
+      "value": 11.827,
+      "detail": "1060 frames mapped; latency ms: median 7.2, p95 11.8 (limit 150), max 1078.4; median last 10 s - first 10 s = -0.6 ms (limit 50)"
+    }
+  }
+}

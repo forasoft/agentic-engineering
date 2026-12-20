@@ -1,0 +1,44 @@
+{
+  "pass": false,
+  "checks": {
+    "freeze": {
+      "pass": true,
+      "value": 0.034,
+      "detail": "longest interval without new content 34 ms at t=32.233s (limit < 500 ms); frozen intervals >= limit: []"
+    },
+    "black": {
+      "pass": true,
+      "value": 0.0,
+      "detail": "0 black frames; longest black interval 0 ms (limit < 200 ms); intervals >= limit: []"
+    },
+    "frame_rate": {
+      "pass": true,
+      "value": 30,
+      "detail": "minimum distinct source frames in any 1-s window: 30 (window starting t=-0.000s; need >= 25)"
+    },
+    "quality": {
+      "pass": true,
+      "value": 0.946,
+      "detail": "min 1-s mean SSIM 0.946 (window at t=-0.000s); run median 0.977; required >= max(0.50, median-0.20) = 0.777; per-frame min 0.925"
+    },
+    "av_sync": {
+      "pass": false,
+      "value": -119.938,
+      "detail": "39 markers measured (40 flashes, 39 beeps, 1 unpaired); audio-minus-video offset ms: min -119.9, median -119.9, max -119.9; allowed lead <= 45, lag <= 125; need >= 36 markers; violations (video t, ms): [(1.0, -119.9), (2.0, -119.9), (3.0, -119.9), (4.0, -119.9), (5.0, -119.9), (6.0, -119.9), (7.0, -119.9), (8.0, -119.9), (9.0, -119.9), (10.0, -119.9)]"
+    },
+    "audio_gap": {
+      "pass": true,
+      "value": 0.12,
+      "detail": "longest silence (<-50 dBFS, 10 ms RMS) 120 ms at t=39.880s; median level -33.0 dBFS; limit < 200 ms"
+    },
+    "continuity": {
+      "pass": true,
+      "value": 0.0,
+      "detail": "0/1200 source frames missing or undecodable (0.00%, limit 1%); first missing: []"
+    },
+    "latency": {
+      "pass": null,
+      "detail": "not a live run"
+    }
+  }
+}

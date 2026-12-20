@@ -1,0 +1,610 @@
+{
+ "date": "2026-12-20",
+ "defects": 10,
+ "controls": 6,
+ "A_caught": 10,
+ "B_caught": 10,
+ "naive_caught": 1,
+ "A_false": 0,
+ "B_false": 0,
+ "naive_false": 0,
+ "A_time_range": [
+  6.526499297,
+  9.305756607
+ ],
+ "B_time_range": [
+  11.29597902,
+  18.747714039
+ ],
+ "agents": {
+  "A": {
+   "tokens": 111999,
+   "tool_uses": 17,
+   "minutes": 9.8,
+   "lines": 550,
+   "runs_to_green": "~9 full runs (1 regression from a timestamp change)"
+  },
+  "B": {
+   "tokens": 124498,
+   "tool_uses": 35,
+   "minutes": 15.0,
+   "lines": 596,
+   "runs_to_green": "~3 dev runs + 3 confirmation per capture"
+  }
+ },
+ "ffmpeg_defaults_caught_file": 0,
+ "rows": [
+  {
+   "run": "clean",
+   "kind": "file",
+   "expected": null,
+   "naive_pass": true,
+   "A_pass": true,
+   "A_failed": [],
+   "A_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 29,
+    "quality": 0.9473,
+    "av_sync": 0.2,
+    "audio_gap": 0.0,
+    "continuity": 0,
+    "latency": null
+   },
+   "A_time": 8.825235301,
+   "B_pass": true,
+   "B_failed": [],
+   "B_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.947,
+    "av_sync": 1.0,
+    "audio_gap": 0.0,
+    "continuity": 0.0,
+    "latency": null
+   },
+   "B_time": 18.555052529
+  },
+  {
+   "run": "freeze",
+   "kind": "file",
+   "expected": "freeze",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "freeze",
+    "frame_rate",
+    "continuity"
+   ],
+   "A_vals": {
+    "freeze": 2.033,
+    "black": 0.0,
+    "frame_rate": 1,
+    "quality": 0.9459,
+    "av_sync": 0.2,
+    "audio_gap": 0.0,
+    "continuity": 60,
+    "latency": null
+   },
+   "A_time": 9.107015624,
+   "B_pass": false,
+   "B_failed": [
+    "freeze",
+    "frame_rate",
+    "continuity"
+   ],
+   "B_vals": {
+    "freeze": 2.033,
+    "black": 0.0,
+    "frame_rate": 1,
+    "quality": 0.945,
+    "av_sync": 1.0,
+    "audio_gap": 0.0,
+    "continuity": 5.0,
+    "latency": null
+   },
+   "B_time": 16.165396881
+  },
+  {
+   "run": "black",
+   "kind": "file",
+   "expected": "black",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "freeze",
+    "black",
+    "frame_rate",
+    "quality",
+    "continuity"
+   ],
+   "A_vals": {
+    "freeze": 1.0,
+    "black": 1.0,
+    "frame_rate": 0,
+    "quality": 0.0824,
+    "av_sync": 0.2,
+    "audio_gap": 0.0,
+    "continuity": 30,
+    "latency": null
+   },
+   "A_time": 9.051650836,
+   "B_pass": false,
+   "B_failed": [
+    "freeze",
+    "black",
+    "frame_rate",
+    "quality",
+    "continuity"
+   ],
+   "B_vals": {
+    "freeze": 1.0,
+    "black": 1.0,
+    "frame_rate": 0,
+    "quality": 0.086,
+    "av_sync": 1.0,
+    "audio_gap": 0.0,
+    "continuity": 2.5,
+    "latency": null
+   },
+   "B_time": 17.083443012
+  },
+  {
+   "run": "fps_drop",
+   "kind": "file",
+   "expected": "frame_rate",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "frame_rate",
+    "continuity"
+   ],
+   "A_vals": {
+    "freeze": 0.1,
+    "black": 0.0,
+    "frame_rate": 10,
+    "quality": 0.9463,
+    "av_sync": 0.2,
+    "audio_gap": 0.0,
+    "continuity": 80,
+    "latency": null
+   },
+   "A_time": 7.378552961,
+   "B_pass": false,
+   "B_failed": [
+    "frame_rate",
+    "continuity"
+   ],
+   "B_vals": {
+    "freeze": 0.1,
+    "black": 0.0,
+    "frame_rate": 10,
+    "quality": 0.946,
+    "av_sync": 1.0,
+    "audio_gap": 0.0,
+    "continuity": 6.667,
+    "latency": null
+   },
+   "B_time": 15.056632373
+  },
+  {
+   "run": "quality_drop",
+   "kind": "file",
+   "expected": "quality",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "quality"
+   ],
+   "A_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 29,
+    "quality": 0.309,
+    "av_sync": 0.2,
+    "audio_gap": 0.0,
+    "continuity": 0,
+    "latency": null
+   },
+   "A_time": 9.305756607,
+   "B_pass": false,
+   "B_failed": [
+    "quality"
+   ],
+   "B_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.309,
+    "av_sync": 1.0,
+    "audio_gap": 0.0,
+    "continuity": 0.0,
+    "latency": null
+   },
+   "B_time": 17.521781417
+  },
+  {
+   "run": "av_lead120",
+   "kind": "file",
+   "expected": "av_sync",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "av_sync"
+   ],
+   "A_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 29,
+    "quality": 0.9472,
+    "av_sync": -119.9,
+    "audio_gap": 0.12,
+    "continuity": 0,
+    "latency": null
+   },
+   "A_time": 8.09699193,
+   "B_pass": false,
+   "B_failed": [
+    "av_sync"
+   ],
+   "B_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.946,
+    "av_sync": -119.938,
+    "audio_gap": 0.12,
+    "continuity": 0.0,
+    "latency": null
+   },
+   "B_time": 18.747714039
+  },
+  {
+   "run": "av_lag40",
+   "kind": "file",
+   "expected": null,
+   "naive_pass": true,
+   "A_pass": true,
+   "A_failed": [],
+   "A_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 29,
+    "quality": 0.9455,
+    "av_sync": 40.1,
+    "audio_gap": 0.038,
+    "continuity": 0,
+    "latency": null
+   },
+   "A_time": 8.739034472,
+   "B_pass": true,
+   "B_failed": [],
+   "B_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.945,
+    "av_sync": 40.167,
+    "audio_gap": 0.03,
+    "continuity": 0.0,
+    "latency": null
+   },
+   "B_time": 16.462437297
+  },
+  {
+   "run": "av_drift",
+   "kind": "file",
+   "expected": "av_sync",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "av_sync"
+   ],
+   "A_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 29,
+    "quality": 0.9465,
+    "av_sync": 156.2,
+    "audio_gap": 0.0,
+    "continuity": 0,
+    "latency": null
+   },
+   "A_time": 8.923119559,
+   "B_pass": false,
+   "B_failed": [
+    "av_sync"
+   ],
+   "B_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.946,
+    "av_sync": 156.188,
+    "audio_gap": 0.0,
+    "continuity": 0.0,
+    "latency": null
+   },
+   "B_time": 16.821448612
+  },
+  {
+   "run": "audio_dropout",
+   "kind": "file",
+   "expected": "audio_gap",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "audio_gap"
+   ],
+   "A_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 29,
+    "quality": 0.9456,
+    "av_sync": 0.2,
+    "audio_gap": 0.8,
+    "continuity": 0,
+    "latency": null
+   },
+   "A_time": 7.335752978,
+   "B_pass": false,
+   "B_failed": [
+    "audio_gap"
+   ],
+   "B_vals": {
+    "freeze": 0.034,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.945,
+    "av_sync": 1.0,
+    "audio_gap": 0.8,
+    "continuity": 0.0,
+    "latency": null
+   },
+   "B_time": 12.767627917
+  },
+  {
+   "run": "clean_1",
+   "kind": "live",
+   "expected": null,
+   "naive_pass": true,
+   "A_pass": true,
+   "A_failed": [],
+   "A_vals": {
+    "freeze": 0.047,
+    "black": 0.006,
+    "frame_rate": 29,
+    "quality": 0.678,
+    "av_sync": 0.2,
+    "audio_gap": 0.012,
+    "continuity": 0,
+    "latency": 12.1
+   },
+   "A_time": 7.84104552,
+   "B_pass": true,
+   "B_failed": [],
+   "B_vals": {
+    "freeze": 0.033,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.677,
+    "av_sync": 0.125,
+    "audio_gap": 0.01,
+    "continuity": 0.0,
+    "latency": 12.085
+   },
+   "B_time": 17.747023407
+  },
+  {
+   "run": "clean_2",
+   "kind": "live",
+   "expected": null,
+   "naive_pass": true,
+   "A_pass": true,
+   "A_failed": [],
+   "A_vals": {
+    "freeze": 0.047,
+    "black": 0.006,
+    "frame_rate": 29,
+    "quality": 0.6775,
+    "av_sync": 0.2,
+    "audio_gap": 0.012,
+    "continuity": 0,
+    "latency": 12.0
+   },
+   "A_time": 8.322574681,
+   "B_pass": true,
+   "B_failed": [],
+   "B_vals": {
+    "freeze": 0.033,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.676,
+    "av_sync": 0.125,
+    "audio_gap": 0.01,
+    "continuity": 0.0,
+    "latency": 11.975
+   },
+   "B_time": 15.730919132
+  },
+  {
+   "run": "clean_3",
+   "kind": "live",
+   "expected": null,
+   "naive_pass": true,
+   "A_pass": true,
+   "A_failed": [],
+   "A_vals": {
+    "freeze": 0.047,
+    "black": 0.006,
+    "frame_rate": 29,
+    "quality": 0.6785,
+    "av_sync": 0.2,
+    "audio_gap": 0.012,
+    "continuity": 0,
+    "latency": 11.9
+   },
+   "A_time": 6.526499297,
+   "B_pass": true,
+   "B_failed": [],
+   "B_vals": {
+    "freeze": 0.033,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.677,
+    "av_sync": 0.125,
+    "audio_gap": 0.01,
+    "continuity": 0.0,
+    "latency": 11.902
+   },
+   "B_time": 11.310987108
+  },
+  {
+   "run": "jitter20",
+   "kind": "live",
+   "expected": null,
+   "naive_pass": true,
+   "A_pass": true,
+   "A_failed": [],
+   "A_vals": {
+    "freeze": 0.047,
+    "black": 0.006,
+    "frame_rate": 29,
+    "quality": 0.6935,
+    "av_sync": 0.2,
+    "audio_gap": 0.012,
+    "continuity": 0,
+    "latency": 30.4
+   },
+   "A_time": 6.608258585,
+   "B_pass": true,
+   "B_failed": [],
+   "B_vals": {
+    "freeze": 0.033,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.692,
+    "av_sync": 0.125,
+    "audio_gap": 0.01,
+    "continuity": 0.0,
+    "latency": 30.39
+   },
+   "B_time": 11.29597902
+  },
+  {
+   "run": "delay300",
+   "kind": "live",
+   "expected": "latency",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "latency"
+   ],
+   "A_vals": {
+    "freeze": 0.047,
+    "black": 0.006,
+    "frame_rate": 29,
+    "quality": 0.6783,
+    "av_sync": 0.2,
+    "audio_gap": 0.012,
+    "continuity": 0,
+    "latency": 313.0
+   },
+   "A_time": 6.539316715,
+   "B_pass": false,
+   "B_failed": [
+    "latency"
+   ],
+   "B_vals": {
+    "freeze": 0.033,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.677,
+    "av_sync": 0.125,
+    "audio_gap": 0.01,
+    "continuity": 0.0,
+    "latency": 313.003
+   },
+   "B_time": 11.374473801
+  },
+  {
+   "run": "delay_ramp",
+   "kind": "live",
+   "expected": "latency",
+   "naive_pass": true,
+   "A_pass": false,
+   "A_failed": [
+    "latency"
+   ],
+   "A_vals": {
+    "freeze": 0.047,
+    "black": 0.006,
+    "frame_rate": 29,
+    "quality": 0.6754,
+    "av_sync": 0.2,
+    "audio_gap": 0.012,
+    "continuity": 0,
+    "latency": 511.7
+   },
+   "A_time": 6.616514111,
+   "B_pass": false,
+   "B_failed": [
+    "latency"
+   ],
+   "B_vals": {
+    "freeze": 0.033,
+    "black": 0.0,
+    "frame_rate": 30,
+    "quality": 0.675,
+    "av_sync": 0.125,
+    "audio_gap": 0.01,
+    "continuity": 0.0,
+    "latency": 511.65
+   },
+   "B_time": 11.423123373
+  },
+  {
+   "run": "loss3",
+   "kind": "live",
+   "expected": "continuity",
+   "naive_pass": false,
+   "A_pass": false,
+   "A_failed": [
+    "frame_rate",
+    "quality",
+    "av_sync",
+    "continuity"
+   ],
+   "A_vals": {
+    "freeze": 0.133,
+    "black": 0.006,
+    "frame_rate": 4,
+    "quality": 0.2107,
+    "av_sync": 100.1,
+    "audio_gap": 0.02,
+    "continuity": 217,
+    "latency": 11.8
+   },
+   "A_time": 6.712910496,
+   "B_pass": false,
+   "B_failed": [
+    "frame_rate",
+    "quality",
+    "av_sync",
+    "continuity"
+   ],
+   "B_vals": {
+    "freeze": 0.133,
+    "black": 0.0,
+    "frame_rate": 4,
+    "quality": 0.22,
+    "av_sync": 100.062,
+    "audio_gap": 0.02,
+    "continuity": 16.5,
+    "latency": 11.827
+   },
+   "B_time": 13.79984923
+  }
+ ]
+}
