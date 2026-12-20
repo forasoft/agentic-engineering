@@ -1,0 +1,13 @@
+task,mutants,killed,kill_pct
+t01_sdp_codecs,19,18,94.7
+t02_webrtc_interval_quality,24,19,79.2
+t03_turn_relay_config,2,2,100.0
+t04_hls_master_playlist,2,2,100.0
+t05_hls_media_validate,24,20,83.3
+t06_ffmpeg_hls_gop,16,11,68.8
+t07_rtsp_reconnect_backoff,10,9,90.0
+t08_onvif_motion_event,14,11,78.6
+t09_archive_rotation,9,8,88.9
+t10_rtp_sequence_loss,29,21,72.4
+t11_av_sync_offset,18,15,83.3
+t12_fix_segment_lookup,10,10,100.0

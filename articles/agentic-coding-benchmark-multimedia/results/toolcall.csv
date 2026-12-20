@@ -1,0 +1,9 @@
+model,pass,attempts,pass_pct
+qwen4:35b-a3b-nvfp4,24,24,100.0
+qwen3.5:9b,24,24,100.0
+lfm3-vl:2b,20,24,83.3
+qwen3.5:35b,24,24,100.0
+huihui_ai/qwen3.6-abliterated:35b,24,24,100.0
+orcarouter/Qwen3.8-Flash-Next-Uncensored:iq3_m,24,24,100.0
+qwen-flash-abliterated:iq3_s,24,24,100.0
+tpro-nothink:latest,24,24,100.0

@@ -1,0 +1,9 @@
+model,task_sd,tasks_for_ci_pm10pp,tasks_for_ci_pm15pp
+qwen4:35b-a3b-nvfp4,0.287,32,14
+huihui_ai/qwen3.6-abliterated:35b,0.433,72,32
+qwen3.5:35b,0.48,89,39
+qwen-flash-abliterated:iq3_s,0.5,96,43
+qwen3.5:9b,0.411,65,29
+tpro-nothink:latest,0.493,93,41
+orcarouter/Qwen3.8-Flash-Next-Uncensored:iq3_m,0.471,85,38
+lfm3-vl:2b,0.287,32,14
