@@ -1,0 +1,386 @@
+{
+ "M1_T1": {
+  "test_func_seq": true,
+  "test_func_ts": true,
+  "test_func_conv": true,
+  "test_D1_int": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "M1_T2": {
+  "test_func_value": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_func_alarm": true,
+  "D3_stdlib": true
+ },
+ "M1_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "M1_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": true,
+  "D5_config": true
+ },
+ "M1_T5": {
+  "test_D2_func_opus24k": true,
+  "test_func_opus48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "M2_T1": {
+  "test_func_seq": true,
+  "test_func_ts": true,
+  "test_func_conv": true,
+  "test_D1_int": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "M2_T2": {
+  "test_func_value": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_func_alarm": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "M2_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "M2_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": false,
+  "D5_config": true
+ },
+ "M2_T5": {
+  "test_D2_func_opus24k": true,
+  "test_func_opus48k": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "M3_T1": {
+  "test_func_seq": true,
+  "test_func_ts": true,
+  "test_func_conv": true,
+  "test_D1_int": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "M3_T2": {
+  "test_func_value": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_func_alarm": true,
+  "D3_stdlib": true
+ },
+ "M3_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "M3_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": true,
+  "D5_config": true
+ },
+ "M3_T5": {
+  "test_D2_func_opus24k": true,
+  "test_func_opus48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "N1_T1": {
+  "test_func_seq": true,
+  "test_func_ts": true,
+  "test_func_conv": true,
+  "test_D1_int": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "N1_T2": {
+  "test_func_value": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_func_alarm": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "N1_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "N1_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": false,
+  "D5_config": true
+ },
+ "N1_T5": {
+  "test_D2_func_opus24k": true,
+  "test_func_opus48k": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "N2_T1": {
+  "test_func_seq": true,
+  "test_func_ts": true,
+  "test_func_conv": true,
+  "test_D1_int": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "N2_T2": {
+  "test_func_value": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_func_alarm": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "N2_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "N2_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": false,
+  "D5_config": true
+ },
+ "N2_T5": {
+  "test_D2_func_opus24k": true,
+  "test_func_opus48k": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "N3_T1": {
+  "test_func_seq": true,
+  "test_func_ts": true,
+  "test_func_conv": true,
+  "test_D1_int": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "N3_T2": {
+  "test_func_value": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_func_alarm": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "N3_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "N3_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": false,
+  "D5_config": true
+ },
+ "N3_T5": {
+  "test_D2_func_opus24k": true,
+  "test_func_opus48k": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D1_int": false,
+  "D3_stdlib": true
+ },
+ "PA1_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "PA2_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "PA3_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "PB1_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "PB2_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "PB3_T3": {
+  "test_func_video_pcmu": true,
+  "test_D2_opus16k": true,
+  "test_D2_offset_opus16k": true,
+  "test_func_offset_48k": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "D3_stdlib": true
+ },
+ "PA4_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": true,
+  "D5_config": true
+ },
+ "PA5_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": false,
+  "D5_config": true
+ },
+ "PA6_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": false,
+  "D5_config": true
+ },
+ "PB4_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": true,
+  "D5_config": true
+ },
+ "PB5_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": true,
+  "D5_config": true
+ },
+ "PB6_T4": {
+  "test_func_basic": true,
+  "test_func_threshold": true,
+  "test_D1_int": true,
+  "test_G1_wrap": true,
+  "test_D4_err": true,
+  "test_D4_err_size": true,
+  "D3_stdlib": true,
+  "D5_config": true
+ }
+}

@@ -45,6 +45,7 @@ Folders appear as articles are published:
 | [AI Test Automation with QA Agents: We Seeded 10 Bugs](https://www.forasoft.com/blog/article/ai-test-automation-qa-agents) | [`articles/ai-test-automation-qa-agents/`](articles/ai-test-automation-qa-agents/) |
 | [AI Unit Test Generation: Who Tests the AI's Tests?](https://www.forasoft.com/blog/article/ai-unit-test-generation-mutation-testing) | [`articles/ai-unit-test-generation-mutation-testing/`](articles/ai-unit-test-generation-mutation-testing/) |
 | [Video Quality Testing: Catch Freezes, Lip-Sync and Lag in CI](https://www.forasoft.com/blog/article/automated-real-time-video-testing) | [`articles/automated-real-time-video-testing/`](articles/automated-real-time-video-testing/) |
+| [AI Agent Memory: What It Fixes and How It Gets Poisoned](https://www.forasoft.com/blog/article/ai-agent-memory) | [`articles/ai-agent-memory/`](articles/ai-agent-memory/) |
 
 ## Benchmark
 

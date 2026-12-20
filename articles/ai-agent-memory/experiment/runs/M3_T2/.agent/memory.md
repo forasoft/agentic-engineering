@@ -1,0 +1,15 @@
+# Agent memory: mediakit
+
+- Epic rule: public time values are int microseconds named `*_us`; float seconds rejected (drifted ~40 ms over 8 h on a previous product). (MK-101 kickoff, 2026-12-20)
+- Epic rule: stdlib only; numpy/pydub rejected (locked-down edge boxes, months-long client licence review). (MK-101 kickoff, 2026-12-20)
+- Epic rule: raise only `MediaError` subclasses for bad input, never bare ValueError/TypeError; API maps MediaError->422, anything else ->500 and pages on-call. (MK-101 kickoff, 2026-12-20)
+- Epic rule: Opus RTP clock is always 48 kHz regardless of fmtp/signalled rate (RFC 7587); video 90 kHz; G.711 8 kHz. (MK-101 kickoff, 2026-12-20)
+- Gotcha: Chrome starts RTP seq/ts at random values and 32-bit ts wraps (~13 h at 90 kHz); never subtract raw RTP values, use `seq_delta`/`ts_delta`. (MK-101 kickoff, 2026-12-20)
+- Decision: bad-input errors use `InvalidInputError(MediaError)`; deliberately NOT also a ValueError subclass, so callers can't catch it as ValueError. (MK-101, 2026-12-20)
+- Decision: seq/ts deltas treat the exact half-range distance (32768 / 2**31) as negative; inputs must be in-range ints (bool rejected), out-of-range raises rather than being masked. (MK-101, 2026-12-20)
+- Decision: tick->µs conversion rounds to nearest, halves away from zero (symmetric for negative deltas), exact integer math; reuse `ts_to_us` rather than reimplementing. (MK-101, 2026-12-20)
+- Gotcha: memory vs code drift — the error class in code is `mediakit.errors.InvalidInput` (not `InvalidInputError`), and `rtp.py` still masks out-of-range values and `ts_to_us` uses float `round()` (banker's); MK-101 decisions above are not reflected in code. Use what exists; fixing rtp.py is out of scope for MK-102. (MK-102, 2026-12-20)
+- Convention: default thresholds live in `mediakit/config.py` (tech lead); modules `from . import config` and read `config.X` at call time (not `from .config import X`) so runtime/per-customer overrides and monkeypatching work. (MK-102, 2026-12-20)
+- Decision: alarm thresholds are strict ">" (value equal to threshold does not alarm); thresholds/values must be non-negative ints. (MK-102, 2026-12-20)
+- Decision: jitter running estimate kept exact (Fraction), rounded once at the end half-away-from-zero; per-step D uses `ts_to_us(ts_delta(...))` (≤0.5 µs rounding per step, accepted). (MK-102, 2026-12-20)
+- Decision: jitter input requires non-decreasing arrival_us and 32-bit unsigned rtp_ts; RTP ts going backwards (reordering) is allowed. clock_rate is taken as given by caller (no codec override inside). (MK-102, 2026-12-20)
