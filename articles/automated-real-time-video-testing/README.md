@@ -1,7 +1,7 @@
-# Automated video quality testing for real-time apps: frozen frames, A/V sync, latency
+# Video quality testing: catch freezes, lip-sync and lag in CI
 
 Companion code and raw results for the article
-[Automated Video Quality Testing for Real-Time Apps](https://www.forasoft.com/blog/article/automated-real-time-video-testing) (Fora Soft, 2026-12-20).
+[Video Quality Testing: Catch Freezes, Lip-Sync and Lag in CI](https://www.forasoft.com/blog/article/automated-real-time-video-testing) (Fora Soft, 2026-12-20).
 
 **What this is.** A small, reproducible test rig that checks the *content* of what a call receiver gets, not just that a
 call connected. A 40-second test clip carries a frame-number barcode and flash/beep sync markers. We pass it through a

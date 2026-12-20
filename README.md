@@ -44,7 +44,7 @@ Folders appear as articles are published:
 | [AI Agent Benchmark for Video Code: Inside FS-Bench v0.1](https://www.forasoft.com/blog/article/agentic-coding-benchmark-multimedia) | [`articles/agentic-coding-benchmark-multimedia/`](articles/agentic-coding-benchmark-multimedia/) |
 | [AI Test Automation with QA Agents: We Seeded 10 Bugs](https://www.forasoft.com/blog/article/ai-test-automation-qa-agents) | [`articles/ai-test-automation-qa-agents/`](articles/ai-test-automation-qa-agents/) |
 | [AI Unit Test Generation: Who Tests the AI's Tests?](https://www.forasoft.com/blog/article/ai-unit-test-generation-mutation-testing) | [`articles/ai-unit-test-generation-mutation-testing/`](articles/ai-unit-test-generation-mutation-testing/) |
-| [Automated Video Quality Testing for Real-Time Apps](https://www.forasoft.com/blog/article/automated-real-time-video-testing) | [`articles/automated-real-time-video-testing/`](articles/automated-real-time-video-testing/) |
+| [Video Quality Testing: Catch Freezes, Lip-Sync and Lag in CI](https://www.forasoft.com/blog/article/automated-real-time-video-testing) | [`articles/automated-real-time-video-testing/`](articles/automated-real-time-video-testing/) |
 
 ## Benchmark
 
