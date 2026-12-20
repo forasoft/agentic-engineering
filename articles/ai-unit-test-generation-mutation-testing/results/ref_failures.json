@@ -1,0 +1,436 @@
+[
+ {
+  "run": "B-r1",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_reordered_100_behind_across_wrap",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "B-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_forward_jump_within_3000_across_wrap",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "C-r1",
+  "module": "hls_validate",
+  "test": "tests.test_hls_validate::test_segment_rounding_rule[0.4-1-False]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "C-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_media_types_preserved",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r1",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_other_static_payload_types[3-GSM]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r1",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_other_static_payload_types[18-G729]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r1",
+  "module": "onvif_event",
+  "test": "tests.test_onvif_event::test_data_without_ismotion_item_is_not_motion",
+  "on_ref": "fail",
+  "on_shipped": "pass"
+ },
+ {
+  "run": "D-r1",
+  "module": "onvif_event",
+  "test": "tests.test_onvif_event::test_non_boolean_values_are_not_motion[TRUE]",
+  "on_ref": "fail",
+  "on_shipped": "pass"
+ },
+ {
+  "run": "D-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_port_with_port_count",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_other_static_payload_types_without_rtpmap[18-G729-8000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_other_static_payload_types_without_rtpmap[26-JPEG-90000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_other_static_payload_types_without_rtpmap[33-MP2T-90000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_non_rtp_media_section_does_not_crash",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "hls_validate",
+  "test": "tests.test_hls_validate::test_malformed_targetduration_is_reported_not_raised[#EXT-X-TARGETDURATION:abc]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "hls_validate",
+  "test": "tests.test_hls_validate::test_malformed_targetduration_is_reported_not_raised[#EXT-X-TARGETDURATION:]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "hls_validate",
+  "test": "tests.test_hls_validate::test_malformed_extinf_is_reported_not_raised",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r2",
+  "module": "onvif_event",
+  "test": "tests.test_onvif_event::test_missing_utc_time_gives_none",
+  "on_ref": "fail",
+  "on_shipped": "pass"
+ },
+ {
+  "run": "D-r2",
+  "module": "segment_lookup",
+  "test": "tests.test_segment_lookup::test_nan_time_returns_none",
+  "on_ref": "fail",
+  "on_shipped": "pass"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestBasicParsing::test_rtpmap_before_m_line_still_applies",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestStaticPayloadTypes::test_other_static_payload_types_do_not_crash[3-GSM-8000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestStaticPayloadTypes::test_other_static_payload_types_do_not_crash[18-G729-8000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestStaticPayloadTypes::test_other_static_payload_types_do_not_crash[26-JPEG-90000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestStaticPayloadTypes::test_other_static_payload_types_do_not_crash[32-MPV-90000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestStaticPayloadTypes::test_other_static_payload_types_do_not_crash[33-MP2T-90000]",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestRobustness::test_dynamic_pt_without_rtpmap_does_not_crash",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestRobustness::test_port_with_port_count",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs.TestRobustness::test_non_rtp_media_section_does_not_crash",
+  "on_ref": "fail",
+  "on_shipped": "fail"
+ },
+ {
+  "run": "D-r3",
+  "module": "onvif_event",
+  "test": "tests.test_onvif_event.TestParsing::test_missing_is_motion_item_means_no_motion",
+  "on_ref": "fail",
+  "on_shipped": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_session_level_rtpmap_is_ignored",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_application_section_without_payload_types",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "onvif_event",
+  "test": "tests.test_onvif_event::test_malformed_xml_raises_value_error",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_input_raises[-1]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_input_raises[65536]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_input_raises[1.5]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_input_raises[3]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_input_raises[None]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_input_raises[True]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r1",
+  "module": "segment_lookup",
+  "test": "tests.test_segment_lookup::test_nan_and_inf",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_full_webrtc_offer",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_crlf_line_endings_give_same_result",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_port_is_int_and_handles_port_count",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r2",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_dynamic_pt_without_rtpmap_is_skipped",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_full_browser_offer",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_data_channel_section_has_no_codecs",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_crlf_and_lf_give_same_result",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_types_of_fields",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_rtpmap_of_later_section_does_not_leak_backwards",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_session_level_rtpmap_ignored",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_port_with_number_of_ports",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "sdp_codecs",
+  "test": "tests.test_sdp_codecs::test_malformed_mline_raises",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "hls_validate",
+  "test": "tests.test_hls_validate::test_media_sequence_tag_without_value",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "onvif_event",
+  "test": "tests.test_onvif_event::test_invalid_xml_raises_value_error",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_reorder_window_boundary",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_very_large_jump_is_not_treated_as_wrap",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_resync_after_two_sequential_packets",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_values_raise[-1]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_values_raise[65536]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_values_raise[1.5]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_values_raise[1]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "rtp_loss",
+  "test": "tests.test_rtp_loss::test_invalid_values_raise[None]",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "segment_lookup",
+  "test": "tests.test_segment_lookup::test_nan_and_inf",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r3",
+  "module": "segment_lookup",
+  "test": "tests.test_segment_lookup::test_negative_duration_rejected",
+  "on_ref": "fail",
+  "on_own_impl": "pass"
+ }
+]

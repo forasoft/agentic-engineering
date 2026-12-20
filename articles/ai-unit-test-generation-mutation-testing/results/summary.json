@@ -1,0 +1,296 @@
+{
+ "A": {
+  "name": "Same model, spec + shipped code",
+  "per_run": [
+   {
+    "run": "A-r1",
+    "caught": 12,
+    "tests": 129,
+    "ref_fail": 0,
+    "killed": 335,
+    "total": 370,
+    "raw": 90.54054054054055,
+    "adj": 96.26436781609195,
+    "line": 99.32,
+    "branch": 95.0
+   },
+   {
+    "run": "A-r2",
+    "caught": 12,
+    "tests": 145,
+    "ref_fail": 0,
+    "killed": 336,
+    "total": 370,
+    "raw": 90.8108108108108,
+    "adj": 96.55172413793103,
+    "line": 99.32,
+    "branch": 95.0
+   },
+   {
+    "run": "A-r3",
+    "caught": 12,
+    "tests": 133,
+    "ref_fail": 0,
+    "killed": 335,
+    "total": 370,
+    "raw": 90.54054054054055,
+    "adj": 96.26436781609195,
+    "line": 99.32,
+    "branch": 95.0
+   }
+  ],
+  "agg": {
+   "caught": 12,
+   "tests": 135.66666666666666,
+   "ref_fail": 0,
+   "raw": 90.63063063063063,
+   "adj": 96.36015325670498,
+   "line": 99.32,
+   "branch": 95.0,
+   "caught_min": 12,
+   "caught_max": 12,
+   "adj_min": 96.26436781609195,
+   "adj_max": 96.55172413793103,
+   "tokens": 81894.66666666667,
+   "secs": 163,
+   "model": "Claude Opus 5.5"
+  }
+ },
+ "B": {
+  "name": "Same model, spec only",
+  "per_run": [
+   {
+    "run": "B-r1",
+    "caught": 12,
+    "tests": 179,
+    "ref_fail": 1,
+    "killed": 336,
+    "total": 370,
+    "raw": 90.8108108108108,
+    "adj": 96.55172413793103,
+    "line": 99.32,
+    "branch": 95.0
+   },
+   {
+    "run": "B-r2",
+    "caught": 12,
+    "tests": 159,
+    "ref_fail": 0,
+    "killed": 336,
+    "total": 370,
+    "raw": 90.8108108108108,
+    "adj": 96.55172413793103,
+    "line": 99.32,
+    "branch": 95.0
+   },
+   {
+    "run": "B-r3",
+    "caught": 12,
+    "tests": 150,
+    "ref_fail": 1,
+    "killed": 337,
+    "total": 370,
+    "raw": 91.08108108108108,
+    "adj": 96.83908045977012,
+    "line": 99.32,
+    "branch": 95.0
+   }
+  ],
+  "agg": {
+   "caught": 12,
+   "tests": 162.66666666666666,
+   "ref_fail": 0.6666666666666666,
+   "raw": 90.9009009009009,
+   "adj": 96.64750957854406,
+   "line": 99.32,
+   "branch": 95.0,
+   "caught_min": 12,
+   "caught_max": 12,
+   "adj_min": 96.55172413793103,
+   "adj_max": 96.83908045977012,
+   "tokens": 81270.33333333333,
+   "secs": 172.66666666666666,
+   "model": "Claude Opus 5.5"
+  }
+ },
+ "C": {
+  "name": "Different model, spec only",
+  "per_run": [
+   {
+    "run": "C-r1",
+    "caught": 12,
+    "tests": 151,
+    "ref_fail": 1,
+    "killed": 337,
+    "total": 370,
+    "raw": 91.08108108108108,
+    "adj": 96.83908045977012,
+    "line": 99.32,
+    "branch": 95.0
+   },
+   {
+    "run": "C-r2",
+    "caught": 12,
+    "tests": 124,
+    "ref_fail": 0,
+    "killed": 334,
+    "total": 370,
+    "raw": 90.27027027027027,
+    "adj": 95.97701149425288,
+    "line": 99.32,
+    "branch": 95.0
+   },
+   {
+    "run": "C-r3",
+    "caught": 12,
+    "tests": 132,
+    "ref_fail": 1,
+    "killed": 336,
+    "total": 370,
+    "raw": 90.8108108108108,
+    "adj": 96.55172413793103,
+    "line": 99.32,
+    "branch": 95.0
+   }
+  ],
+  "agg": {
+   "caught": 12,
+   "tests": 135.66666666666666,
+   "ref_fail": 0.6666666666666666,
+   "raw": 90.72072072072072,
+   "adj": 96.455938697318,
+   "line": 99.32,
+   "branch": 95.0,
+   "caught_min": 12,
+   "caught_max": 12,
+   "adj_min": 95.97701149425288,
+   "adj_max": 96.83908045977012,
+   "tokens": 73244.33333333333,
+   "secs": 83.33333333333333,
+   "model": "Claude Sonnet 5.5"
+  }
+ },
+ "D": {
+  "name": "Same model, code only (no spec)",
+  "per_run": [
+   {
+    "run": "D-r1",
+    "caught": 9,
+    "tests": 83,
+    "ref_fail": 4,
+    "killed": 325,
+    "total": 370,
+    "raw": 87.83783783783784,
+    "adj": 93.39080459770115,
+    "line": 98.7,
+    "branch": 93.16
+   },
+   {
+    "run": "D-r2",
+    "caught": 9,
+    "tests": 100,
+    "ref_fail": 10,
+    "killed": 326,
+    "total": 370,
+    "raw": 88.10810810810811,
+    "adj": 93.67816091954023,
+    "line": 99.38,
+    "branch": 97.16
+   },
+   {
+    "run": "D-r3",
+    "caught": 9,
+    "tests": 94,
+    "ref_fail": 10,
+    "killed": 325,
+    "total": 370,
+    "raw": 87.83783783783784,
+    "adj": 93.39080459770115,
+    "line": 99.38,
+    "branch": 95.16
+   }
+  ],
+  "agg": {
+   "caught": 9,
+   "tests": 92.33333333333333,
+   "ref_fail": 8,
+   "raw": 87.92792792792793,
+   "adj": 93.48659003831418,
+   "line": 99.15333333333334,
+   "branch": 95.16,
+   "caught_min": 9,
+   "caught_max": 9,
+   "adj_min": 93.39080459770115,
+   "adj_max": 93.67816091954023,
+   "tokens": 74872,
+   "secs": 117.33333333333333,
+   "model": "Claude Opus 5.5"
+  }
+ },
+ "E": {
+  "name": "Same agent writes code, then its tests",
+  "per_run": [
+   {
+    "run": "E-r1",
+    "caught": 12,
+    "tests": 96,
+    "ref_fail": 10,
+    "killed": 337,
+    "total": 370,
+    "raw": 91.08108108108108,
+    "adj": 96.83908045977012,
+    "line": 100.0,
+    "branch": 96.0
+   },
+   {
+    "run": "E-r2",
+    "caught": 12,
+    "tests": 112,
+    "ref_fail": 5,
+    "killed": 335,
+    "total": 370,
+    "raw": 90.54054054054055,
+    "adj": 96.26436781609195,
+    "line": 99.32,
+    "branch": 95.0
+   },
+   {
+    "run": "E-r3",
+    "caught": 12,
+    "tests": 130,
+    "ref_fail": 20,
+    "killed": 336,
+    "total": 370,
+    "raw": 90.8108108108108,
+    "adj": 96.55172413793103,
+    "line": 99.32,
+    "branch": 95.0
+   }
+  ],
+  "agg": {
+   "caught": 12,
+   "tests": 112.66666666666667,
+   "ref_fail": 11.666666666666666,
+   "raw": 90.8108108108108,
+   "adj": 96.55172413793103,
+   "line": 99.54666666666667,
+   "branch": 95.33333333333333,
+   "caught_min": 12,
+   "caught_max": 12,
+   "adj_min": 96.26436781609195,
+   "adj_max": 96.83908045977012,
+   "tokens": 77807,
+   "secs": 150.33333333333334,
+   "model": "Claude Opus 5.5"
+  }
+ },
+ "equivalent_mutants": {
+  "sdp_codecs": 3,
+  "hls_validate": 14,
+  "onvif_event": 4,
+  "rtp_loss": 1,
+  "segment_lookup": 0
+ },
+ "total_mutants": 370,
+ "defects": 12
+}

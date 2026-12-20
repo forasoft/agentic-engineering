@@ -1,0 +1,14 @@
+{
+ "sdp_eager_fallback": "sdp_codecs",
+ "sdp_global_rtpmap": "sdp_codecs",
+ "sdp_channels_default_1": "sdp_codecs",
+ "hls_truncate_duration": "hls_validate",
+ "hls_no_media_sequence_check": "hls_validate",
+ "hls_bankers_rounding": "hls_validate",
+ "onvif_ignores_state": "onvif_event",
+ "onvif_only_true_string": "onvif_event",
+ "onvif_topic_not_stripped": "onvif_event",
+ "rtp_no_wrap": "rtp_loss",
+ "seg_float_accumulation": "segment_lookup",
+ "seg_closed_interval": "segment_lookup"
+}

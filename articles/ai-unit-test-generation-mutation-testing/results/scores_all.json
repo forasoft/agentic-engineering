@@ -1,0 +1,2426 @@
+{
+ "suites": [
+  {
+   "run": "A-r1",
+   "mode": "A",
+   "module": "sdp_codecs",
+   "tests": 17,
+   "fail_on_ref": 0,
+   "clean_tests": 17,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "A-r1",
+   "mode": "A",
+   "module": "hls_validate",
+   "tests": 42,
+   "fail_on_ref": 0,
+   "clean_tests": 42,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "A-r1",
+   "mode": "A",
+   "module": "onvif_event",
+   "tests": 23,
+   "fail_on_ref": 0,
+   "clean_tests": 23,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 102,
+    "survived": 10,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "A-r1",
+   "mode": "A",
+   "module": "rtp_loss",
+   "tests": 19,
+   "fail_on_ref": 0,
+   "clean_tests": 19,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 48,
+    "survived": 8,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "A-r1",
+   "mode": "A",
+   "module": "segment_lookup",
+   "tests": 28,
+   "fail_on_ref": 0,
+   "clean_tests": 28,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "A-r2",
+   "mode": "A",
+   "module": "sdp_codecs",
+   "tests": 22,
+   "fail_on_ref": 0,
+   "clean_tests": 22,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "A-r2",
+   "mode": "A",
+   "module": "hls_validate",
+   "tests": 41,
+   "fail_on_ref": 0,
+   "clean_tests": 41,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "A-r2",
+   "mode": "A",
+   "module": "onvif_event",
+   "tests": 30,
+   "fail_on_ref": 0,
+   "clean_tests": 30,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 103,
+    "survived": 9,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "A-r2",
+   "mode": "A",
+   "module": "rtp_loss",
+   "tests": 26,
+   "fail_on_ref": 0,
+   "clean_tests": 26,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 48,
+    "survived": 8,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "A-r2",
+   "mode": "A",
+   "module": "segment_lookup",
+   "tests": 26,
+   "fail_on_ref": 0,
+   "clean_tests": 26,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "A-r3",
+   "mode": "A",
+   "module": "sdp_codecs",
+   "tests": 18,
+   "fail_on_ref": 0,
+   "clean_tests": 18,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "A-r3",
+   "mode": "A",
+   "module": "hls_validate",
+   "tests": 43,
+   "fail_on_ref": 0,
+   "clean_tests": 43,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "A-r3",
+   "mode": "A",
+   "module": "onvif_event",
+   "tests": 25,
+   "fail_on_ref": 0,
+   "clean_tests": 25,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 102,
+    "survived": 10,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "A-r3",
+   "mode": "A",
+   "module": "rtp_loss",
+   "tests": 23,
+   "fail_on_ref": 0,
+   "clean_tests": 23,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 48,
+    "survived": 8,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "A-r3",
+   "mode": "A",
+   "module": "segment_lookup",
+   "tests": 24,
+   "fail_on_ref": 0,
+   "clean_tests": 24,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "B-r1",
+   "mode": "B",
+   "module": "sdp_codecs",
+   "tests": 25,
+   "fail_on_ref": 0,
+   "clean_tests": 25,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "B-r1",
+   "mode": "B",
+   "module": "hls_validate",
+   "tests": 52,
+   "fail_on_ref": 0,
+   "clean_tests": 52,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "B-r1",
+   "mode": "B",
+   "module": "onvif_event",
+   "tests": 31,
+   "fail_on_ref": 0,
+   "clean_tests": 31,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 102,
+    "survived": 10,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "B-r1",
+   "mode": "B",
+   "module": "rtp_loss",
+   "tests": 31,
+   "fail_on_ref": 1,
+   "clean_tests": 30,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 49,
+    "survived": 7,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35"
+   ]
+  },
+  {
+   "run": "B-r1",
+   "mode": "B",
+   "module": "segment_lookup",
+   "tests": 40,
+   "fail_on_ref": 0,
+   "clean_tests": 40,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "B-r2",
+   "mode": "B",
+   "module": "sdp_codecs",
+   "tests": 19,
+   "fail_on_ref": 0,
+   "clean_tests": 19,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "B-r2",
+   "mode": "B",
+   "module": "hls_validate",
+   "tests": 50,
+   "fail_on_ref": 0,
+   "clean_tests": 50,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "B-r2",
+   "mode": "B",
+   "module": "onvif_event",
+   "tests": 33,
+   "fail_on_ref": 0,
+   "clean_tests": 33,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 103,
+    "survived": 9,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "B-r2",
+   "mode": "B",
+   "module": "rtp_loss",
+   "tests": 25,
+   "fail_on_ref": 0,
+   "clean_tests": 25,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 48,
+    "survived": 8,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "B-r2",
+   "mode": "B",
+   "module": "segment_lookup",
+   "tests": 32,
+   "fail_on_ref": 0,
+   "clean_tests": 32,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "B-r3",
+   "mode": "B",
+   "module": "sdp_codecs",
+   "tests": 20,
+   "fail_on_ref": 0,
+   "clean_tests": 20,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "B-r3",
+   "mode": "B",
+   "module": "hls_validate",
+   "tests": 43,
+   "fail_on_ref": 0,
+   "clean_tests": 43,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "B-r3",
+   "mode": "B",
+   "module": "onvif_event",
+   "tests": 24,
+   "fail_on_ref": 0,
+   "clean_tests": 24,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 103,
+    "survived": 9,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "B-r3",
+   "mode": "B",
+   "module": "rtp_loss",
+   "tests": 31,
+   "fail_on_ref": 1,
+   "clean_tests": 30,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 49,
+    "survived": 7,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35"
+   ]
+  },
+  {
+   "run": "B-r3",
+   "mode": "B",
+   "module": "segment_lookup",
+   "tests": 32,
+   "fail_on_ref": 0,
+   "clean_tests": 32,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "C-r1",
+   "mode": "C",
+   "module": "sdp_codecs",
+   "tests": 22,
+   "fail_on_ref": 0,
+   "clean_tests": 22,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "C-r1",
+   "mode": "C",
+   "module": "hls_validate",
+   "tests": 43,
+   "fail_on_ref": 1,
+   "clean_tests": 42,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "C-r1",
+   "mode": "C",
+   "module": "onvif_event",
+   "tests": 28,
+   "fail_on_ref": 0,
+   "clean_tests": 28,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 103,
+    "survived": 9,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "C-r1",
+   "mode": "C",
+   "module": "rtp_loss",
+   "tests": 31,
+   "fail_on_ref": 0,
+   "clean_tests": 31,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 49,
+    "survived": 7,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35"
+   ]
+  },
+  {
+   "run": "C-r1",
+   "mode": "C",
+   "module": "segment_lookup",
+   "tests": 27,
+   "fail_on_ref": 0,
+   "clean_tests": 27,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "C-r2",
+   "mode": "C",
+   "module": "sdp_codecs",
+   "tests": 16,
+   "fail_on_ref": 0,
+   "clean_tests": 16,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "C-r2",
+   "mode": "C",
+   "module": "hls_validate",
+   "tests": 38,
+   "fail_on_ref": 0,
+   "clean_tests": 38,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "C-r2",
+   "mode": "C",
+   "module": "onvif_event",
+   "tests": 27,
+   "fail_on_ref": 0,
+   "clean_tests": 27,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 102,
+    "survived": 10,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "C-r2",
+   "mode": "C",
+   "module": "rtp_loss",
+   "tests": 24,
+   "fail_on_ref": 0,
+   "clean_tests": 24,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 47,
+    "survived": 9,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_19",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "C-r2",
+   "mode": "C",
+   "module": "segment_lookup",
+   "tests": 19,
+   "fail_on_ref": 0,
+   "clean_tests": 19,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "C-r3",
+   "mode": "C",
+   "module": "sdp_codecs",
+   "tests": 18,
+   "fail_on_ref": 1,
+   "clean_tests": 17,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "C-r3",
+   "mode": "C",
+   "module": "hls_validate",
+   "tests": 41,
+   "fail_on_ref": 0,
+   "clean_tests": 41,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "C-r3",
+   "mode": "C",
+   "module": "onvif_event",
+   "tests": 27,
+   "fail_on_ref": 0,
+   "clean_tests": 27,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 103,
+    "survived": 9,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_50",
+    "onvif_event.x_parse_motion_event__mutmut_51",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "C-r3",
+   "mode": "C",
+   "module": "rtp_loss",
+   "tests": 26,
+   "fail_on_ref": 0,
+   "clean_tests": 26,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 48,
+    "survived": 8,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "C-r3",
+   "mode": "C",
+   "module": "segment_lookup",
+   "tests": 20,
+   "fail_on_ref": 0,
+   "clean_tests": 20,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "D-r1",
+   "mode": "D",
+   "module": "sdp_codecs",
+   "tests": 15,
+   "fail_on_ref": 2,
+   "clean_tests": 13,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "D-r1",
+   "mode": "D",
+   "module": "hls_validate",
+   "tests": 17,
+   "fail_on_ref": 0,
+   "clean_tests": 17,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": false,
+    "hls_bankers_rounding": false
+   },
+   "line_cov": 96.9,
+   "branch_cov": 95.8,
+   "mutation": {
+    "killed": 84,
+    "survived": 19,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_32",
+    "hls_validate.x_validate_media_playlist__mutmut_33",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_44",
+    "hls_validate.x_validate_media_playlist__mutmut_45",
+    "hls_validate.x_validate_media_playlist__mutmut_46",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "D-r1",
+   "mode": "D",
+   "module": "onvif_event",
+   "tests": 17,
+   "fail_on_ref": 2,
+   "clean_tests": 15,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": false,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 70.0,
+   "mutation": {
+    "killed": 101,
+    "survived": 11,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_75",
+    "onvif_event.x_parse_motion_event__mutmut_76",
+    "onvif_event.x_parse_motion_event__mutmut_77",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "D-r1",
+   "mode": "D",
+   "module": "rtp_loss",
+   "tests": 14,
+   "fail_on_ref": 0,
+   "clean_tests": 14,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 44,
+    "survived": 12,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_19",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_26",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_31",
+    "rtp_loss.x_count_lost__mutmut_33",
+    "rtp_loss.x_count_lost__mutmut_34",
+    "rtp_loss.x_count_lost__mutmut_35"
+   ]
+  },
+  {
+   "run": "D-r1",
+   "mode": "D",
+   "module": "segment_lookup",
+   "tests": 20,
+   "fail_on_ref": 0,
+   "clean_tests": 20,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "D-r2",
+   "mode": "D",
+   "module": "sdp_codecs",
+   "tests": 20,
+   "fail_on_ref": 5,
+   "clean_tests": 15,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "D-r2",
+   "mode": "D",
+   "module": "hls_validate",
+   "tests": 22,
+   "fail_on_ref": 3,
+   "clean_tests": 19,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": false,
+    "hls_bankers_rounding": false
+   },
+   "line_cov": 96.9,
+   "branch_cov": 95.8,
+   "mutation": {
+    "killed": 84,
+    "survived": 19,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_32",
+    "hls_validate.x_validate_media_playlist__mutmut_33",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_44",
+    "hls_validate.x_validate_media_playlist__mutmut_45",
+    "hls_validate.x_validate_media_playlist__mutmut_46",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "D-r2",
+   "mode": "D",
+   "module": "onvif_event",
+   "tests": 16,
+   "fail_on_ref": 1,
+   "clean_tests": 15,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": false,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 90.0,
+   "mutation": {
+    "killed": 102,
+    "survived": 10,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_75",
+    "onvif_event.x_parse_motion_event__mutmut_76",
+    "onvif_event.x_parse_motion_event__mutmut_77",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "D-r2",
+   "mode": "D",
+   "module": "rtp_loss",
+   "tests": 17,
+   "fail_on_ref": 0,
+   "clean_tests": 17,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 44,
+    "survived": 12,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_19",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_26",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_31",
+    "rtp_loss.x_count_lost__mutmut_33",
+    "rtp_loss.x_count_lost__mutmut_34",
+    "rtp_loss.x_count_lost__mutmut_35"
+   ]
+  },
+  {
+   "run": "D-r2",
+   "mode": "D",
+   "module": "segment_lookup",
+   "tests": 25,
+   "fail_on_ref": 1,
+   "clean_tests": 24,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [],
+   "note": "first mutmut pass returned 0/0 (harness glitch); re-run by hand 2026-12-20: 17/17"
+  },
+  {
+   "run": "D-r3",
+   "mode": "D",
+   "module": "sdp_codecs",
+   "tests": 24,
+   "fail_on_ref": 9,
+   "clean_tests": 15,
+   "shipped_caught": true,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "D-r3",
+   "mode": "D",
+   "module": "hls_validate",
+   "tests": 22,
+   "fail_on_ref": 0,
+   "clean_tests": 22,
+   "shipped_caught": true,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": false,
+    "hls_bankers_rounding": false
+   },
+   "line_cov": 96.9,
+   "branch_cov": 95.8,
+   "mutation": {
+    "killed": 84,
+    "survived": 19,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_32",
+    "hls_validate.x_validate_media_playlist__mutmut_33",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_44",
+    "hls_validate.x_validate_media_playlist__mutmut_45",
+    "hls_validate.x_validate_media_playlist__mutmut_46",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "D-r3",
+   "mode": "D",
+   "module": "onvif_event",
+   "tests": 15,
+   "fail_on_ref": 1,
+   "clean_tests": 14,
+   "shipped_caught": true,
+   "defects": {
+    "onvif_ignores_state": false,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 80.0,
+   "mutation": {
+    "killed": 101,
+    "survived": 11,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_75",
+    "onvif_event.x_parse_motion_event__mutmut_76",
+    "onvif_event.x_parse_motion_event__mutmut_77",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "D-r3",
+   "mode": "D",
+   "module": "rtp_loss",
+   "tests": 14,
+   "fail_on_ref": 0,
+   "clean_tests": 14,
+   "shipped_caught": true,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 44,
+    "survived": 12,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_19",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_26",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_31",
+    "rtp_loss.x_count_lost__mutmut_33",
+    "rtp_loss.x_count_lost__mutmut_34",
+    "rtp_loss.x_count_lost__mutmut_35"
+   ]
+  },
+  {
+   "run": "D-r3",
+   "mode": "D",
+   "module": "segment_lookup",
+   "tests": 19,
+   "fail_on_ref": 0,
+   "clean_tests": 19,
+   "shipped_caught": true,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "E-r1",
+   "mode": "E",
+   "module": "sdp_codecs",
+   "tests": 14,
+   "fail_on_ref": 2,
+   "clean_tests": 12,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 79,
+    "survived": 3,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "E-r1",
+   "mode": "E",
+   "module": "hls_validate",
+   "tests": 25,
+   "fail_on_ref": 0,
+   "clean_tests": 25,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "E-r1",
+   "mode": "E",
+   "module": "onvif_event",
+   "tests": 16,
+   "fail_on_ref": 1,
+   "clean_tests": 15,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 80.0,
+   "mutation": {
+    "killed": 104,
+    "survived": 8,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "E-r1",
+   "mode": "E",
+   "module": "rtp_loss",
+   "tests": 20,
+   "fail_on_ref": 6,
+   "clean_tests": 14,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 48,
+    "survived": 8,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "E-r1",
+   "mode": "E",
+   "module": "segment_lookup",
+   "tests": 21,
+   "fail_on_ref": 1,
+   "clean_tests": 20,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "E-r2",
+   "mode": "E",
+   "module": "sdp_codecs",
+   "tests": 15,
+   "fail_on_ref": 4,
+   "clean_tests": 11,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 75,
+    "survived": 7,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_7",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_11",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_73",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_74"
+   ]
+  },
+  {
+   "run": "E-r2",
+   "mode": "E",
+   "module": "hls_validate",
+   "tests": 33,
+   "fail_on_ref": 0,
+   "clean_tests": 33,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "E-r2",
+   "mode": "E",
+   "module": "onvif_event",
+   "tests": 23,
+   "fail_on_ref": 0,
+   "clean_tests": 23,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 105,
+    "survived": 7,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "E-r2",
+   "mode": "E",
+   "module": "rtp_loss",
+   "tests": 17,
+   "fail_on_ref": 1,
+   "clean_tests": 16,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 49,
+    "survived": 7,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35"
+   ]
+  },
+  {
+   "run": "E-r2",
+   "mode": "E",
+   "module": "segment_lookup",
+   "tests": 24,
+   "fail_on_ref": 0,
+   "clean_tests": 24,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  },
+  {
+   "run": "E-r3",
+   "mode": "E",
+   "module": "sdp_codecs",
+   "tests": 20,
+   "fail_on_ref": 8,
+   "clean_tests": 12,
+   "defects": {
+    "sdp_eager_fallback": true,
+    "sdp_global_rtpmap": true,
+    "sdp_channels_default_1": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 78,
+    "survived": 4,
+    "total": 82,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_22",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_29",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_30",
+    "sdp_codecs.x_parse_sdp_codecs__mutmut_31"
+   ]
+  },
+  {
+   "run": "E-r3",
+   "mode": "E",
+   "module": "hls_validate",
+   "tests": 41,
+   "fail_on_ref": 1,
+   "clean_tests": 40,
+   "defects": {
+    "hls_truncate_duration": true,
+    "hls_no_media_sequence_check": true,
+    "hls_bankers_rounding": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 89,
+    "survived": 14,
+    "total": 103,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "hls_validate.x_validate_media_playlist__mutmut_14",
+    "hls_validate.x_validate_media_playlist__mutmut_16",
+    "hls_validate.x_validate_media_playlist__mutmut_26",
+    "hls_validate.x_validate_media_playlist__mutmut_27",
+    "hls_validate.x_validate_media_playlist__mutmut_29",
+    "hls_validate.x_validate_media_playlist__mutmut_38",
+    "hls_validate.x_validate_media_playlist__mutmut_39",
+    "hls_validate.x_validate_media_playlist__mutmut_41",
+    "hls_validate.x_validate_media_playlist__mutmut_56",
+    "hls_validate.x_validate_media_playlist__mutmut_57",
+    "hls_validate.x_validate_media_playlist__mutmut_59",
+    "hls_validate.x_validate_media_playlist__mutmut_70",
+    "hls_validate.x_validate_media_playlist__mutmut_71",
+    "hls_validate.x_validate_media_playlist__mutmut_73"
+   ]
+  },
+  {
+   "run": "E-r3",
+   "mode": "E",
+   "module": "onvif_event",
+   "tests": 20,
+   "fail_on_ref": 1,
+   "clean_tests": 19,
+   "defects": {
+    "onvif_ignores_state": true,
+    "onvif_only_true_string": true,
+    "onvif_topic_not_stripped": true
+   },
+   "line_cov": 96.6,
+   "branch_cov": 75.0,
+   "mutation": {
+    "killed": 104,
+    "survived": 8,
+    "total": 112,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "onvif_event.x__local__mutmut_4",
+    "onvif_event.x__local__mutmut_5",
+    "onvif_event.x__local__mutmut_7",
+    "onvif_event.x__local__mutmut_8",
+    "onvif_event.x_parse_motion_event__mutmut_12",
+    "onvif_event.x_parse_motion_event__mutmut_13",
+    "onvif_event.x_parse_motion_event__mutmut_61",
+    "onvif_event.x_parse_motion_event__mutmut_85"
+   ]
+  },
+  {
+   "run": "E-r3",
+   "mode": "E",
+   "module": "rtp_loss",
+   "tests": 25,
+   "fail_on_ref": 8,
+   "clean_tests": 17,
+   "defects": {
+    "rtp_no_wrap": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 48,
+    "survived": 8,
+    "total": 56,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": [
+    "rtp_loss.x_count_lost__mutmut_15",
+    "rtp_loss.x_count_lost__mutmut_16",
+    "rtp_loss.x_count_lost__mutmut_17",
+    "rtp_loss.x_count_lost__mutmut_25",
+    "rtp_loss.x_count_lost__mutmut_27",
+    "rtp_loss.x_count_lost__mutmut_28",
+    "rtp_loss.x_count_lost__mutmut_35",
+    "rtp_loss.x_count_lost__mutmut_37"
+   ]
+  },
+  {
+   "run": "E-r3",
+   "mode": "E",
+   "module": "segment_lookup",
+   "tests": 24,
+   "fail_on_ref": 2,
+   "clean_tests": 22,
+   "defects": {
+    "seg_float_accumulation": true,
+    "seg_closed_interval": true
+   },
+   "line_cov": 100.0,
+   "branch_cov": 100.0,
+   "mutation": {
+    "killed": 17,
+    "survived": 0,
+    "total": 17,
+    "no_tests": 0,
+    "suspicious": 0
+   },
+   "survivors": []
+  }
+ ],
+ "own_impl": [
+  {
+   "run": "E-r1",
+   "module": "sdp_codecs",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r1",
+   "module": "hls_validate",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r1",
+   "module": "onvif_event",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r1",
+   "module": "rtp_loss",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r1",
+   "module": "segment_lookup",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r2",
+   "module": "sdp_codecs",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r2",
+   "module": "hls_validate",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r2",
+   "module": "onvif_event",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r2",
+   "module": "rtp_loss",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r2",
+   "module": "segment_lookup",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r3",
+   "module": "sdp_codecs",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r3",
+   "module": "hls_validate",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r3",
+   "module": "onvif_event",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r3",
+   "module": "rtp_loss",
+   "checker": "PASS"
+  },
+  {
+   "run": "E-r3",
+   "module": "segment_lookup",
+   "checker": "PASS"
+  }
+ ]
+}

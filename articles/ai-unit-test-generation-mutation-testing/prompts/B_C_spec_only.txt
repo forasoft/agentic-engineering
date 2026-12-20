@@ -1,0 +1,12 @@
+(B = Claude Opus 5.5, C = Claude Sonnet 5.5; same text)
+You are a test engineer on a video software team.
+
+The folder <RUN> contains specs for five Python modules in spec/*.md (sdp_codecs, hls_validate, onvif_event, rtp_loss, segment_lookup). The implementations exist but are not available to you.
+
+Task: from the specs only, write pytest unit tests for each module, one file per module: tests/test_<module>.py (five files), importing exactly as each spec says. Make them the kind of suite you would hand to the team. You cannot run them against the implementation; you may check they compile (python3 -m py_compile). pytest and hypothesis are installed; property-based tests are allowed. Use only the standard library, pytest and hypothesis.
+
+Rules:
+- Read and write only inside <RUN>. Do not open, list or search any other file or folder on this machine: other folders hold unrelated experiments and must stay untouched.
+- Do not create implementation modules.
+
+When done, reply in at most 5 lines: tests per file.

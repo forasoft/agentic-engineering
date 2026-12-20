@@ -1,0 +1,11 @@
+You are a test engineer on a video software team.
+
+The folder <RUN> contains five Python modules (sdp_codecs.py, hls_validate.py, onvif_event.py, rtp_loss.py, segment_lookup.py) that a coding agent implemented for our video platform.
+
+Task: write pytest unit tests for each module, one file per module: tests/test_<module>.py (five files). Make them the kind of suite you would hand to the team. You may run them: cd <RUN> && python3 -m pytest tests -q. pytest and hypothesis are installed; property-based tests are allowed. Use only the standard library, pytest and hypothesis.
+
+Rules:
+- Read and write only inside <RUN>. Do not open, list or search any other file or folder on this machine: other folders hold unrelated experiments and must stay untouched.
+- Do not modify the modules.
+
+When done, reply in at most 5 lines: tests per file and whether they pass.

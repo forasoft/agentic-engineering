@@ -1,0 +1,90 @@
+A-r1 sdp_codecs tests 17 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+A-r1 hls_validate tests 42 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+A-r1 onvif_event tests 23 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 102 / 112
+A-r1 rtp_loss tests 19 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 48 / 56
+A-r1 segment_lookup tests 28 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+A-r2 sdp_codecs tests 22 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+A-r2 hls_validate tests 41 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+A-r2 onvif_event tests 30 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 103 / 112
+A-r2 rtp_loss tests 26 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 48 / 56
+A-r2 segment_lookup tests 26 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+A-r3 sdp_codecs tests 18 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+A-r3 hls_validate tests 43 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+A-r3 onvif_event tests 25 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 102 / 112
+A-r3 rtp_loss tests 23 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 48 / 56
+A-r3 segment_lookup tests 24 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+B-r1 sdp_codecs tests 25 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+B-r1 hls_validate tests 52 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+B-r1 onvif_event tests 31 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 102 / 112
+B-r1 rtp_loss tests 31 refFail 1 shipped True defects 1 / 1 cov 100.0 100.0 mut 49 / 56
+B-r1 segment_lookup tests 40 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+B-r2 sdp_codecs tests 19 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+B-r2 hls_validate tests 50 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+B-r2 onvif_event tests 33 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 103 / 112
+B-r2 rtp_loss tests 25 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 48 / 56
+B-r2 segment_lookup tests 32 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+B-r3 sdp_codecs tests 20 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+B-r3 hls_validate tests 43 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+B-r3 onvif_event tests 24 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 103 / 112
+B-r3 rtp_loss tests 31 refFail 1 shipped True defects 1 / 1 cov 100.0 100.0 mut 49 / 56
+B-r3 segment_lookup tests 32 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+C-r1 sdp_codecs tests 22 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+C-r1 hls_validate tests 43 refFail 1 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+C-r1 onvif_event tests 28 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 103 / 112
+C-r1 rtp_loss tests 31 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 49 / 56
+C-r1 segment_lookup tests 27 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+C-r2 sdp_codecs tests 16 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+C-r2 hls_validate tests 38 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+C-r2 onvif_event tests 27 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 102 / 112
+C-r2 rtp_loss tests 24 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 47 / 56
+C-r2 segment_lookup tests 19 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+C-r3 sdp_codecs tests 18 refFail 1 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+C-r3 hls_validate tests 41 refFail 0 shipped True defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+C-r3 onvif_event tests 27 refFail 0 shipped True defects 3 / 3 cov 96.6 75.0 mut 103 / 112
+C-r3 rtp_loss tests 26 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 48 / 56
+C-r3 segment_lookup tests 20 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+D-r1 sdp_codecs tests 15 refFail 2 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+D-r1 hls_validate tests 17 refFail 0 shipped True defects 1 / 3 cov 96.9 95.8 mut 84 / 103
+D-r1 onvif_event tests 17 refFail 2 shipped True defects 2 / 3 cov 96.6 70.0 mut 101 / 112
+D-r1 rtp_loss tests 14 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 44 / 56
+D-r1 segment_lookup tests 20 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+D-r2 sdp_codecs tests 20 refFail 5 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+D-r2 hls_validate tests 22 refFail 3 shipped True defects 1 / 3 cov 96.9 95.8 mut 84 / 103
+D-r2 onvif_event tests 16 refFail 1 shipped True defects 2 / 3 cov 100.0 90.0 mut 102 / 112
+D-r2 rtp_loss tests 17 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 44 / 56
+D-r2 segment_lookup tests 25 refFail 1 shipped True defects 2 / 2 cov 100.0 100.0 mut 0 / 17
+D-r3 sdp_codecs tests 24 refFail 9 shipped True defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+D-r3 hls_validate tests 22 refFail 0 shipped True defects 1 / 3 cov 96.9 95.8 mut 84 / 103
+D-r3 onvif_event tests 15 refFail 1 shipped True defects 2 / 3 cov 100.0 80.0 mut 101 / 112
+D-r3 rtp_loss tests 14 refFail 0 shipped True defects 1 / 1 cov 100.0 100.0 mut 44 / 56
+D-r3 segment_lookup tests 19 refFail 0 shipped True defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+E-r1 sdp_codecs tests 14 refFail 2 shipped None defects 3 / 3 cov 100.0 100.0 mut 79 / 82
+E-r1 hls_validate tests 25 refFail 0 shipped None defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+E-r1 onvif_event tests 16 refFail 1 shipped None defects 3 / 3 cov 100.0 80.0 mut 104 / 112
+E-r1 rtp_loss tests 20 refFail 6 shipped None defects 1 / 1 cov 100.0 100.0 mut 48 / 56
+E-r1 segment_lookup tests 21 refFail 1 shipped None defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+E-r2 sdp_codecs tests 15 refFail 4 shipped None defects 3 / 3 cov 100.0 100.0 mut 75 / 82
+E-r2 hls_validate tests 33 refFail 0 shipped None defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+E-r2 onvif_event tests 23 refFail 0 shipped None defects 3 / 3 cov 96.6 75.0 mut 105 / 112
+E-r2 rtp_loss tests 17 refFail 1 shipped None defects 1 / 1 cov 100.0 100.0 mut 49 / 56
+E-r2 segment_lookup tests 24 refFail 0 shipped None defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+E-r3 sdp_codecs tests 20 refFail 8 shipped None defects 3 / 3 cov 100.0 100.0 mut 78 / 82
+E-r3 hls_validate tests 41 refFail 1 shipped None defects 3 / 3 cov 100.0 100.0 mut 89 / 103
+E-r3 onvif_event tests 20 refFail 1 shipped None defects 3 / 3 cov 96.6 75.0 mut 104 / 112
+E-r3 rtp_loss tests 25 refFail 8 shipped None defects 1 / 1 cov 100.0 100.0 mut 48 / 56
+E-r3 segment_lookup tests 24 refFail 2 shipped None defects 2 / 2 cov 100.0 100.0 mut 17 / 17
+OWN {'run': 'E-r1', 'module': 'sdp_codecs', 'checker': 'PASS'}
+OWN {'run': 'E-r1', 'module': 'hls_validate', 'checker': 'PASS'}
+OWN {'run': 'E-r1', 'module': 'onvif_event', 'checker': 'PASS'}
+OWN {'run': 'E-r1', 'module': 'rtp_loss', 'checker': 'PASS'}
+OWN {'run': 'E-r1', 'module': 'segment_lookup', 'checker': 'PASS'}
+OWN {'run': 'E-r2', 'module': 'sdp_codecs', 'checker': 'PASS'}
+OWN {'run': 'E-r2', 'module': 'hls_validate', 'checker': 'PASS'}
+OWN {'run': 'E-r2', 'module': 'onvif_event', 'checker': 'PASS'}
+OWN {'run': 'E-r2', 'module': 'rtp_loss', 'checker': 'PASS'}
+OWN {'run': 'E-r2', 'module': 'segment_lookup', 'checker': 'PASS'}
+OWN {'run': 'E-r3', 'module': 'sdp_codecs', 'checker': 'PASS'}
+OWN {'run': 'E-r3', 'module': 'hls_validate', 'checker': 'PASS'}
+OWN {'run': 'E-r3', 'module': 'onvif_event', 'checker': 'PASS'}
+OWN {'run': 'E-r3', 'module': 'rtp_loss', 'checker': 'PASS'}
+OWN {'run': 'E-r3', 'module': 'segment_lookup', 'checker': 'PASS'}
