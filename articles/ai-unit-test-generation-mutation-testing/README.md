@@ -28,6 +28,10 @@ Mutation score is killed / (370 mutants − 22 equivalent). Equivalent mutants w
 3. Line and branch coverage on the reference (coverage.py).
 4. mutmut 3.10 on the reference with the clean suite.
 
+Mode E's 35 failures on correct code = 34 tests pinning unspecified behavior + 1 Hypothesis property in E-r2 rtp_loss that failed once in the scoring run and passed on 4 re-runs (row added to `ref_failures.json`).
+
+The RTP thresholds in `spec/rtp_loss.md` paraphrase RFC 3550 Appendix A.1 ("within 3000", "up to 100 behind"); the reference follows the RFC code (`delta < 3000`, reorder only if `delta > 65536 - 100`). Two spec-only suites followed the paraphrase.
+
 One mutmut run (D-r2, segment_lookup) returned 0/0 on the first pass; a manual re-run gave 17/17, recorded in `scores_all.json` with a note.
 
 ## Run it

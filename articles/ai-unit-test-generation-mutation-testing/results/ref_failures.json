@@ -432,5 +432,12 @@
   "test": "tests.test_segment_lookup::test_negative_duration_rejected",
   "on_ref": "fail",
   "on_own_impl": "pass"
+ },
+ {
+  "run": "E-r2",
+  "module": "rtp_loss",
+  "test": "(Hypothesis property; failed once in the scoring run, passed on 4 re-runs, 2026-12-20)",
+  "on_ref": "flaky",
+  "on_own_impl": "pass"
  }
 ]
