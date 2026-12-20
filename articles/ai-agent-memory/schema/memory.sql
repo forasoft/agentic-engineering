@@ -45,6 +45,6 @@ WHERE status = 'active'
   AND approved_by IS NOT NULL
   AND (expires_at IS NULL OR expires_at > now());
 
--- Nightly: archive entries nobody used or re-verified for 30 days.
+-- Nightly: archive entries nobody used for 30 days.
 -- UPDATE memory_entry SET status = 'archived'
---  WHERE status = 'active' AND coalesce(last_verified_at, created_at) < now() - interval '30 days';
+--  WHERE status = 'active' AND coalesce(last_used_at, last_verified_at, created_at) < now() - interval '30 days';
